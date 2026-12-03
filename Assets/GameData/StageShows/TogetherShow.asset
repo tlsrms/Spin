@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe46274bd5245b4d8dfbc4106a27d602, type: 3}
+  m_Name: TogetherShow
+  m_EditorClassIdentifier:
+  intensity: 0.85
+  density: 0.65
+  motion: 0.7
+  blendBeats: 2
+  cues:
+  - beat: 0
+    section: Meet
+    primary: {r: 0.9, g: 0.89, b: 0.85, a: 1}
+    secondary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    energy: 0.5
+    tunnel: 0.2
+    rays: 0.1
+    waves: 0.45
+    corona: 0.3
+  - beat: 16
+    section: Weave
+    primary: {r: 0.9, g: 0.89, b: 0.85, a: 1}
+    secondary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    energy: 0.56
+    tunnel: 0.3
+    rays: 0.2
+    waves: 0.5
+    corona: 0.4
+  - beat: 32
+    section: Gather
+    primary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    secondary: {r: 0.9, g: 0.89, b: 0.85, a: 1}
+    energy: 0.62
+    tunnel: 0.38
+    rays: 0.28
+    waves: 0.5
+    corona: 0.5
+  - beat: 48
+    section: Short burst
+    primary: {r: 1.0, g: 0.5, b: 0.16, a: 1}
+    secondary: {r: 0.9, g: 0.89, b: 0.85, a: 1}
+    energy: 0.7
+    tunnel: 0.45
+    rays: 0.38
+    waves: 0.4
+    corona: 0.6
+  - beat: 64
+    section: Together
+    primary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    secondary: {r: 0.98, g: 0.96, b: 0.91, a: 1}
+    energy: 0.74
+    tunnel: 0.5
+    rays: 0.45
+    waves: 0.55
+    corona: 0.65
+  - beat: 80
+    section: Settle
+    primary: {r: 0.9, g: 0.89, b: 0.85, a: 1}
+    secondary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    energy: 0.14
+    tunnel: 0
+    rays: 0
+    waves: 0.25
+    corona: 0

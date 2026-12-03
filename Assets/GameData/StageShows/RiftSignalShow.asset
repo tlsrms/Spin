@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe46274bd5245b4d8dfbc4106a27d602, type: 3}
+  m_Name: RiftSignalShow
+  m_EditorClassIdentifier:
+  style: 5
+  intensity: 0.92
+  density: 0.76
+  motion: 0.68
+  fadeOutSeconds: 3.076923076923077
+  blendBeats: 2
+  cues:
+  - beat: 0
+    section: Coast
+    primary: {r: 0.7, g: 0.88, b: 1.0, a: 1}
+    secondary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    energy: 0.2
+    tunnel: 0
+    rays: 0
+    waves: 0.3
+    corona: 0.28400000000000003
+    brightness: 0.44000000000000006
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 0.5
+  - beat: 16
+    section: Spark
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.5
+    tunnel: 0
+    rays: 0.375
+    waves: 0.48
+    corona: 0.5
+    brightness: 0.5900000000000001
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 32
+    section: Spark
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.54
+    tunnel: 0
+    rays: 0.405
+    waves: 0.504
+    corona: 0.5288
+    brightness: 0.6100000000000001
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 48
+    section: Spark
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.5800000000000001
+    tunnel: 0
+    rays: 0.43500000000000005
+    waves: 0.528
+    corona: 0.5576000000000001
+    brightness: 0.6300000000000001
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 64
+    section: Afterglow
+    primary: {r: 0.7, g: 0.88, b: 1.0, a: 1}
+    secondary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    energy: 0.03
+    tunnel: 0
+    rays: 0
+    waves: 0.1
+    corona: 0
+    brightness: 0.25
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: -1

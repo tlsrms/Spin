@@ -1,0 +1,501 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe46274bd5245b4d8dfbc4106a27d602, type: 3}
+  m_Name: PulsarRiftShow
+  m_EditorClassIdentifier:
+  style: 5
+  intensity: 0.92
+  density: 0.76
+  motion: 0.68
+  fadeOutSeconds: 2.857142857142857
+  blendBeats: 2
+  cues:
+  - beat: 0
+    section: Coast
+    primary: {r: 0.7, g: 0.88, b: 1.0, a: 1}
+    secondary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    energy: 0.2
+    tunnel: 0
+    rays: 0
+    waves: 0.3
+    corona: 0.28400000000000003
+    brightness: 0.44000000000000006
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 0.5
+  - beat: 16
+    section: Spark
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.5
+    tunnel: 0
+    rays: 0.375
+    waves: 0.48
+    corona: 0.5
+    brightness: 0.5900000000000001
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 32
+    section: Phase
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.6
+    tunnel: 0
+    rays: 0.44999999999999996
+    waves: 0.54
+    corona: 0.5720000000000001
+    brightness: 0.64
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 48
+    section: Spark
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.68
+    tunnel: 0
+    rays: 0.51
+    waves: 0.5880000000000001
+    corona: 0.6296
+    brightness: 0.68
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 64
+    section: Phase
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.76
+    tunnel: 0
+    rays: 0.5700000000000001
+    waves: 0.6359999999999999
+    corona: 0.6872
+    brightness: 0.72
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 80
+    section: Flare
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.86
+    tunnel: 0
+    rays: 0.645
+    waves: 0.696
+    corona: 0.7592
+    brightness: 0.77
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 96
+    section: Shell
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.9
+    tunnel: 0
+    rays: 0.675
+    waves: 0.72
+    corona: 0.788
+    brightness: 0.79
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 112
+    section: Flare
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.94
+    tunnel: 0
+    rays: 0.705
+    waves: 0.744
+    corona: 0.8168
+    brightness: 0.81
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 128
+    section: Phase
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.88
+    tunnel: 0
+    rays: 0.66
+    waves: 0.708
+    corona: 0.7736
+    brightness: 0.78
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 144
+    section: Coast
+    primary: {r: 0.7, g: 0.88, b: 1.0, a: 1}
+    secondary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    energy: 0.16
+    tunnel: 0
+    rays: 0
+    waves: 0.276
+    corona: 0.2552
+    brightness: 0.42000000000000004
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 0.5
+  - beat: 160
+    section: Coast
+    primary: {r: 0.7, g: 0.88, b: 1.0, a: 1}
+    secondary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    energy: 0.22
+    tunnel: 0
+    rays: 0
+    waves: 0.312
+    corona: 0.2984
+    brightness: 0.45
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 0.5
+  - beat: 176
+    section: Spark
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.54
+    tunnel: 0
+    rays: 0.405
+    waves: 0.504
+    corona: 0.5288
+    brightness: 0.6100000000000001
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 192
+    section: Phase
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.7
+    tunnel: 0
+    rays: 0.5249999999999999
+    waves: 0.6
+    corona: 0.644
+    brightness: 0.69
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 208
+    section: Flare
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.88
+    tunnel: 0
+    rays: 0.66
+    waves: 0.708
+    corona: 0.7736
+    brightness: 0.78
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 224
+    section: Shell
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.92
+    tunnel: 0
+    rays: 0.6900000000000001
+    waves: 0.732
+    corona: 0.8024
+    brightness: 0.8
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 240
+    section: Spark
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.94
+    tunnel: 0
+    rays: 0.705
+    waves: 0.744
+    corona: 0.8168
+    brightness: 0.81
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 256
+    section: Flare
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.98
+    tunnel: 0
+    rays: 0.735
+    waves: 0.768
+    corona: 0.8456
+    brightness: 0.8300000000000001
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 272
+    section: Shell
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 1
+    tunnel: 0
+    rays: 0.75
+    waves: 0.78
+    corona: 0.86
+    brightness: 0.8400000000000001
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 288
+    section: Flare
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 1
+    tunnel: 0
+    rays: 0.75
+    waves: 0.78
+    corona: 0.86
+    brightness: 0.8400000000000001
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 304
+    section: Phase
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.96
+    tunnel: 0
+    rays: 0.72
+    waves: 0.756
+    corona: 0.8311999999999999
+    brightness: 0.8200000000000001
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 320
+    section: Shell
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 1
+    tunnel: 0
+    rays: 0.75
+    waves: 0.78
+    corona: 0.86
+    brightness: 0.8400000000000001
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 336
+    section: Spark
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.88
+    tunnel: 0
+    rays: 0.66
+    waves: 0.708
+    corona: 0.7736
+    brightness: 0.78
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 352
+    section: Coast
+    primary: {r: 0.7, g: 0.88, b: 1.0, a: 1}
+    secondary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    energy: 0.16
+    tunnel: 0
+    rays: 0
+    waves: 0.276
+    corona: 0.2552
+    brightness: 0.42000000000000004
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 0.5
+  - beat: 368
+    section: Dock
+    primary: {r: 0.7, g: 0.88, b: 1.0, a: 1}
+    secondary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    energy: 0.04
+    tunnel: 0
+    rays: 0
+    waves: 0.204
+    corona: 0.1688
+    brightness: 0.36000000000000004
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 0.5

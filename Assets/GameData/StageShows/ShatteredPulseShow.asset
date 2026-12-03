@@ -1,0 +1,141 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe46274bd5245b4d8dfbc4106a27d602, type: 3}
+  m_Name: ShatteredPulseShow
+  m_EditorClassIdentifier:
+  style: 5
+  intensity: 0.92
+  density: 0.76
+  motion: 0.68
+  fadeOutSeconds: 2.857142857142857
+  blendBeats: 2
+  cues:
+  - beat: 0
+    section: Shell
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.72
+    tunnel: 0
+    rays: 0.54
+    waves: 0.612
+    corona: 0.6584
+    brightness: 0.7
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 16
+    section: Shell
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.76
+    tunnel: 0
+    rays: 0.5700000000000001
+    waves: 0.6359999999999999
+    corona: 0.6872
+    brightness: 0.72
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 32
+    section: Flare
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.7999999999999999
+    tunnel: 0
+    rays: 0.6
+    waves: 0.6599999999999999
+    corona: 0.716
+    brightness: 0.74
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 48
+    section: Shell
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.84
+    tunnel: 0
+    rays: 0.63
+    waves: 0.6839999999999999
+    corona: 0.7448
+    brightness: 0.76
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 64
+    section: Phase
+    primary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.38, b: 0.68, a: 1}
+    energy: 0.88
+    tunnel: 0
+    rays: 0.66
+    waves: 0.708
+    corona: 0.7736
+    brightness: 0.78
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 80
+    section: Dock
+    primary: {r: 0.7, g: 0.88, b: 1.0, a: 1}
+    secondary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    energy: 0.08
+    tunnel: 0
+    rays: 0
+    waves: 0.22799999999999998
+    corona: 0.1976
+    brightness: 0.38
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 0.5

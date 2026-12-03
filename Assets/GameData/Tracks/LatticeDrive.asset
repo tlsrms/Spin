@@ -1,0 +1,448 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1dc58a5d4f8509cad797db092c17775, type: 3}
+  m_Name: LatticeDrive
+  m_EditorClassIdentifier:
+  displayName: LATTICE DRIVE
+  description: "Hold one orbit while striking both keys on the other orbit. Carry both hooks into the last chorus."
+  progressId: 268d25fb48b55b15b088f7d9d47cbbbc
+  artist: SPIN / Original prototype audio
+  music: {fileID: 8300000, guid: b9b33f60f7ef529d9a91e5a573c0d9d1, type: 3}
+  stageShow: {fileID: 11400000, guid: 231a5ec915ee533d97ee288cbef6bc08, type: 2}
+  bpm: 128
+  firstBeatOffset: 0
+  beatsPerRevolution: 4
+  perfectWindowMs: 30
+  goodWindowMs: 50
+  countInBeats: 4
+  lanes:
+  - id: ring-1
+    firstKey: F
+    secondKey: E
+    radius: 0.48
+    color: {r: 0.38, g: 0.68, b: 1.0, a: 1}
+  - id: ring-2
+    firstKey: J
+    secondKey: I
+    radius: 0.8
+    color: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+  notes:
+  - beat: 0
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 1
+    lane: 1
+    key: 0
+  - beat: 2
+    lane: 1
+    key: 0
+    kind: 3
+  - beat: 3
+    lane: 0
+    key: 0
+  - beat: 4
+    lane: 0
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 5
+    lane: 1
+    key: 0
+    kind: 3
+  - beat: 6.5
+    lane: 0
+    key: 0
+  - beat: 7
+    lane: 1
+    key: 0
+  - beat: 7.5
+    lane: 1
+    key: 0
+    kind: 3
+  - beat: 8
+    lane: 1
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 9
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 10.5
+    lane: 1
+    key: 0
+  - beat: 11
+    lane: 0
+    key: 0
+  - beat: 11.5
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 12
+    lane: 0
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 13
+    lane: 1
+    key: 0
+    kind: 3
+  - beat: 14.5
+    lane: 0
+    key: 0
+  - beat: 15
+    lane: 1
+    key: 0
+  - beat: 15.5
+    lane: 1
+    key: 0
+    kind: 3
+  - beat: 16
+    lane: 1
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 16.5
+    lane: 1
+    key: 0
+  - beat: 17
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 18.5
+    lane: 1
+    key: 0
+  - beat: 19
+    lane: 0
+    key: 0
+  - beat: 19.5
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 20
+    lane: 0
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 20.5
+    lane: 1
+    key: 0
+  - beat: 21
+    lane: 1
+    key: 0
+    kind: 3
+  - beat: 22.5
+    lane: 0
+    key: 0
+  - beat: 23.5
+    lane: 1
+    key: 0
+  - beat: 24
+    lane: 0
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 25
+    lane: 1
+    key: 0
+    kind: 3
+  - beat: 26.5
+    lane: 0
+    key: 0
+  - beat: 27
+    lane: 1
+    key: 0
+  - beat: 27.5
+    lane: 1
+    key: 0
+    kind: 3
+  - beat: 28
+    lane: 1
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 28.5
+    lane: 0
+    key: 0
+  - beat: 29
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 30.5
+    lane: 1
+    key: 0
+  - beat: 31.5
+    lane: 0
+    key: 0
+  - beat: 32
+    lane: 1
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 33
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 34.5
+    lane: 1
+    key: 0
+  - beat: 35
+    lane: 0
+    key: 0
+  - beat: 35.5
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 36
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 37
+    lane: 1
+    key: 0
+  - beat: 38
+    lane: 1
+    key: 0
+    kind: 3
+  - beat: 38.5
+    lane: 0
+    key: 0
+  - beat: 39.5
+    lane: 1
+    key: 0
+  - beat: 40
+    lane: 0
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 40.5
+    lane: 1
+    key: 0
+  - beat: 41
+    lane: 1
+    key: 0
+    kind: 3
+  - beat: 42.5
+    lane: 0
+    key: 0
+  - beat: 43.5
+    lane: 1
+    key: 0
+  - beat: 44
+    lane: 1
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 44.5
+    lane: 1
+    key: 0
+  - beat: 45
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 46.5
+    lane: 1
+    key: 0
+  - beat: 47
+    lane: 0
+    key: 0
+  - beat: 47.5
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 48
+    lane: 1
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 48.5
+    lane: 0
+    key: 0
+  - beat: 49
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 50.5
+    lane: 1
+    key: 0
+  - beat: 51.5
+    lane: 0
+    key: 0
+  - beat: 52
+    lane: 0
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 53
+    lane: 1
+    key: 0
+    kind: 3
+  - beat: 54.5
+    lane: 0
+    key: 0
+  - beat: 55
+    lane: 1
+    key: 0
+  - beat: 55.5
+    lane: 1
+    key: 0
+    kind: 3
+  - beat: 56
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 57
+    lane: 1
+    key: 0
+  - beat: 58
+    lane: 1
+    key: 0
+    kind: 3
+  - beat: 58.5
+    lane: 0
+    key: 0
+  - beat: 59.5
+    lane: 1
+    key: 0
+  - beat: 60
+    lane: 1
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 61
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 62.5
+    lane: 1
+    key: 0
+  - beat: 63
+    lane: 0
+    key: 0
+  - beat: 63.5
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 64
+    lane: 1
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 64.5
+    lane: 1
+    key: 0
+  - beat: 65
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 66.5
+    lane: 1
+    key: 0
+  - beat: 67
+    lane: 0
+    key: 0
+  - beat: 67.5
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 68
+    lane: 0
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 68.5
+    lane: 1
+    key: 0
+  - beat: 69
+    lane: 1
+    key: 0
+    kind: 3
+  - beat: 70.5
+    lane: 0
+    key: 0
+  - beat: 71.5
+    lane: 1
+    key: 0
+  - beat: 72
+    lane: 0
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 73
+    lane: 1
+    key: 0
+    kind: 3
+  - beat: 74.5
+    lane: 0
+    key: 0
+  - beat: 75
+    lane: 1
+    key: 0
+  - beat: 75.5
+    lane: 1
+    key: 0
+    kind: 3
+  - beat: 76
+    lane: 1
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 76.5
+    lane: 0
+    key: 0
+  - beat: 77
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 78.5
+    lane: 1
+    key: 0
+  - beat: 79.5
+    lane: 0
+    key: 0
+  - beat: 80
+    lane: 1
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 81
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 82.5
+    lane: 1
+    key: 0
+  - beat: 83
+    lane: 0
+    key: 0
+  - beat: 83.5
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 84
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 85
+    lane: 1
+    key: 0
+  - beat: 86
+    lane: 1
+    key: 0
+    kind: 3
+  - beat: 86.5
+    lane: 0
+    key: 0
+  - beat: 87.5
+    lane: 1
+    key: 0

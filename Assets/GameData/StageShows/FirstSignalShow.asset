@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe46274bd5245b4d8dfbc4106a27d602, type: 3}
+  m_Name: FirstSignalShow
+  m_EditorClassIdentifier:
+  style: 2
+  intensity: 0.84
+  density: 0.42
+  motion: 0.5
+  fadeOutSeconds: 1.8
+  blendBeats: 2
+  cues:
+  - beat: 0
+    section: Signal
+    primary: {r: 0.52, g: 0.62, b: 0.82, a: 1}
+    secondary: {r: 0.97, g: 0.75, b: 0.48, a: 1}
+    energy: 0.22
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.8
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0.6992
+    aurora: 0.361
+    stardust: 0.766
+    blendBeats: -1
+  - beat: 16
+    section: Exchange
+    primary: {r: 0.52, g: 0.62, b: 0.82, a: 1}
+    secondary: {r: 0.97, g: 0.75, b: 0.48, a: 1}
+    energy: 0.26
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.8
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0.7136
+    aurora: 0.383
+    stardust: 0.7779999999999999
+    blendBeats: -1
+  - beat: 32
+    section: Settle
+    primary: {r: 0.52, g: 0.62, b: 0.82, a: 1}
+    secondary: {r: 0.97, g: 0.75, b: 0.48, a: 1}
+    energy: 0.04
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.3
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0.45
+    aurora: 0.08
+    stardust: 0.5
+    blendBeats: 0.5

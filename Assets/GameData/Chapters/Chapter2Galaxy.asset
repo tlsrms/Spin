@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20cfdf9115b14bf8874233d1068f8d0a, type: 3}
+  m_Name: Chapter2Galaxy
+  m_EditorClassIdentifier:
+  number: 2
+  displayName: TWIN SIGNALS
+  description: "Learn I accents, then build into energetic relays, chord hits and two-drop finales. F/J stay in the lead."
+  primary: {r: 0.12, g: 0.90, b: 0.45, a: 1}
+  secondary: {r: 1, g: 0.30, b: 0.35, a: 1}
+  levels:
+  - {fileID: 11400000, guid: 32342cf261c95cb0a783547da7b908d4, type: 2}
+  - {fileID: 11400000, guid: b1bbc588a0e0521d8a845d6025ae7e2c, type: 2}
+  - {fileID: 11400000, guid: 8dd2624544f65d9a8886e114e6b54973, type: 2}

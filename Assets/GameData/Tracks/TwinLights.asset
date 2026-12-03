@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1dc58a5d4f8509cad797db092c17775, type: 3}
+  m_Name: TwinLights
+  m_EditorClassIdentifier:
+  displayName: TWIN LIGHTS
+  progressId: 8d7e673e9f245759a8938c2b74b212d9
+  artist: SPIN / Original prototype audio
+  music: {fileID: 8300000, guid: 654100abb43251b0a0e2f2d54c9bba6e, type: 3}
+  stageShow: {fileID: 11400000, guid: 1bc682a88fde5dd2908287b7da416172, type: 2}
+  bpm: 108
+  firstBeatOffset: 0
+  beatsPerRevolution: 4
+  perfectWindowMs: 30
+  goodWindowMs: 50
+  countInBeats: 4
+  lanes:
+  - id: ring-1
+    firstKey: F
+    secondKey: E
+    radius: 0.48
+    color: {r: .38, g: .68, b: 1, a: 1}
+  - id: ring-2
+    firstKey: J
+    secondKey: I
+    radius: 0.8
+    color: {r: .95, g: .73, b: .38, a: 1}
+  notes:
+  - beat: 0
+    lane: 0
+    key: 0
+  - beat: 1
+    lane: 1
+    key: 0
+  - beat: 2
+    lane: 0
+    key: 0
+  - beat: 4
+    lane: 1
+    key: 0
+  - beat: 5
+    lane: 0
+    key: 0
+  - beat: 7
+    lane: 1
+    key: 0
+  - beat: 8
+    lane: 0
+    key: 0
+  - beat: 10
+    lane: 1
+    key: 0
+  - beat: 11
+    lane: 0
+    key: 0
+  - beat: 12
+    lane: 1
+    key: 0
+  - beat: 13
+    lane: 0
+    key: 0
+  - beat: 14
+    lane: 1
+    key: 0
+  - beat: 15
+    lane: 0
+    key: 0
+  - beat: 16
+    lane: 0
+    key: 0
+  - beat: 17
+    lane: 1
+    key: 0
+  - beat: 18
+    lane: 0
+    key: 0
+  - beat: 20
+    lane: 1
+    key: 0
+  - beat: 21
+    lane: 0
+    key: 0
+  - beat: 23
+    lane: 1
+    key: 0
+  - beat: 24
+    lane: 0
+    key: 0
+  - beat: 26
+    lane: 1
+    key: 0
+  - beat: 27
+    lane: 0
+    key: 0
+  - beat: 28
+    lane: 1
+    key: 0
+  - beat: 29
+    lane: 0
+    key: 0
+  - beat: 30
+    lane: 1
+    key: 0
+  - beat: 31
+    lane: 0
+    key: 0

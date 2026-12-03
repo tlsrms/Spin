@@ -1,0 +1,261 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe46274bd5245b4d8dfbc4106a27d602, type: 3}
+  m_Name: FlowerRocketPlumShow
+  m_EditorClassIdentifier:
+  style: 1
+  intensity: 0.78
+  density: 0.74
+  motion: 0.83
+  fadeOutSeconds: 2
+  blendBeats: 2
+  cues:
+  - beat: 0
+    section: Petals
+    primary: {r: 1.0, g: 0.4, b: 0.62, a: 1}
+    secondary: {r: 1.0, g: 0.7, b: 0.34, a: 1}
+    energy: 0.25
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.535
+    skyline: 0.15
+    prisms: 0.395
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 60
+    section: Liftoff
+    primary: {r: 1.0, g: 0.4, b: 0.62, a: 1}
+    secondary: {r: 0.42, g: 0.66, b: 1.0, a: 1}
+    energy: 0.65
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.7510000000000001
+    skyline: 0.39
+    prisms: 0.627
+    confetti: 0.33
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 92
+    section: Piano and drums
+    primary: {r: 1.0, g: 0.4, b: 0.62, a: 1}
+    secondary: {r: 1.0, g: 0.7, b: 0.34, a: 1}
+    energy: 0.86
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.8644000000000001
+    skyline: 0.516
+    prisms: 0.7487999999999999
+    confetti: 0.54
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 156
+    section: Piano break
+    primary: {r: 0.42, g: 0.66, b: 1.0, a: 1}
+    secondary: {r: 0.79, g: 0.48, b: 1.0, a: 1}
+    energy: 0.38
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.6052000000000001
+    skyline: 0.22799999999999998
+    prisms: 0.4704
+    confetti: 0.06
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 220
+    section: First drive
+    primary: {r: 0.79, g: 0.48, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.7, b: 0.34, a: 1}
+    energy: 0.88
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.8752
+    skyline: 0.528
+    prisms: 0.7604
+    confetti: 0.56
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 348
+    section: Glide
+    primary: {r: 0.42, g: 0.66, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.4, b: 0.62, a: 1}
+    energy: 0.32
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.5728
+    skyline: 0.192
+    prisms: 0.4356
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 412
+    section: Build
+    primary: {r: 0.79, g: 0.48, b: 1.0, a: 1}
+    secondary: {r: 0.42, g: 0.66, b: 1.0, a: 1}
+    energy: 0.62
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.7348000000000001
+    skyline: 0.372
+    prisms: 0.6095999999999999
+    confetti: 0.3
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 476
+    section: Second drive
+    primary: {r: 1.0, g: 0.4, b: 0.62, a: 1}
+    secondary: {r: 1.0, g: 0.7, b: 0.34, a: 1}
+    energy: 0.91
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.8914000000000001
+    skyline: 0.546
+    prisms: 0.7777999999999999
+    confetti: 0.5900000000000001
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 644
+    section: Breath
+    primary: {r: 0.42, g: 0.66, b: 1.0, a: 1}
+    secondary: {r: 1.0, g: 0.4, b: 0.62, a: 1}
+    energy: 0.43
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.6322000000000001
+    skyline: 0.258
+    prisms: 0.49939999999999996
+    confetti: 0.10999999999999999
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 652
+    section: Final launch
+    primary: {r: 1.0, g: 0.4, b: 0.62, a: 1}
+    secondary: {r: 1.0, g: 0.7, b: 0.34, a: 1}
+    energy: 1.0
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.9400000000000001
+    skyline: 0.6
+    prisms: 0.83
+    confetti: 0.6799999999999999
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 740
+    section: Return to piano
+    primary: {r: 0.42, g: 0.66, b: 1.0, a: 1}
+    secondary: {r: 0.79, g: 0.48, b: 1.0, a: 1}
+    energy: 0.36
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.5944
+    skyline: 0.216
+    prisms: 0.4588
+    confetti: 0.03999999999999998
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1
+  - beat: 768
+    section: Last chord
+    primary: {r: 1.0, g: 0.7, b: 0.34, a: 1}
+    secondary: {r: 1.0, g: 0.4, b: 0.62, a: 1}
+    energy: 0.13
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.47020000000000006
+    skyline: 0.078
+    prisms: 0.3254
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 1

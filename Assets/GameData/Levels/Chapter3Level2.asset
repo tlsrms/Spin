@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdfce943c6bb5514bfa9f698baff8a2a, type: 3}
+  m_Name: Chapter3Level2
+  m_EditorClassIdentifier:
+  number: 2
+  displayName: LINKED ORBITS
+  description: "116-122 BPM. Sustain F/E or J/I while ordinary tap rings answer the melody."
+  tracks:
+  - {fileID: 11400000, guid: 28ad231c0cb75ebb8ebd0b5fa97bd8ab, type: 2}
+  - {fileID: 11400000, guid: 355e1289b77f5887a17f9c94c7752970, type: 2}
+  - {fileID: 11400000, guid: 9cf0f586fa525580b67f300452c882f5, type: 2}
+  - {fileID: 11400000, guid: 4ba4c06408355326a23f00d705e14904, type: 2}

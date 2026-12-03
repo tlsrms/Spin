@@ -1,0 +1,421 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1dc58a5d4f8509cad797db092c17775, type: 3}
+  m_Name: PhaseShift
+  m_EditorClassIdentifier:
+  displayName: PHASE SHIFT
+  progressId: 1f43e3d10db15ec3a7a858f9cb70a56a
+  artist: SPIN / Original prototype audio
+  music: {fileID: 8300000, guid: 30d23755d26a5e53a3798cb99d6d8775, type: 3}
+  stageShow: {fileID: 11400000, guid: 58cfde454d935b3c94ec20a4c207e55a, type: 2}
+  bpm: 160
+  firstBeatOffset: 0
+  beatsPerRevolution: 4
+  perfectWindowMs: 30
+  goodWindowMs: 50
+  countInBeats: 4
+  lanes:
+  - id: ring-1
+    firstKey: F
+    secondKey: E
+    radius: 0.48
+    color: {r: .38, g: .68, b: 1, a: 1}
+  - id: ring-2
+    firstKey: J
+    secondKey: I
+    radius: 0.8
+    color: {r: .95, g: .73, b: .38, a: 1}
+  notes:
+  - beat: 0
+    lane: 0
+    key: 0
+  - beat: 0.5
+    lane: 1
+    key: 0
+  - beat: 1.25
+    lane: 0
+    key: 0
+  - beat: 1.75
+    lane: 1
+    key: 0
+  - beat: 2
+    lane: 0
+    key: 0
+  - beat: 2.5
+    lane: 1
+    key: 0
+  - beat: 3
+    lane: 0
+    key: 0
+  - beat: 3.5
+    lane: 1
+    key: 0
+  - beat: 4
+    lane: 1
+    key: 0
+  - beat: 4.75
+    lane: 0
+    key: 0
+  - beat: 5.25
+    lane: 1
+    key: 0
+  - beat: 5.5
+    lane: 0
+    key: 0
+  - beat: 6
+    lane: 1
+    key: 0
+  - beat: 6.5
+    lane: 0
+    key: 0
+  - beat: 7
+    lane: 1
+    key: 0
+  - beat: 7.5
+    lane: 0
+    key: 0
+  - beat: 8
+    lane: 1
+    key: 0
+  - beat: 8.5
+    lane: 0
+    key: 0
+  - beat: 9.25
+    lane: 1
+    key: 0
+  - beat: 9.75
+    lane: 0
+    key: 0
+  - beat: 10
+    lane: 1
+    key: 0
+  - beat: 10.5
+    lane: 0
+    key: 0
+  - beat: 11
+    lane: 1
+    key: 0
+  - beat: 11.5
+    lane: 0
+    key: 0
+  - beat: 12
+    lane: 0
+    key: 0
+  - beat: 12.75
+    lane: 1
+    key: 0
+  - beat: 13.25
+    lane: 0
+    key: 0
+  - beat: 13.5
+    lane: 1
+    key: 0
+  - beat: 14
+    lane: 0
+    key: 0
+  - beat: 14.5
+    lane: 1
+    key: 0
+  - beat: 15
+    lane: 0
+    key: 0
+  - beat: 15.5
+    lane: 1
+    key: 0
+  - beat: 16
+    lane: 0
+    key: 0
+  - beat: 16.5
+    lane: 1
+    key: 0
+  - beat: 17.25
+    lane: 0
+    key: 0
+  - beat: 17.75
+    lane: 1
+    key: 0
+  - beat: 18
+    lane: 0
+    key: 0
+  - beat: 18.5
+    lane: 1
+    key: 0
+  - beat: 19
+    lane: 0
+    key: 0
+  - beat: 19.5
+    lane: 1
+    key: 0
+  - beat: 20
+    lane: 1
+    key: 0
+  - beat: 20.75
+    lane: 0
+    key: 0
+  - beat: 21.25
+    lane: 1
+    key: 0
+  - beat: 21.5
+    lane: 0
+    key: 0
+  - beat: 22
+    lane: 1
+    key: 0
+  - beat: 22.5
+    lane: 0
+    key: 0
+  - beat: 23
+    lane: 1
+    key: 0
+  - beat: 23.5
+    lane: 0
+    key: 0
+  - beat: 24
+    lane: 1
+    key: 0
+  - beat: 24.5
+    lane: 0
+    key: 0
+  - beat: 25.25
+    lane: 1
+    key: 0
+  - beat: 25.75
+    lane: 0
+    key: 0
+  - beat: 26
+    lane: 1
+    key: 0
+  - beat: 26.5
+    lane: 0
+    key: 0
+  - beat: 27
+    lane: 1
+    key: 0
+  - beat: 27.5
+    lane: 0
+    key: 0
+  - beat: 28
+    lane: 0
+    key: 0
+  - beat: 28.75
+    lane: 1
+    key: 0
+  - beat: 29.25
+    lane: 0
+    key: 0
+  - beat: 29.5
+    lane: 1
+    key: 0
+  - beat: 30
+    lane: 0
+    key: 0
+  - beat: 30.5
+    lane: 1
+    key: 0
+  - beat: 31
+    lane: 0
+    key: 0
+  - beat: 31.5
+    lane: 1
+    key: 0
+  - beat: 32
+    lane: 0
+    key: 0
+  - beat: 32.5
+    lane: 1
+    key: 0
+  - beat: 33
+    lane: 0
+    key: 0
+  - beat: 33.5
+    lane: 1
+    key: 0
+  - beat: 34
+    lane: 0
+    key: 0
+  - beat: 34.5
+    lane: 1
+    key: 0
+  - beat: 35
+    lane: 0
+    key: 0
+  - beat: 35.5
+    lane: 1
+    key: 0
+  - beat: 36
+    lane: 1
+    key: 0
+  - beat: 36.5
+    lane: 0
+    key: 0
+  - beat: 37
+    lane: 1
+    key: 0
+  - beat: 37.5
+    lane: 0
+    key: 0
+  - beat: 38
+    lane: 1
+    key: 0
+  - beat: 38.5
+    lane: 0
+    key: 0
+  - beat: 39
+    lane: 1
+    key: 0
+  - beat: 39.5
+    lane: 0
+    key: 0
+  - beat: 40
+    lane: 0
+    key: 0
+  - beat: 40.5
+    lane: 1
+    key: 0
+  - beat: 41
+    lane: 0
+    key: 0
+  - beat: 41.5
+    lane: 1
+    key: 0
+  - beat: 42
+    lane: 0
+    key: 0
+  - beat: 42.5
+    lane: 1
+    key: 0
+  - beat: 43
+    lane: 0
+    key: 0
+  - beat: 43.5
+    lane: 1
+    key: 0
+  - beat: 44
+    lane: 1
+    key: 0
+  - beat: 44.5
+    lane: 0
+    key: 0
+  - beat: 45
+    lane: 1
+    key: 0
+  - beat: 45.5
+    lane: 0
+    key: 0
+  - beat: 46
+    lane: 1
+    key: 0
+  - beat: 46.5
+    lane: 0
+    key: 0
+  - beat: 47
+    lane: 1
+    key: 0
+  - beat: 47.5
+    lane: 0
+    key: 0
+  - beat: 48
+    lane: 0
+    key: 0
+  - beat: 48.5
+    lane: 1
+    key: 0
+  - beat: 49.25
+    lane: 0
+    key: 0
+  - beat: 49.75
+    lane: 1
+    key: 0
+  - beat: 50
+    lane: 0
+    key: 0
+  - beat: 50.5
+    lane: 1
+    key: 0
+  - beat: 51
+    lane: 0
+    key: 0
+  - beat: 51.5
+    lane: 1
+    key: 0
+  - beat: 52
+    lane: 1
+    key: 0
+  - beat: 52.75
+    lane: 0
+    key: 0
+  - beat: 53.25
+    lane: 1
+    key: 0
+  - beat: 53.5
+    lane: 0
+    key: 0
+  - beat: 54
+    lane: 1
+    key: 0
+  - beat: 54.5
+    lane: 0
+    key: 0
+  - beat: 55
+    lane: 1
+    key: 0
+  - beat: 55.5
+    lane: 0
+    key: 0
+  - beat: 56
+    lane: 1
+    key: 0
+  - beat: 56.5
+    lane: 0
+    key: 0
+  - beat: 57.25
+    lane: 1
+    key: 0
+  - beat: 57.75
+    lane: 0
+    key: 0
+  - beat: 58
+    lane: 1
+    key: 0
+  - beat: 58.5
+    lane: 0
+    key: 0
+  - beat: 59
+    lane: 1
+    key: 0
+  - beat: 59.5
+    lane: 0
+    key: 0
+  - beat: 60
+    lane: 0
+    key: 0
+  - beat: 60.75
+    lane: 1
+    key: 0
+  - beat: 61.25
+    lane: 0
+    key: 0
+  - beat: 61.5
+    lane: 1
+    key: 0
+  - beat: 62
+    lane: 0
+    key: 0
+  - beat: 62.5
+    lane: 1
+    key: 0
+  - beat: 63
+    lane: 0
+    key: 0
+  - beat: 63.5
+    lane: 1
+    key: 0

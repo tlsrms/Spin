@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe46274bd5245b4d8dfbc4106a27d602, type: 3}
+  m_Name: BackAndForthShow
+  m_EditorClassIdentifier:
+  intensity: 0.6
+  density: 0.26
+  motion: 0.4
+  blendBeats: 2
+  cues:
+  - beat: 0
+    section: Exchange
+    primary: {r: 0.9, g: 0.89, b: 0.85, a: 1}
+    secondary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    energy: 0.38
+    tunnel: 0
+    rays: 0
+    waves: 0.4
+    corona: 0
+  - beat: 16
+    section: Crossing ribbons
+    primary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    secondary: {r: 0.9, g: 0.89, b: 0.85, a: 1}
+    energy: 0.46
+    tunnel: 0
+    rays: 0
+    waves: 0.55
+    corona: 0
+  - beat: 32
+    section: Return
+    primary: {r: 0.9, g: 0.89, b: 0.85, a: 1}
+    secondary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    energy: 0.5
+    tunnel: 0
+    rays: 0
+    waves: 0.65
+    corona: 0
+  - beat: 48
+    section: Settle
+    primary: {r: 0.9, g: 0.89, b: 0.85, a: 1}
+    secondary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    energy: 0.1
+    tunnel: 0
+    rays: 0
+    waves: 0.2
+    corona: 0

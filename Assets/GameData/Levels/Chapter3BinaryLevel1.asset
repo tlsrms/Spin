@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdfce943c6bb5514bfa9f698baff8a2a, type: 3}
+  m_Name: Chapter3BinaryLevel1
+  m_EditorClassIdentifier:
+  number: 1
+  displayName: FIRST PAIR
+  description: "Press E + F together on the blue double ring."
+  tracks:
+  - {fileID: 11400000, guid: e7d5b36f112e5dd99c525c3a04266a58, type: 2}
+  - {fileID: 11400000, guid: 52145134a6f053cf88122c6d8ae5f37c, type: 2}
+  - {fileID: 11400000, guid: d945a2d072d95fa4b360afb62272eb53, type: 2}
+  - {fileID: 11400000, guid: ca1d31c84b485d6f9c288a04d84a55c2, type: 2}

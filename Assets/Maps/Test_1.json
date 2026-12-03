@@ -1,0 +1,37 @@
+{
+    "version": 1,
+    "id": "ac977663563843ffab7b41650054b761",
+    "title": "UNTITLED MAP",
+    "artist": "Test_1",
+    "description": "Testing",
+    "audioFile": "audio-750e1d8868e24b1eb3ddd5c0c1363b48.mp3",
+    "bpm": 105.0,
+    "firstBeatOffset": 0.18,
+    "beatsPerRevolution": 4.0,
+    "notes": [],
+    "sections": [
+        { "beat": 0, "name": "Intro" },
+        { "beat": 16, "name": "Theme" },
+        { "beat": 64, "name": "Build" },
+        { "beat": 80, "name": "Drop 1" },
+        { "beat": 144, "name": "Drop Variation" },
+        { "beat": 208, "name": "Break" },
+        { "beat": 224, "name": "Rebuild" },
+        { "beat": 272, "name": "Breakdown" },
+        { "beat": 288, "name": "Final Build" },
+        { "beat": 304, "name": "Final Drop" },
+        { "beat": 368, "name": "Outro" }
+    ],
+    "effects": [
+        { "beat": 0, "style": 2, "primary": "#5A78EC", "secondary": "#55DCCF", "energy": 0.72, "blendBeats": 0, "zoom": 1.0, "flash": 0, "flashBeats": 0 },
+        { "beat": 64, "style": 2, "primary": "#7D55EC", "secondary": "#BB80FF", "energy": 0.88, "blendBeats": 8, "zoom": 1.0, "flash": 0, "flashBeats": 0 },
+        { "beat": 76, "style": 2, "primary": "#403B94", "secondary": "#7865BC", "energy": 0.48, "blendBeats": 4, "zoom": 1.14, "flash": 0, "flashBeats": 0 },
+        { "beat": 80, "style": 3, "primary": "#FF784A", "secondary": "#FFD68C", "energy": 1.0, "blendBeats": 0, "zoom": 1.14, "flash": 0.9, "flashBeats": 0.4 },
+        { "beat": 80.5, "style": 3, "primary": "#FF784A", "secondary": "#FFD68C", "energy": 0.88, "blendBeats": 7.5, "zoom": 1.0, "flash": 0, "flashBeats": 0 },
+        { "beat": 144, "style": 3, "primary": "#FF5689", "secondary": "#FFBC72", "energy": 0.95, "blendBeats": 2, "zoom": 1.0, "flash": 0, "flashBeats": 0 },
+        { "beat": 208, "style": 4, "primary": "#226EAD", "secondary": "#9BE9FB", "energy": 0.66, "blendBeats": 0, "zoom": 1.0, "flash": 0, "flashBeats": 0 },
+        { "beat": 288, "style": 2, "primary": "#7F54EE", "secondary": "#75F3FF", "energy": 0.83, "blendBeats": 8, "zoom": 1.12, "flash": 0, "flashBeats": 0 },
+        { "beat": 304, "style": 5, "primary": "#C05CFF", "secondary": "#93EDFF", "energy": 1.0, "blendBeats": 0, "zoom": 1.08, "flash": 0.8, "flashBeats": 0.35 },
+        { "beat": 368, "style": 4, "primary": "#5688CA", "secondary": "#9BCDC9", "energy": 0.6, "blendBeats": 8, "zoom": 1.0, "flash": 0, "flashBeats": 0 }
+    ]
+}

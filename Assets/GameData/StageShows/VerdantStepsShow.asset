@@ -1,0 +1,141 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe46274bd5245b4d8dfbc4106a27d602, type: 3}
+  m_Name: VerdantStepsShow
+  m_EditorClassIdentifier:
+  style: 2
+  intensity: 0.92
+  density: 0.76
+  motion: 0.68
+  fadeOutSeconds: 2
+  blendBeats: 2
+  cues:
+  - beat: 0
+    section: INTRO
+    primary: {r: 0.7, g: 0.88, b: 1.0, a: 1}
+    secondary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    energy: 0.144
+    tunnel: 0
+    rays: 0
+    waves: 0.3
+    corona: 0.27215999999999996
+    brightness: 0.4064
+    skyline: 0.372
+    prisms: 0.272
+    confetti: 0
+    nebula: 0.40759999999999996
+    aurora: 0.31479999999999997
+    stardust: 0.2576
+    accretion: 0.2936
+    debris: 0.172
+    jets: 0
+    blendBeats: 0.5
+  - beat: 16
+    section: VERSE
+    primary: {r: 0.18, g: 0.9, b: 0.48, a: 1}
+    secondary: {r: 1.0, g: 0.73, b: 0.38, a: 1}
+    energy: 0.324
+    tunnel: 0
+    rays: 0.243
+    waves: 0.5609999999999999
+    corona: 0.38736000000000004
+    brightness: 0.5144
+    skyline: 0.46199999999999997
+    prisms: 0.362
+    confetti: 0.0972
+    nebula: 0.4796
+    aurora: 0.39580000000000004
+    stardust: 0.3296
+    accretion: 0.4106
+    debris: 0.262
+    jets: 0
+    blendBeats: -1
+  - beat: 32
+    section: ANSWER
+    primary: {r: 0.18, g: 0.9, b: 0.48, a: 1}
+    secondary: {r: 1.0, g: 0.73, b: 0.38, a: 1}
+    energy: 0.41759999999999997
+    tunnel: 0
+    rays: 0.3132
+    waves: 0.5844
+    corona: 0.447264
+    brightness: 0.57056
+    skyline: 0.5087999999999999
+    prisms: 0.4088
+    confetti: 0.12527999999999997
+    nebula: 0.5170399999999999
+    aurora: 0.43792
+    stardust: 0.36704000000000003
+    accretion: 0.47144
+    debris: 0.30879999999999996
+    jets: 0.0676
+    blendBeats: -1
+  - beat: 48
+    section: BUILD
+    primary: {r: 0.18, g: 0.9, b: 0.48, a: 1}
+    secondary: {r: 1.0, g: 0.73, b: 0.38, a: 1}
+    energy: 0.504
+    tunnel: 0
+    rays: 0.378
+    waves: 0.606
+    corona: 0.50256
+    brightness: 0.6224000000000001
+    skyline: 0.552
+    prisms: 0.452
+    confetti: 0.1512
+    nebula: 0.5516
+    aurora: 0.4768
+    stardust: 0.4016
+    accretion: 0.5276000000000001
+    debris: 0.352
+    jets: 0.15400000000000003
+    blendBeats: -1
+  - beat: 64
+    section: FINAL
+    primary: {r: 0.18, g: 0.9, b: 0.48, a: 1}
+    secondary: {r: 1.0, g: 0.73, b: 0.38, a: 1}
+    energy: 0.6911999999999999
+    tunnel: 0
+    rays: 0.5184
+    waves: 0.6527999999999999
+    corona: 0.622368
+    brightness: 0.7347199999999999
+    skyline: 0.6456
+    prisms: 0.5456
+    confetti: 0.20735999999999996
+    nebula: 0.6264799999999999
+    aurora: 0.56104
+    stardust: 0.47648
+    accretion: 0.64928
+    debris: 0.4456
+    jets: 0.34119999999999995
+    blendBeats: -1
+  - beat: 80
+    section: RESOLVE
+    primary: {r: 0.7, g: 0.88, b: 1.0, a: 1}
+    secondary: {r: 0.61, g: 0.39, b: 1.0, a: 1}
+    energy: 0
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.15
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: -1

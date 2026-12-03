@@ -1,0 +1,141 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe46274bd5245b4d8dfbc4106a27d602, type: 3}
+  m_Name: CoreResonanceShow
+  m_EditorClassIdentifier:
+  style: 3
+  intensity: 0.9
+  density: 0.606
+  motion: 0.684
+  fadeOutSeconds: 3.2432432432432434
+  blendBeats: 2
+  cues:
+  - beat: 0
+    section: Converge
+    primary: {r: 0.22, g: 0.82, b: 0.73, a: 1}
+    secondary: {r: 1.0, g: 0.61, b: 0.3, a: 1}
+    energy: 0.62
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.73
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0.7030000000000001
+    debris: 0.645
+    jets: 0.36450000000000005
+    blendBeats: -1
+  - beat: 16
+    section: Converge
+    primary: {r: 0.22, g: 0.82, b: 0.73, a: 1}
+    secondary: {r: 1.0, g: 0.61, b: 0.3, a: 1}
+    energy: 0.6799999999999999
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.76
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0.742
+    debris: 0.69
+    jets: 0.44549999999999995
+    blendBeats: -1
+  - beat: 32
+    section: Relay
+    primary: {r: 0.22, g: 0.82, b: 0.73, a: 1}
+    secondary: {r: 1.0, g: 0.61, b: 0.3, a: 1}
+    energy: 0.74
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.79
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0.7809999999999999
+    debris: 0.7349999999999999
+    jets: 0.5265000000000001
+    blendBeats: -1
+  - beat: 48
+    section: Converge
+    primary: {r: 0.22, g: 0.82, b: 0.73, a: 1}
+    secondary: {r: 1.0, g: 0.61, b: 0.3, a: 1}
+    energy: 0.8
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.8200000000000001
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0.8200000000000001
+    debris: 0.78
+    jets: 0.6075000000000002
+    blendBeats: -1
+  - beat: 64
+    section: Slingshot
+    primary: {r: 0.22, g: 0.82, b: 0.73, a: 1}
+    secondary: {r: 1.0, g: 0.61, b: 0.3, a: 1}
+    energy: 0.85
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.845
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0.8525
+    debris: 0.8174999999999999
+    jets: 0.675
+    blendBeats: -1
+  - beat: 80
+    section: Dock
+    primary: {r: 0.22, g: 0.82, b: 0.73, a: 1}
+    secondary: {r: 1.0, g: 0.61, b: 0.3, a: 1}
+    energy: 0.16
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.5
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0
+    accretion: 0.404
+    debris: 0.3
+    jets: 0.0
+    blendBeats: -1

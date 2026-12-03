@@ -1,0 +1,157 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1dc58a5d4f8509cad797db092c17775, type: 3}
+  m_Name: MoonlitSteps
+  m_EditorClassIdentifier:
+  displayName: MOONLIT STEPS
+  progressId: e07a061485b95109ab230619b6a211c3
+  artist: SPIN / Original prototype audio
+  music: {fileID: 8300000, guid: 6926f9ccbdb6559a84fd588d27418a9c, type: 3}
+  stageShow: {fileID: 11400000, guid: f697d88b99c85b31ab5e4667cae872a0, type: 2}
+  bpm: 116
+  firstBeatOffset: 0
+  beatsPerRevolution: 4
+  perfectWindowMs: 30
+  goodWindowMs: 50
+  countInBeats: 4
+  lanes:
+  - id: ring-1
+    firstKey: F
+    secondKey: E
+    radius: 0.48
+    color: {r: .38, g: .68, b: 1, a: 1}
+  - id: ring-2
+    firstKey: J
+    secondKey: I
+    radius: 0.8
+    color: {r: .95, g: .73, b: .38, a: 1}
+  notes:
+  - beat: 0
+    lane: 0
+    key: 0
+  - beat: 2
+    lane: 1
+    key: 1
+  - beat: 4
+    lane: 1
+    key: 1
+  - beat: 6
+    lane: 0
+    key: 0
+  - beat: 8
+    lane: 0
+    key: 0
+  - beat: 10
+    lane: 1
+    key: 1
+  - beat: 12
+    lane: 1
+    key: 1
+  - beat: 14
+    lane: 0
+    key: 0
+  - beat: 16
+    lane: 0
+    key: 0
+  - beat: 17
+    lane: 1
+    key: 1
+  - beat: 18
+    lane: 0
+    key: 0
+  - beat: 19
+    lane: 1
+    key: 1
+  - beat: 20
+    lane: 0
+    key: 0
+  - beat: 21
+    lane: 0
+    key: 0
+  - beat: 22
+    lane: 1
+    key: 1
+  - beat: 23
+    lane: 1
+    key: 1
+  - beat: 24
+    lane: 1
+    key: 1
+  - beat: 25
+    lane: 0
+    key: 0
+  - beat: 26
+    lane: 1
+    key: 1
+  - beat: 27
+    lane: 0
+    key: 0
+  - beat: 28
+    lane: 1
+    key: 1
+  - beat: 29
+    lane: 1
+    key: 1
+  - beat: 30
+    lane: 0
+    key: 0
+  - beat: 31
+    lane: 0
+    key: 0
+  - beat: 32
+    lane: 0
+    key: 0
+  - beat: 33
+    lane: 1
+    key: 1
+  - beat: 34
+    lane: 0
+    key: 0
+  - beat: 35
+    lane: 1
+    key: 1
+  - beat: 36
+    lane: 0
+    key: 0
+  - beat: 37
+    lane: 0
+    key: 0
+  - beat: 38
+    lane: 1
+    key: 1
+  - beat: 39
+    lane: 1
+    key: 1
+  - beat: 40
+    lane: 1
+    key: 1
+  - beat: 41
+    lane: 0
+    key: 0
+  - beat: 42
+    lane: 1
+    key: 1
+  - beat: 43
+    lane: 0
+    key: 0
+  - beat: 44
+    lane: 1
+    key: 1
+  - beat: 45
+    lane: 1
+    key: 1
+  - beat: 46
+    lane: 0
+    key: 0
+  - beat: 47
+    lane: 0
+    key: 0

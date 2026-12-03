@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe46274bd5245b4d8dfbc4106a27d602, type: 3}
+  m_Name: LunarHarmonyShow
+  m_EditorClassIdentifier:
+  style: 4
+  intensity: 0.87
+  density: 0.52
+  motion: 0.5
+  fadeOutSeconds: 3
+  blendBeats: 2
+  cues:
+  - beat: 0
+    section: Unison
+    primary: {r: 0.76, g: 0.85, b: 0.94, a: 1}
+    secondary: {r: 0.94, g: 0.79, b: 0.54, a: 1}
+    energy: 0.53
+    tunnel: 0
+    rays: 0
+    waves: 0.5509999999999999
+    corona: 0.618
+    brightness: 0.82
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0.6385000000000001
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 2
+  - beat: 16
+    section: Unison
+    primary: {r: 0.76, g: 0.85, b: 0.94, a: 1}
+    secondary: {r: 0.94, g: 0.79, b: 0.54, a: 1}
+    energy: 0.555
+    tunnel: 0
+    rays: 0
+    waves: 0.5685
+    corona: 0.633
+    brightness: 0.82
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0.64975
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 2
+  - beat: 32
+    section: Current
+    primary: {r: 0.76, g: 0.85, b: 0.94, a: 1}
+    secondary: {r: 0.42, g: 0.82, b: 0.74, a: 1}
+    energy: 0.5800000000000001
+    tunnel: 0
+    rays: 0
+    waves: 0.5860000000000001
+    corona: 0.648
+    brightness: 0.82
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0.661
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 2
+  - beat: 48
+    section: Unison
+    primary: {r: 0.76, g: 0.85, b: 0.94, a: 1}
+    secondary: {r: 0.94, g: 0.79, b: 0.54, a: 1}
+    energy: 0.605
+    tunnel: 0
+    rays: 0
+    waves: 0.6034999999999999
+    corona: 0.663
+    brightness: 0.82
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0.67225
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 2
+  - beat: 64
+    section: Resolve
+    primary: {r: 0.76, g: 0.85, b: 0.94, a: 1}
+    secondary: {r: 0.42, g: 0.82, b: 0.74, a: 1}
+    energy: 0.12
+    tunnel: 0
+    rays: 0
+    waves: 0.264
+    corona: 0.372
+    brightness: 0.45
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0.454
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 0.5

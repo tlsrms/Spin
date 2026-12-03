@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe46274bd5245b4d8dfbc4106a27d602, type: 3}
+  m_Name: TogetherWeGlowShow
+  m_EditorClassIdentifier:
+  style: 1
+  intensity: 0.88
+  density: 0.8
+  motion: 0.8200000000000001
+  fadeOutSeconds: 2.5
+  blendBeats: 2
+  cues:
+  - beat: 0
+    section: Together 1
+    primary: {r: 0.9, g: 0.89, b: 0.85, a: 1}
+    secondary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    energy: 0.42
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.82
+    skyline: 0.4
+    prisms: 0.4
+    confetti: 0.0
+    blendBeats: -1
+  - beat: 16
+    section: Together 2
+    primary: {r: 1.0, g: 0.42, b: 0.34, a: 1}
+    secondary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    energy: 0.51
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.82
+    skyline: 0.46
+    prisms: 0.48
+    confetti: 0.096
+    blendBeats: -1
+  - beat: 32
+    section: Chase 3
+    primary: {r: 0.9, g: 0.89, b: 0.85, a: 1}
+    secondary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    energy: 0.6
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.82
+    skyline: 0.52
+    prisms: 0.5599999999999999
+    confetti: 0.192
+    blendBeats: -1
+  - beat: 48
+    section: Together 4
+    primary: {r: 1.0, g: 0.42, b: 0.34, a: 1}
+    secondary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    energy: 0.69
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.82
+    skyline: 0.5800000000000001
+    prisms: 0.6400000000000001
+    confetti: 0.28800000000000003
+    blendBeats: -1
+  - beat: 64
+    section: Spark 5
+    primary: {r: 0.9, g: 0.89, b: 0.85, a: 1}
+    secondary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    energy: 0.78
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.82
+    skyline: 0.64
+    prisms: 0.7200000000000001
+    confetti: 0.384
+    blendBeats: -1
+  - beat: 80
+    section: Together 6
+    primary: {r: 1.0, g: 0.42, b: 0.34, a: 1}
+    secondary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    energy: 0.8699999999999999
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.82
+    skyline: 0.7
+    prisms: 0.8
+    confetti: 0.48
+    blendBeats: -1
+  - beat: 96
+    section: Settle
+    primary: {r: 1.0, g: 0.42, b: 0.34, a: 1}
+    secondary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    energy: 0.06
+    tunnel: 0
+    rays: 0
+    waves: 0
+    corona: 0
+    brightness: 0.25
+    skyline: 0.18
+    prisms: 0.08
+    confetti: 0
+    blendBeats: 0.5

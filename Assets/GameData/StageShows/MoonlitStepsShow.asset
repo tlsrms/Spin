@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe46274bd5245b4d8dfbc4106a27d602, type: 3}
+  m_Name: MoonlitStepsShow
+  m_EditorClassIdentifier:
+  style: 4
+  intensity: 0.87
+  density: 0.52
+  motion: 0.5
+  fadeOutSeconds: 3
+  blendBeats: 2
+  cues:
+  - beat: 0
+    section: Breathe
+    primary: {r: 0.76, g: 0.85, b: 0.94, a: 1}
+    secondary: {r: 0.42, g: 0.82, b: 0.74, a: 1}
+    energy: 0.3
+    tunnel: 0
+    rays: 0
+    waves: 0.39
+    corona: 0.48
+    brightness: 0.82
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0.535
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 2
+  - beat: 16
+    section: Drift
+    primary: {r: 0.76, g: 0.85, b: 0.94, a: 1}
+    secondary: {r: 0.42, g: 0.82, b: 0.74, a: 1}
+    energy: 0.325
+    tunnel: 0
+    rays: 0
+    waves: 0.4075
+    corona: 0.495
+    brightness: 0.82
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0.54625
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 2
+  - beat: 32
+    section: Drift
+    primary: {r: 0.76, g: 0.85, b: 0.94, a: 1}
+    secondary: {r: 0.42, g: 0.82, b: 0.74, a: 1}
+    energy: 0.35
+    tunnel: 0
+    rays: 0
+    waves: 0.42499999999999993
+    corona: 0.51
+    brightness: 0.82
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0.5575
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 2
+  - beat: 48
+    section: Afterglow
+    primary: {r: 0.76, g: 0.85, b: 0.94, a: 1}
+    secondary: {r: 0.42, g: 0.82, b: 0.74, a: 1}
+    energy: 0.04
+    tunnel: 0
+    rays: 0
+    waves: 0.208
+    corona: 0.324
+    brightness: 0.45
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    nebula: 0
+    aurora: 0
+    stardust: 0.41800000000000004
+    accretion: 0
+    debris: 0
+    jets: 0
+    blendBeats: 0.5

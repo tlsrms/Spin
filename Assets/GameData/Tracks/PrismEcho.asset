@@ -1,0 +1,243 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1dc58a5d4f8509cad797db092c17775, type: 3}
+  m_Name: PrismEcho
+  m_EditorClassIdentifier:
+  displayName: PRISM ECHO
+  description: "Press E + F together on the blue double ring. Listen for the first answer."
+  progressId: e7d5b36f112e5dd99c525c3a04266a58
+  artist: SPIN / Original prototype audio
+  music: {fileID: 8300000, guid: 2b5e0f3bfd135081a528027c97ea063d, type: 3}
+  stageShow: {fileID: 11400000, guid: 6384b41e176554c6a9a10ffd2a281647, type: 2}
+  bpm: 104
+  firstBeatOffset: 0
+  beatsPerRevolution: 4
+  perfectWindowMs: 30
+  goodWindowMs: 50
+  countInBeats: 4
+  lanes:
+  - id: ring-1
+    firstKey: F
+    secondKey: E
+    radius: 0.48
+    color: {r: 0.38, g: 0.68, b: 1.0, a: 1}
+  - id: ring-2
+    firstKey: J
+    secondKey: I
+    radius: 0.8
+    color: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+  notes:
+  - beat: 0
+    lane: 0
+    key: 0
+  - beat: 1
+    lane: 1
+    key: 0
+  - beat: 2
+    lane: 0
+    key: 0
+  - beat: 3
+    lane: 1
+    key: 0
+  - beat: 4
+    lane: 0
+    key: 0
+  - beat: 5
+    lane: 1
+    key: 0
+  - beat: 6
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 7
+    lane: 1
+    key: 0
+  - beat: 8
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 9
+    lane: 1
+    key: 0
+  - beat: 10
+    lane: 0
+    key: 0
+  - beat: 11
+    lane: 1
+    key: 0
+  - beat: 12
+    lane: 0
+    key: 0
+  - beat: 13
+    lane: 1
+    key: 0
+  - beat: 14
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 15
+    lane: 1
+    key: 0
+  - beat: 16
+    lane: 0
+    key: 0
+  - beat: 17.5
+    lane: 1
+    key: 0
+  - beat: 18.5
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 19
+    lane: 1
+    key: 0
+  - beat: 20
+    lane: 0
+    key: 0
+  - beat: 21
+    lane: 1
+    key: 0
+  - beat: 22
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 23
+    lane: 1
+    key: 0
+  - beat: 24
+    lane: 0
+    key: 0
+  - beat: 25
+    lane: 1
+    key: 0
+  - beat: 26
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 27
+    lane: 1
+    key: 0
+  - beat: 28
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 29
+    lane: 1
+    key: 0
+  - beat: 30
+    lane: 0
+    key: 0
+  - beat: 31
+    lane: 1
+    key: 0
+  - beat: 32
+    lane: 0
+    key: 0
+  - beat: 33
+    lane: 1
+    key: 0
+  - beat: 34
+    lane: 0
+    key: 0
+  - beat: 35
+    lane: 1
+    key: 0
+  - beat: 36
+    lane: 0
+    key: 0
+  - beat: 37
+    lane: 1
+    key: 0
+  - beat: 38
+    lane: 0
+    key: 0
+  - beat: 39
+    lane: 1
+    key: 0
+  - beat: 40
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 41.5
+    lane: 1
+    key: 0
+  - beat: 42.5
+    lane: 0
+    key: 0
+  - beat: 43.5
+    lane: 1
+    key: 0
+  - beat: 44
+    lane: 0
+    key: 0
+  - beat: 45.5
+    lane: 1
+    key: 0
+  - beat: 46.5
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 47
+    lane: 1
+    key: 0
+  - beat: 48
+    lane: 0
+    key: 0
+  - beat: 49.5
+    lane: 1
+    key: 0
+  - beat: 50.5
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 51
+    lane: 1
+    key: 0
+  - beat: 52
+    lane: 0
+    key: 0
+  - beat: 53
+    lane: 1
+    key: 0
+  - beat: 54
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 55
+    lane: 1
+    key: 0
+  - beat: 56
+    lane: 0
+    key: 0
+  - beat: 57
+    lane: 1
+    key: 0
+  - beat: 58
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 59
+    lane: 1
+    key: 0
+  - beat: 60
+    lane: 0
+    key: 0
+    kind: 3
+  - beat: 61
+    lane: 1
+    key: 0
+  - beat: 62
+    lane: 0
+    key: 0
+  - beat: 63
+    lane: 1
+    key: 0

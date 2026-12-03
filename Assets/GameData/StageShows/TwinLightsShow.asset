@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe46274bd5245b4d8dfbc4106a27d602, type: 3}
+  m_Name: TwinLightsShow
+  m_EditorClassIdentifier:
+  style: 0
+  intensity: 0.62
+  density: 0.3
+  motion: 0.32
+  fadeOutSeconds: 1.8
+  blendBeats: 2
+  cues:
+  - beat: 0
+    section: Twin Lights
+    primary: {r: 0.9, g: 0.89, b: 0.85, a: 1}
+    secondary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    energy: 0.3
+    tunnel: 0
+    rays: 0
+    waves: 0.3
+    corona: 0.12
+    brightness: 0.7
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    blendBeats: -1
+  - beat: 16
+    section: Twin Lights
+    primary: {r: 0.9, g: 0.89, b: 0.85, a: 1}
+    secondary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    energy: 0.33999999999999997
+    tunnel: 0
+    rays: 0
+    waves: 0.38
+    corona: 0.12
+    brightness: 0.7
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    blendBeats: -1
+  - beat: 32
+    section: Settle
+    primary: {r: 0.9, g: 0.89, b: 0.85, a: 1}
+    secondary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    energy: 0.04
+    tunnel: 0
+    rays: 0
+    waves: 0.15
+    corona: 0
+    brightness: 0.25
+    skyline: 0
+    prisms: 0
+    confetti: 0
+    blendBeats: 0.5

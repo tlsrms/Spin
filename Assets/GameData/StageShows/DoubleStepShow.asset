@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe46274bd5245b4d8dfbc4106a27d602, type: 3}
+  m_Name: DoubleStepShow
+  m_EditorClassIdentifier:
+  intensity: 0.7
+  density: 0.38
+  motion: 0.5
+  blendBeats: 2
+  cues:
+  - beat: 0
+    section: Alternating pulse
+    primary: {r: 0.9, g: 0.89, b: 0.85, a: 1}
+    secondary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    energy: 0.42
+    tunnel: 0.08
+    rays: 0
+    waves: 0.35
+    corona: 0.15
+  - beat: 16
+    section: Double F
+    primary: {r: 0.9, g: 0.89, b: 0.85, a: 1}
+    secondary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    energy: 0.48
+    tunnel: 0.16
+    rays: 0
+    waves: 0.35
+    corona: 0.25
+  - beat: 32
+    section: Double J
+    primary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    secondary: {r: 0.9, g: 0.89, b: 0.85, a: 1}
+    energy: 0.54
+    tunnel: 0.22
+    rays: 0
+    waves: 0.4
+    corona: 0.32
+  - beat: 48
+    section: Join the pulse
+    primary: {r: 0.9, g: 0.89, b: 0.85, a: 1}
+    secondary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    energy: 0.58
+    tunnel: 0.25
+    rays: 0
+    waves: 0.45
+    corona: 0.4
+  - beat: 64
+    section: Settle
+    primary: {r: 0.9, g: 0.89, b: 0.85, a: 1}
+    secondary: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+    energy: 0.1
+    tunnel: 0
+    rays: 0
+    waves: 0.2
+    corona: 0

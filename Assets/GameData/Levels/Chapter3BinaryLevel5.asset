@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdfce943c6bb5514bfa9f698baff8a2a, type: 3}
+  m_Name: Chapter3BinaryLevel5
+  m_EditorClassIdentifier:
+  number: 5
+  displayName: BINARY BLOOM
+  description: "Combine a double ring with an opposite tap and carry the rhythm through holds."
+  tracks:
+  - {fileID: 11400000, guid: 731e80d93c8a501ab2ad1848b2e8fb5e, type: 2}
+  - {fileID: 11400000, guid: e98c25f57a9d5097a70c4951863a3b93, type: 2}
+  - {fileID: 11400000, guid: 43dc3a9ddc6054c280b323b5545d2d1e, type: 2}
+  - {fileID: 11400000, guid: cae4f747747155189bc82826655f6f7c, type: 2}

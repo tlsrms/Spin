@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdfce943c6bb5514bfa9f698baff8a2a, type: 3}
+  m_Name: Level4
+  m_EditorClassIdentifier:
+  number: 4
+  displayName: PRISM PARADE
+  tracks:
+  - {fileID: 11400000, guid: 52f31ad3ddc35f819a526b92ea50d70e, type: 2}
+  - {fileID: 11400000, guid: 09009b4b81675aba877e36b97aac9092, type: 2}
+  - {fileID: 11400000, guid: a0527ad7fef95e14a66dae58bbc4cf1e, type: 2}
+  - {fileID: 11400000, guid: a2224000bc055962b1ad29d01d81b997, type: 2}
+  - {fileID: 11400000, guid: cd2509d32c4b53c1a3aed4f9cb91219f, type: 2}
+  - {fileID: 11400000, guid: be5bd7f8bee95065ae79feed34d053ac, type: 2}

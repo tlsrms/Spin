@@ -1,0 +1,550 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1dc58a5d4f8509cad797db092c17775, type: 3}
+  m_Name: FourfoldBloom
+  m_EditorClassIdentifier:
+  displayName: FOURFOLD BLOOM
+  description: "128 BPM / DRIVE_ANTHEM. Combine companion answers, held notes and clear outer-orbit reversals."
+  progressId: 163b8f7d90905947b8f76cb64d5a0b44
+  artist: SPIN / Original prototype audio
+  music: {fileID: 8300000, guid: c0308e0e051e5e26a06518c4bffcd6ce, type: 3}
+  stageShow: {fileID: 11400000, guid: e6c025dde5065f448947e2afda8875f8, type: 2}
+  bpm: 128
+  firstBeatOffset: 0
+  beatsPerRevolution: 4
+  perfectWindowMs: 30
+  goodWindowMs: 50
+  countInBeats: 4
+  lanes:
+  - id: ring-1
+    firstKey: F
+    secondKey: E
+    radius: 0.48
+    color: {r: .38, g: .68, b: 1, a: 1}
+  - id: ring-2
+    firstKey: J
+    secondKey: I
+    radius: 0.8
+    color: {r: .95, g: .73, b: .38, a: 1}
+  notes:
+  - beat: 0
+    lane: 0
+    key: 0
+  - beat: 2
+    lane: 1
+    key: 0
+  - beat: 4
+    lane: 1
+    key: 0
+  - beat: 6
+    lane: 0
+    key: 0
+  - beat: 8
+    lane: 0
+    key: 0
+  - beat: 10
+    lane: 1
+    key: 0
+  - beat: 12
+    lane: 1
+    key: 0
+  - beat: 14
+    lane: 0
+    key: 0
+  - beat: 16
+    lane: 1
+    key: 0
+  - beat: 17
+    lane: 0
+    key: 0
+  - beat: 18
+    lane: 1
+    key: 0
+  - beat: 19
+    lane: 0
+    key: 1
+  - beat: 20
+    lane: 1
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 21
+    lane: 1
+    key: 1
+  - beat: 22
+    lane: 0
+    key: 0
+  - beat: 23
+    lane: 1
+    key: 0
+  - beat: 24
+    lane: 1
+    key: 0
+  - beat: 25
+    lane: 0
+    key: 1
+  - beat: 26
+    lane: 1
+    key: 1
+  - beat: 26
+    lane: 0
+    key: 0
+  - beat: 27
+    lane: 0
+    key: 1
+  - beat: 28
+    lane: 0
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 29
+    lane: 1
+    key: 0
+  - beat: 30
+    lane: 1
+    key: 0
+  - beat: 31
+    lane: 1
+    key: 0
+  - beat: 32
+    lane: 1
+    key: 0
+  - beat: 33
+    lane: 1
+    key: 0
+  - beat: 34
+    lane: 0
+    key: 0
+  - beat: 35
+    lane: 1
+    key: 1
+  - beat: 36
+    lane: 0
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 37
+    lane: 0
+    key: 1
+  - beat: 38
+    lane: 1
+    key: 0
+  - beat: 39
+    lane: 0
+    key: 0
+  - beat: 40
+    lane: 1
+    key: 0
+  - beat: 41
+    lane: 1
+    key: 1
+  - beat: 42
+    lane: 0
+    key: 1
+  - beat: 42
+    lane: 1
+    key: 0
+  - beat: 43
+    lane: 1
+    key: 1
+  - beat: 44
+    lane: 1
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 45
+    lane: 0
+    key: 0
+  - beat: 46
+    lane: 0
+    key: 0
+  - beat: 47
+    lane: 0
+    key: 0
+  - beat: 48
+    lane: 1
+    key: 0
+  - beat: 49
+    lane: 0
+    key: 0
+  - beat: 50
+    lane: 1
+    key: 0
+  - beat: 51
+    lane: 0
+    key: 1
+  - beat: 52
+    lane: 1
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 53
+    lane: 1
+    key: 1
+  - beat: 54
+    lane: 0
+    key: 0
+  - beat: 55
+    lane: 1
+    key: 0
+  - beat: 56
+    lane: 1
+    key: 0
+  - beat: 57
+    lane: 0
+    key: 1
+  - beat: 58
+    lane: 1
+    key: 1
+  - beat: 58
+    lane: 0
+    key: 0
+  - beat: 59
+    lane: 0
+    key: 1
+  - beat: 60
+    lane: 0
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 61
+    lane: 1
+    key: 0
+  - beat: 62
+    lane: 1
+    key: 0
+  - beat: 63
+    lane: 1
+    key: 0
+  - beat: 64
+    lane: 1
+    key: 0
+  - beat: 65
+    lane: 1
+    key: 0
+  - beat: 66
+    lane: 0
+    key: 0
+  - beat: 67
+    lane: 1
+    key: 1
+  - beat: 68
+    lane: 0
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 69
+    lane: 0
+    key: 1
+  - beat: 70
+    lane: 1
+    key: 0
+  - beat: 71
+    lane: 0
+    key: 0
+  - beat: 72
+    lane: 1
+    key: 0
+  - beat: 73
+    lane: 1
+    key: 1
+  - beat: 74
+    lane: 0
+    key: 1
+  - beat: 74
+    lane: 1
+    key: 0
+  - beat: 75
+    lane: 1
+    key: 1
+  - beat: 76
+    lane: 1
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 77
+    lane: 0
+    key: 0
+  - beat: 78
+    lane: 0
+    key: 0
+  - beat: 79
+    lane: 0
+    key: 0
+  - beat: 80
+    lane: 1
+    key: 0
+  - beat: 82
+    lane: 0
+    key: 0
+  - beat: 84
+    lane: 0
+    key: 0
+  - beat: 86
+    lane: 1
+    key: 0
+  - beat: 88
+    lane: 1
+    key: 0
+  - beat: 90
+    lane: 0
+    key: 0
+  - beat: 92
+    lane: 0
+    key: 0
+  - beat: 94
+    lane: 1
+    key: 0
+  - beat: 96
+    lane: 1
+    key: 0
+  - beat: 97
+    lane: 1
+    key: 0
+  - beat: 98
+    lane: 0
+    key: 0
+  - beat: 99
+    lane: 1
+    key: 1
+  - beat: 100
+    lane: 0
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 101
+    lane: 0
+    key: 1
+  - beat: 102
+    lane: 1
+    key: 0
+  - beat: 103
+    lane: 0
+    key: 0
+  - beat: 104
+    lane: 1
+    key: 0
+  - beat: 105
+    lane: 1
+    key: 1
+  - beat: 106
+    lane: 0
+    key: 1
+  - beat: 106
+    lane: 1
+    key: 0
+  - beat: 107
+    lane: 1
+    key: 1
+  - beat: 108
+    lane: 1
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 109
+    lane: 0
+    key: 0
+  - beat: 110
+    lane: 0
+    key: 0
+  - beat: 111
+    lane: 0
+    key: 0
+  - beat: 112
+    lane: 1
+    key: 0
+  - beat: 113
+    lane: 0
+    key: 0
+  - beat: 114
+    lane: 1
+    key: 0
+  - beat: 115
+    lane: 0
+    key: 1
+  - beat: 116
+    lane: 1
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 117
+    lane: 1
+    key: 1
+  - beat: 118
+    lane: 0
+    key: 0
+  - beat: 119
+    lane: 1
+    key: 0
+  - beat: 120
+    lane: 1
+    key: 0
+  - beat: 121
+    lane: 0
+    key: 1
+  - beat: 122
+    lane: 1
+    key: 1
+  - beat: 122
+    lane: 0
+    key: 0
+  - beat: 123
+    lane: 0
+    key: 1
+  - beat: 124
+    lane: 0
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 125
+    lane: 1
+    key: 0
+  - beat: 126
+    lane: 1
+    key: 0
+  - beat: 127
+    lane: 1
+    key: 0
+  - beat: 128
+    lane: 1
+    key: 0
+  - beat: 129
+    lane: 1
+    key: 0
+  - beat: 130
+    lane: 0
+    key: 0
+  - beat: 131
+    lane: 1
+    key: 1
+  - beat: 132
+    lane: 0
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 133
+    lane: 0
+    key: 1
+  - beat: 134
+    lane: 1
+    key: 0
+  - beat: 135
+    lane: 0
+    key: 0
+  - beat: 136
+    lane: 1
+    key: 0
+  - beat: 137
+    lane: 1
+    key: 1
+  - beat: 138
+    lane: 0
+    key: 1
+  - beat: 138
+    lane: 1
+    key: 0
+  - beat: 139
+    lane: 1
+    key: 1
+  - beat: 140
+    lane: 1
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 141
+    lane: 0
+    key: 0
+  - beat: 142
+    lane: 0
+    key: 0
+  - beat: 143
+    lane: 0
+    key: 0
+  - beat: 144
+    lane: 1
+    key: 0
+  - beat: 145
+    lane: 0
+    key: 0
+  - beat: 146
+    lane: 1
+    key: 0
+  - beat: 147
+    lane: 0
+    key: 1
+  - beat: 148
+    lane: 1
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 149
+    lane: 1
+    key: 1
+  - beat: 150
+    lane: 0
+    key: 0
+  - beat: 151
+    lane: 1
+    key: 0
+  - beat: 152
+    lane: 1
+    key: 0
+  - beat: 153
+    lane: 0
+    key: 1
+  - beat: 154
+    lane: 1
+    key: 1
+  - beat: 154
+    lane: 0
+    key: 0
+  - beat: 155
+    lane: 0
+    key: 1
+  - beat: 156
+    lane: 0
+    key: 0
+    kind: 1
+    durationBeats: 2
+  - beat: 157
+    lane: 1
+    key: 0
+  - beat: 158
+    lane: 1
+    key: 0
+  - beat: 159
+    lane: 1
+    key: 0
+  - beat: 160
+    lane: 0
+    key: 0
+  - beat: 162
+    lane: 1
+    key: 0
+  - beat: 164
+    lane: 1
+    key: 0
+  - beat: 166
+    lane: 0
+    key: 0
+  - beat: 168
+    lane: 0
+    key: 0
+  - beat: 170
+    lane: 1
+    key: 0
+  - beat: 172
+    lane: 1
+    key: 0
+  - beat: 174
+    lane: 0
+    key: 0

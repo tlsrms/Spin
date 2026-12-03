@@ -1,0 +1,213 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1dc58a5d4f8509cad797db092c17775, type: 3}
+  m_Name: AlternatingArcs
+  m_EditorClassIdentifier:
+  displayName: ALTERNATING ARCS
+  description: "102 BPM / STRINGS. Learn short F/J holds in an uncluttered melody."
+  progressId: 028512089b165fb3a165f7b7ca97aa58
+  artist: SPIN / Original prototype audio
+  music: {fileID: 8300000, guid: 7dfade86896b5528b03633dffe3eab3e, type: 3}
+  stageShow: {fileID: 11400000, guid: 37785b6c94785a40b34e3ec5856acf7e, type: 2}
+  bpm: 102
+  firstBeatOffset: 0
+  beatsPerRevolution: 4
+  perfectWindowMs: 30
+  goodWindowMs: 50
+  countInBeats: 4
+  lanes:
+  - id: ring-1
+    firstKey: F
+    secondKey: E
+    radius: 0.48
+    color: {r: 0.38, g: 0.68, b: 1.0, a: 1}
+  - id: ring-2
+    firstKey: J
+    secondKey: I
+    radius: 0.8
+    color: {r: 0.95, g: 0.73, b: 0.38, a: 1}
+  notes:
+  - beat: 0
+    lane: 0
+    key: 0
+    kind: 1
+    durationBeats: 1
+  - beat: 3
+    lane: 1
+    key: 0
+  - beat: 4
+    lane: 1
+    key: 0
+  - beat: 6
+    lane: 0
+    key: 0
+  - beat: 7
+    lane: 1
+    key: 0
+  - beat: 8
+    lane: 1
+    key: 0
+    kind: 1
+    durationBeats: 1
+  - beat: 9
+    lane: 0
+    key: 0
+  - beat: 11
+    lane: 1
+    key: 0
+  - beat: 12
+    lane: 0
+    key: 0
+  - beat: 14
+    lane: 1
+    key: 0
+  - beat: 15
+    lane: 1
+    key: 0
+  - beat: 16
+    lane: 0
+    key: 0
+    kind: 1
+    durationBeats: 1
+  - beat: 17
+    lane: 1
+    key: 0
+  - beat: 19
+    lane: 0
+    key: 0
+  - beat: 20
+    lane: 1
+    key: 0
+  - beat: 22
+    lane: 1
+    key: 0
+  - beat: 23
+    lane: 0
+    key: 0
+  - beat: 24
+    lane: 1
+    key: 0
+    kind: 1
+    durationBeats: 1
+  - beat: 25
+    lane: 0
+    key: 0
+  - beat: 27
+    lane: 1
+    key: 0
+  - beat: 28
+    lane: 1
+    key: 0
+  - beat: 30
+    lane: 0
+    key: 0
+  - beat: 31
+    lane: 1
+    key: 0
+  - beat: 32
+    lane: 0
+    key: 0
+    kind: 1
+    durationBeats: 1
+  - beat: 33
+    lane: 1
+    key: 0
+  - beat: 35
+    lane: 0
+    key: 0
+  - beat: 36
+    lane: 1
+    key: 0
+  - beat: 38
+    lane: 1
+    key: 0
+  - beat: 39
+    lane: 0
+    key: 0
+  - beat: 40
+    lane: 1
+    key: 0
+    kind: 1
+    durationBeats: 1
+  - beat: 43
+    lane: 0
+    key: 0
+  - beat: 44
+    lane: 1
+    key: 0
+  - beat: 46
+    lane: 0
+    key: 0
+  - beat: 47
+    lane: 1
+    key: 0
+  - beat: 48
+    lane: 0
+    key: 0
+  - beat: 50
+    lane: 1
+    key: 0
+  - beat: 52
+    lane: 1
+    key: 0
+  - beat: 54
+    lane: 0
+    key: 0
+  - beat: 56
+    lane: 1
+    key: 0
+  - beat: 58
+    lane: 1
+    key: 0
+  - beat: 60
+    lane: 0
+    key: 0
+  - beat: 62
+    lane: 1
+    key: 0
+  - beat: 64
+    lane: 0
+    key: 0
+    kind: 1
+    durationBeats: 1
+  - beat: 67
+    lane: 1
+    key: 0
+  - beat: 68
+    lane: 1
+    key: 0
+  - beat: 70
+    lane: 0
+    key: 0
+  - beat: 71
+    lane: 1
+    key: 0
+  - beat: 72
+    lane: 1
+    key: 0
+    kind: 1
+    durationBeats: 1
+  - beat: 73
+    lane: 0
+    key: 0
+  - beat: 75
+    lane: 1
+    key: 0
+  - beat: 76
+    lane: 0
+    key: 0
+  - beat: 78
+    lane: 1
+    key: 0
+  - beat: 79
+    lane: 1
+    key: 0
