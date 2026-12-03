@@ -18,3 +18,4 @@ MonoBehaviour:
   - {fileID: 11400000, guid: c6ac77fb69d652f895bde31096e08257, type: 2}
   selectionScene: Assets/Scenes/StageSelect.unity
   gameplayScene: Assets/Scenes/SpinPrototype.unity
+  hubScene: Assets/Scenes/BroadcastHub.unity

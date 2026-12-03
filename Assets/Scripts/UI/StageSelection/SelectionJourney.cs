@@ -1,10 +1,11 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 namespace Spin.Rhythm
 {
-    // One scene owns title travel, galaxy selection and stage entry.
+    // The title and frequency map share the cockpit art and its selection transitions.
     public sealed class SelectionJourney : MonoBehaviour
     {
         private enum Page { Title, Chapters, Stages }
@@ -20,7 +21,7 @@ namespace Spin.Rhythm
         [SerializeField] private Text chapterDescription;
         [SerializeField] private Button previousGalaxy;
         [SerializeField] private Button nextGalaxy;
-        private const float ClusterDuration = .65f;
+        [SerializeField, Min(.1f)] private float clusterDuration = .65f;
         [SerializeField, Min(.1f)] private float chapterDuration = .5f;
         private List<ChapterGalaxy> galaxies;
         private Page page;
@@ -28,6 +29,7 @@ namespace Spin.Rhythm
         private float depth, fromDepth, toDepth, travel = 1f;
         private bool IsTransitioning => travel < 1f;
         private MapEditorController editor;
+        private bool loadingHub;
 
         private void Start()
         {
@@ -43,24 +45,19 @@ namespace Spin.Rhythm
             if (!title.Initialize()) { enabled = false; return; }
             galaxies = StageCatalogBuilder.Build(catalog);
             galaxies.Sort((left, right) => left.Chapter.Number.CompareTo(right.Chapter.Number));
-            chapterIndex = galaxies.Count == 0 ? GalaxyMapGraphic.MapEditorIndex : 0;
+            chapterIndex = galaxies.Count == 0 ? space.FirstIndex : 0;
             space.Configure(galaxies);
             space.GalaxyClicked += PickGalaxy;
             stages.ExitChapterRequested += LeaveChapter;
             Cursor.visible = false;
 
-            bool resume = StageSelectionState.ConsumeReturn();
-            if (resume)
+            bool showFrequencies = StageSelectionState.ConsumeFrequencies();
+            if (showFrequencies)
             {
                 int remembered = galaxies.FindIndex(galaxy => galaxy.Contains(StageSelectionState.SelectedTrack));
                 if (remembered >= 0) chapterIndex = remembered;
             }
-            if (resume && galaxies.Count > 0 && !stages.OpenChapter(galaxies[chapterIndex], true))
-            {
-                // A level binding error must not disable the title's keyboard controls.
-                resume = false;
-            }
-            page = resume && galaxies.Count > 0 ? Page.Stages : Page.Title;
+            page = showFrequencies ? Page.Chapters : Page.Title;
             depth = fromDepth = toDepth = (float)page;
             RefreshChapterInfo();
             Apply();
@@ -68,12 +65,12 @@ namespace Spin.Rhythm
 
         private void Update()
         {
-            if (galaxies == null) return;
+            if (galaxies == null || loadingHub) return;
             if (editor != null) { menuInput.Consume(); return; }
             SelectionInputFrame frame = menuInput.Consume();
             if (IsTransitioning)
             {
-                float duration = fromDepth > 1f || toDepth > 1f ? chapterDuration : ClusterDuration;
+                float duration = fromDepth > 1f || toDepth > 1f ? chapterDuration : clusterDuration;
                 travel = Mathf.MoveTowards(travel, 1f, Time.unscaledDeltaTime / duration);
                 depth = Mathf.Lerp(fromDepth, toDepth, Mathf.SmoothStep(0f, 1f, travel));
                 Apply();
@@ -87,7 +84,7 @@ namespace Spin.Rhythm
             {
                 if (frame.Started)
                 {
-                    GoTo(Page.Chapters);
+                    LoadHub();
                 }
                 return;
             }
@@ -97,12 +94,18 @@ namespace Spin.Rhythm
             else if (frame.Confirmed) OpenGalaxy();
         }
 
-        private bool CanPickGalaxy => editor == null && galaxies != null && page == Page.Chapters
+        private bool CanPickGalaxy => !loadingHub && editor == null && galaxies != null && page == Page.Chapters
             && (!IsTransitioning || (fromDepth < 1f && space.RevealProgress > 0f));
 
         public void BackFromGalaxies()
         {
-            if (CanPickGalaxy) GoTo(Page.Title);
+            if (CanPickGalaxy) LoadHub();
+        }
+
+        private void LoadHub()
+        {
+            if (loadingHub || !Application.CanStreamedLevelBeLoaded(catalog.HubScene)) return;
+            loadingHub = SceneManager.LoadSceneAsync(catalog.HubScene, LoadSceneMode.Single) != null;
         }
 
         public void PreviousGalaxy() => MoveGalaxy(-1);
@@ -111,7 +114,7 @@ namespace Spin.Rhythm
         private void MoveGalaxy(int direction)
         {
             if (!CanPickGalaxy) return;
-            int next = Mathf.Clamp(chapterIndex + direction, GalaxyMapGraphic.MapEditorIndex, galaxies.Count - 1);
+            int next = Mathf.Clamp(chapterIndex + direction, space.FirstIndex, Mathf.Max(space.FirstIndex, galaxies.Count - 1));
             if (next == chapterIndex) return;
             chapterIndex = next;
             RefreshChapterInfo();
@@ -137,17 +140,12 @@ namespace Spin.Rhythm
                     Apply();
                 });
             }
-            else if (stages.OpenChapter(galaxies[chapterIndex])) GoTo(Page.Stages);
+            else if (galaxies.Count > 0 && stages.OpenChapter(galaxies[chapterIndex])) GoTo(Page.Stages);
             else chapterDescription.text = "CHAPTER UNAVAILABLE";
         }
 
         private void GoTo(Page destination)
         {
-            if (page == Page.Title && destination == Page.Chapters)
-            {
-                chapterIndex = galaxies.Count == 0 ? GalaxyMapGraphic.MapEditorIndex : 0;
-                RefreshChapterInfo();
-            }
             page = destination;
             fromDepth = depth;
             toDepth = (float)destination;
@@ -162,13 +160,19 @@ namespace Spin.Rhythm
 
         private void RefreshChapterInfo()
         {
-            previousGalaxy.interactable = chapterIndex > GalaxyMapGraphic.MapEditorIndex;
+            previousGalaxy.interactable = chapterIndex > space.FirstIndex && galaxies.Count > 0;
             nextGalaxy.interactable = chapterIndex < galaxies.Count - 1;
             if (chapterIndex == GalaxyMapGraphic.MapEditorIndex)
             {
                 chapterNumber.text = "BLACK HOLE";
                 chapterName.text = "MAP EDITOR";
                 chapterDescription.text = "Create a rhythm of your own.\nCompose, preview and play custom maps.";
+                return;
+            }
+            if (galaxies.Count == 0)
+            {
+                chapterNumber.text = chapterDescription.text = string.Empty;
+                chapterName.text = "NO FREQUENCIES";
                 return;
             }
             ChapterGalaxy galaxy = galaxies[chapterIndex];

@@ -9,6 +9,7 @@ namespace Spin.Rhythm
     public sealed class RhythmSession : MonoBehaviour
     {
         private const string OffsetPreference = "Spin.TimingOffsetMs";
+        internal static int SavedTimingOffsetMs => Mathf.Clamp(PlayerPrefs.GetInt(OffsetPreference, 0), -250, 250);
         private const double SchedulingLead = 0.1;
 
         [Header("Content")]
@@ -94,7 +95,7 @@ namespace Spin.Rhythm
                         Debug.LogWarning("SPIN: Low-latency audio was unavailable; keeping the device's audio settings.", this);
                 }
             }
-            TimingOffsetMs = Mathf.Clamp(PlayerPrefs.GetInt(OffsetPreference, 0), -250, 250);
+            TimingOffsetMs = SavedTimingOffsetMs;
             LoadTrack(track);
         }
 
@@ -193,7 +194,12 @@ namespace Spin.Rhythm
         {
             if (!CanAdjustTimingOffset) return;
             TimingOffsetMs = Mathf.Clamp(milliseconds, -250, 250);
-            PlayerPrefs.SetInt(OffsetPreference, TimingOffsetMs);
+            SaveTimingOffset(TimingOffsetMs);
+        }
+
+        internal static void SaveTimingOffset(int milliseconds)
+        {
+            PlayerPrefs.SetInt(OffsetPreference, Mathf.Clamp(milliseconds, -250, 250));
             PlayerPrefs.Save();
         }
 

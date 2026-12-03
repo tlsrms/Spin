@@ -11,8 +11,8 @@ namespace Spin.Rhythm
         [SerializeField] private SpinStageCatalog catalog;
         private bool leaving;
 
-        private void OnEnable() => session.ExitRequested += ReturnToSelection;
-        private void OnDisable() => session.ExitRequested -= ReturnToSelection;
+        private void OnEnable() => session.ExitRequested += ReturnToHub;
+        private void OnDisable() => session.ExitRequested -= ReturnToHub;
 
         private void Start()
         {
@@ -20,12 +20,12 @@ namespace Spin.Rhythm
             if (StageSelectionState.ConsumePlay(out SpinTrack track) && session.LoadTrack(track)) session.StartRun();
         }
 
-        public void ReturnToSelection()
+        public void ReturnToHub()
         {
             if (leaving) return;
-            if (catalog == null || !Application.CanStreamedLevelBeLoaded(catalog.SelectionScene))
+            if (catalog == null || !Application.CanStreamedLevelBeLoaded(catalog.HubScene))
             {
-                Debug.LogError("SPIN: Add the catalog's selection scene to the active Build Profile scene list.", this);
+                Debug.LogError("SPIN: Add the broadcast hub to the active Build Profile scene list.", this);
                 return;
             }
 
@@ -35,10 +35,9 @@ namespace Spin.Rhythm
             StageSelectionState.Select(session.Track);
             StageSelectionState.RememberView(true);
             StageSelectionState.CancelPlay();
-            StageSelectionState.RequestReturn();
             try
             {
-                AsyncOperation load = SceneManager.LoadSceneAsync(catalog.SelectionScene, LoadSceneMode.Single);
+                AsyncOperation load = SceneManager.LoadSceneAsync(catalog.HubScene, LoadSceneMode.Single);
                 if (load == null) throw new InvalidOperationException("Scene load did not start.");
             }
             catch (Exception error)

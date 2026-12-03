@@ -13,6 +13,7 @@ namespace Spin.Rhythm
         private IReadOnlyList<ChapterGalaxy> galaxies;
         public event System.Action<int> GalaxyClicked;
         internal const int MapEditorIndex = -1;
+        internal int FirstIndex => Application.isEditor ? MapEditorIndex : 0;
         private const float WarpSpeed = 54f;
         private const float GalaxyRevealDepth = .6f;
         private const float ScrollDuration = .24f;
@@ -36,7 +37,6 @@ namespace Spin.Rhythm
 
         public void Present(float viewDepth, int chapterIndex, Vector2 destination, float destinationRadius, float warp)
         {
-            bool restoring = depth == 0f && viewDepth >= 2f;
             bool revealing = depth < GalaxyRevealDepth && viewDepth >= GalaxyRevealDepth;
             bool selectionChanged = selected != chapterIndex;
             depth = viewDepth;
@@ -46,7 +46,7 @@ namespace Spin.Rhythm
             landingRadius = destinationRadius;
             warpStrength = Mathf.Clamp01(warp);
             // Prepare the initial framing while hidden, so its reveal has no settling delay.
-            if (restoring || revealing)
+            if (revealing)
             {
                 scrollPosition = scrollFrom = selected;
                 scrollProgress = 1f;
@@ -67,7 +67,7 @@ namespace Spin.Rhythm
                 eventData.pressEventCamera, out Vector2 pointer)) return;
             Rect bounds = rectTransform.rect;
             float scale = GalaxyArt.ViewScale(bounds);
-            for (int index = Mathf.Max(MapEditorIndex, selected - 1); index <= Mathf.Min(ChapterCount - 1, selected + 1); index++)
+            for (int index = Mathf.Max(FirstIndex, selected - 1); index <= Mathf.Min(ChapterCount - 1, selected + 1); index++)
             {
                 Vector2 center = CarouselCenter(bounds, index - selected);
                 float radius = (index == selected ? GalaxyArt.FocusRadius : 90f) * scale;
@@ -110,7 +110,7 @@ namespace Spin.Rhythm
             float destinationRadius = landingRadius > 0f ? landingRadius : 357f * scale;
             DrawTransit(mesh, bounds, scale, entry, reveal);
 
-            for (int index = MapEditorIndex; index < ChapterCount; index++)
+            for (int index = FirstIndex; index < ChapterCount; index++)
             {
                 bool active = index == selected;
                 float offset = index - scrollPosition;

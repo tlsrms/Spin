@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 890a834baa6d0764f88a397be11e6f8e, type: 3}
+  m_Name: BroadcastHubContent
+  m_EditorClassIdentifier: Spin.Rhythm::Spin.Rhythm.BroadcastHubContent
+  opening:
+  - speaker: 0
+    text: Frequency locked. We're ready to transmit.
+  - speaker: 1
+    text: Good. How far do you think they'll hear us tonight?
+  - speaker: 0
+    text: Far enough, as long as we stay off the Empire's radar.
+  - speaker: 1
+    text: Let's give them something worth tuning in for.
+  firstClear:
+  - speaker: 0
+    text: We made it through. There's a reply on the receiver.
+  - speaker: 1
+    text: Someone was listening? Put it through.
+  story:
+  - phase: 2
+    afterClear: {fileID: 11400000, guid: 1d833f710f5455d0a98533a30e7e4e1a, type: 2}
+    status: INTERFERENCE
+    lines:
+    - speaker: 0
+      text: Something is cutting across our carrier.
+    - speaker: 1
+      text: Keep the record turning. I can still hear it.
+  - phase: 3
+    afterClear: {fileID: 11400000, guid: 7e97c3fe1b17509facbcab3ae68b3603, type: 2}
+    status: CARRIER LOST
+    lines:
+    - speaker: 0
+      text: The return is feeding back. Cut my channel!
+    - speaker: 1
+      text: Blue? Step away from the desk. I've got you.
+  - phase: 4
+    afterClear: {fileID: 11400000, guid: 7e97c3fe1b17509facbcab3ae68b3603, type: 2}
+    status: ORANGE ON MIC
+    lines:
+    - speaker: 1
+      text: One microphone tonight. The other chair is still yours.
+  - phase: 5
+    afterClear: {fileID: 11400000, guid: 268d25fb48b55b15b088f7d9d47cbbbc, type: 2}
+    status: OFF AIR
+    lines:
+    - speaker: 1
+      text: No carrier. Even the monitor has gone quiet.
+  - phase: 6
+    afterClear: {fileID: 11400000, guid: 268d25fb48b55b15b088f7d9d47cbbbc, type: 2}
+    status: INCOMING RELAYS
+    lines:
+    - speaker: 1
+      text: Out by the rim. One light, then another. They're sending it back.
+  - phase: 7
+    afterClear: {fileID: 11400000, guid: 268d25fb48b55b15b088f7d9d47cbbbc, type: 2}
+    status: AUTHORIZED
+    lines:
+    - speaker: 1
+      text: An open frequency. Read that wire again. We can play.
+  - phase: 8
+    afterClear: {fileID: 11400000, guid: 43dc3a9ddc6054c280b323b5545d2d1e, type: 2}
+    status: DUAL SIGNAL
+    lines:
+    - speaker: 0
+      text: Need a hand with the levels?
+    - speaker: 1
+      text: Your headphones are right where you left them.
+  - phase: 9
+    afterClear: {fileID: 11400000, guid: cae4f747747155189bc82826655f6f7c, type: 2}
+    status: OPEN FREQUENCY
+    lines:
+    - speaker: 0
+      text: The relay is still carrying the last bar.
+    - speaker: 1
+      text: Leave it open. Someone else is tuning in.
+  listenerMessages:
+  - id: listener.vesper.01
+    heading: VESPER-07
+    body: I caught the end of your broadcast. I thought I'd never hear anyone play a record again. Can you hear me out there?
+    unlockAfter: {fileID: 11400000, guid: d8708a5bf6ba53ff9b6301e9f3caff36, type: 2}
+  - id: listener.vesper.02
+    heading: VESPER-07
+    body: Our antenna is small, but the next station can hear us. Passing your signal on.
+    unlockAfter: {fileID: 11400000, guid: 268d25fb48b55b15b088f7d9d47cbbbc, type: 2}
+    fromPhase: 6
+  imperialNews:
+  - id: empire.notice.01
+    heading: IMPERIAL FREQUENCY NOTICE
+    body: Unlicensed musical transmissions remain forbidden. Report any signal carrying recorded music to the nearest relay.
+    unlockAfter: {fileID: 0}
+  - id: empire.warning
+    heading: CARRIER INTERDICTION
+    body: This frequency is under active interdiction. Cease transmission.
+    unlockAfter: {fileID: 11400000, guid: 1d833f710f5455d0a98533a30e7e4e1a, type: 2}
+    fromPhase: 2
+  - id: empire.repeal
+    heading: OFFICIAL WIRE / AUTHORIZED
+    body: The prohibition on musical broadcasts has been lifted. Civilian frequencies are open.
+    unlockAfter: {fileID: 11400000, guid: 268d25fb48b55b15b088f7d9d47cbbbc, type: 2}
+    fromPhase: 7

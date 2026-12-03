@@ -10277,7 +10277,7 @@ MonoBehaviour:
   chapterNumber: {fileID: 20113}
   chapterName: {fileID: 20123}
   chapterDescription: {fileID: 20133}
-  clusterDuration: 4.2
+  clusterDuration: 0.65
   chapterDuration: 0.52
   previousGalaxy: {fileID: 900224}
   nextGalaxy: {fileID: 900244}

@@ -8,13 +8,13 @@ namespace Spin.Rhythm
         public static SpinTrack SelectedTrack { get; private set; }
         public static bool IsInsideSystem { get; private set; }
         private static SpinTrack pendingTrack;
-        private static bool returnRequested;
+        private static bool frequenciesRequested;
 
-        public static void RequestReturn() => returnRequested = true;
-        public static bool ConsumeReturn()
+        public static void RequestFrequencies() => frequenciesRequested = true;
+        public static bool ConsumeFrequencies()
         {
-            bool requested = returnRequested;
-            returnRequested = false;
+            bool requested = frequenciesRequested;
+            frequenciesRequested = false;
             return requested;
         }
 
@@ -42,7 +42,7 @@ namespace Spin.Rhythm
         {
             SelectedTrack = pendingTrack = null;
             IsInsideSystem = false;
-            returnRequested = false;
+            frequenciesRequested = false;
         }
     }
 }
