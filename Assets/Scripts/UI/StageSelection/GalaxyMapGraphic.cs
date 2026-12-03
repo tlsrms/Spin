@@ -104,6 +104,17 @@ namespace Spin.Rhythm
                 float softness = 1f - focus;
                 if (index == MapEditorIndex) GalaxyArt.DrawBlackHole(mesh, point, radius, clock, opacity, softness);
                 else GalaxyArt.Draw(mesh, point, radius, ChapterAt(index), clock, opacity, softness);
+                if (active && entry < 1f)
+                {
+                    Color ink = Alpha(OrbitBoardGraphic.ChordTint(0), opacity * .68f * (1f - entry));
+                    for (int corner = 0; corner < 4; corner++)
+                    {
+                        float dx = corner % 2 == 0 ? -1f : 1f, dy = corner < 2 ? -1f : 1f;
+                        Vector2 p = point + new Vector2(dx, dy) * radius * .92f;
+                        Line(mesh, p, p - new Vector2(dx * 13f * scale, 0f), 1.4f * scale, ink);
+                        Line(mesh, p, p - new Vector2(0f, dy * 13f * scale), 1.4f * scale, ink);
+                    }
+                }
             }
         }
 

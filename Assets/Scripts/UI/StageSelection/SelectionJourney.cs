@@ -147,7 +147,7 @@ namespace Spin.Rhythm
                 return;
             }
             ChapterGalaxy galaxy = galaxies[chapterIndex];
-            chapterNumber.text = $"CHAPTER {galaxy.Chapter.Number:00}";
+            chapterNumber.text = $"RELAY   /   {galaxy.Chapter.Number:00}";
             chapterName.text = galaxy.Chapter.DisplayName;
             chapterDescription.text = galaxy.Chapter.Description;
         }

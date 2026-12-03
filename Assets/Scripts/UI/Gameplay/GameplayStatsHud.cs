@@ -8,7 +8,7 @@ namespace Spin.Rhythm
     // Always visible for a valid track, including pause and results. No scene wiring is required.
     internal sealed class GameplayStatsHud : IDisposable
     {
-        private static readonly Color RestColor = new Color(.9f, .89f, .85f);
+        private static readonly Color RestColor = OrbitBoardGraphic.Cream;
         private readonly RhythmSession session;
         private readonly RectTransform root;
         private readonly Text scoreEcho;
@@ -35,7 +35,10 @@ namespace Spin.Rhythm
             root.anchoredPosition = root.sizeDelta = Vector2.zero;
             scoreEcho = CreateLabel("Score afterglow", font, 32, -44f, 42f, Color.clear);
             scoreLabel = CreateLabel("Score", font, 32, -44f, 42f, RestColor);
-            comboLabel = CreateLabel("Combo", font, 30, 0f, 56f, new Color(.65f, .64f, .61f));
+            comboLabel = CreateLabel("Combo", font, 38, 0f, 64f, RestColor);
+            comboLabel.fontStyle = FontStyle.BoldAndItalic;
+            comboLabel.supportRichText = true;
+            scoreLabel.fontStyle = scoreEcho.fontStyle = FontStyle.Bold;
             comboLabel.rectTransform.anchorMin = comboLabel.rectTransform.anchorMax =
                 comboLabel.rectTransform.pivot = new Vector2(.5f, .5f);
             deltas = new ScoreDeltaPopupPool(root, font);
@@ -66,14 +69,14 @@ namespace Spin.Rhythm
                 displayedScore = score;
             }
             // The centered countdown gets the playfield to itself before the song starts.
-            bool showCombo = session.State != SessionState.CountIn;
+            bool showCombo = session.State != SessionState.CountIn && session.State != SessionState.Finished;
             if (comboLabel.gameObject.activeSelf != showCombo) comboLabel.gameObject.SetActive(showCombo);
             int combo = session.Combo;
             if (displayedCombo != combo)
             {
                 if (combo > displayedCombo && displayedCombo >= 0) comboPunchedAt = Time.unscaledTime;
                 else comboPunchedAt = float.NegativeInfinity;
-                comboLabel.text = combo.ToString(CultureInfo.InvariantCulture) + " combo";
+                comboLabel.text = combo.ToString(CultureInfo.InvariantCulture) + " <size=14>COMBO</size>";
                 displayedCombo = combo;
             }
             float age = Time.unscaledTime - comboPunchedAt;

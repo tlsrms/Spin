@@ -20,7 +20,7 @@ namespace Spin.Rhythm
         private float flash;
         private bool reducedMotion;
         private StageBackdropStyle style;
-        private static readonly Color QuietColor = new Color(0.028f, 0.027f, 0.025f, 1f);
+        private static readonly Color QuietColor = new Color32(16, 16, 34, 255);
 
         public void Present(ShowFrame frame, double time, float songBeat, Vector2 origin,
             float protectedRadius, float strength, float detail, float motion, bool reduced,
@@ -53,12 +53,13 @@ namespace Spin.Rhythm
         protected override void OnPopulateMesh(VertexHelper mesh)
         {
             mesh.Clear();
-            if (intensity <= 0f) return;
             Rect rect = rectTransform.rect;
-            float motion = motionScale * (reducedMotion ? 0.08f : 1f);
-            float clock = (float)songTime * motion;
+            if (rect.width <= 0f || rect.height <= 0f) return;
+            ComicBackdrop.Draw(mesh, rect);
+            if (intensity <= 0f) return;
+            float clock = reducedMotion ? 0f : (float)songTime * motionScale;
             float pulse = reducedMotion ? 0f : Mathf.Exp(-Mathf.Repeat(beat, 1f) * 6f);
-            float level = intensity * show.Brightness * (0.3f + show.Energy * 0.7f);
+            float level = intensity * show.Brightness * (0.3f + show.Energy * 0.7f) * .55f;
 
             if (style == StageBackdropStyle.PulsarRift)
             {
@@ -91,7 +92,7 @@ namespace Spin.Rhythm
             }
 
             if (!reducedMotion) hits.Draw(mesh, style, songTime, center, safeRadius, show, level, density);
-            if (!reducedMotion && flash > 0f)
+            if (flash > 0f)
                 Line(mesh, new Vector2(rect.xMin, rect.center.y), new Vector2(rect.xMax, rect.center.y),
                     rect.height, Alpha(Color.Lerp(show.Secondary, Color.white, .65f), intensity * flash * .35f));
 

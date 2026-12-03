@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   number: 3
   displayName: BINARY BLOOM
-  description: "Two keys, one beat. Learn both orbital chords, then weave them through holds and cross-orbit accents."
+  description: "The jammer splits the signal. Strike the paired inputs together to bring the transmission back into phase."
   primary: {r: 0.47, g: 0.64, b: 1, a: 1}
   secondary: {r: 1, g: 0.54, b: 0.63, a: 1}
   levels:

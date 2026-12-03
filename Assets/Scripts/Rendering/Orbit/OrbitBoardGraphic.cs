@@ -12,20 +12,31 @@ namespace Spin.Rhythm
         internal const float NoteRadiusRatio = 0.1564f;
         private const float VisibleRevolution = 0.88f;
         private const float PressDuration = 0.15f;
-        private static readonly Color HandColor = new Color(0.95f, 0.94f, 0.9f);
-        internal static Color ChordTint(int lane) => lane == 0 ? new Color(.10f, .48f, 1f) : new Color(1f, .43f, .07f);
+        private const float TargetRevealDuration = .11f;
+        internal static readonly Color Ink = new Color32(21, 22, 43, 255);
+        internal static readonly Color Cream = new Color32(255, 232, 205, 255);
+        private static readonly int JogWheelTexture = Shader.PropertyToID("_JogWheelTex");
+        private static readonly int CueNoteTexture = Shader.PropertyToID("_CueNoteTex");
+        internal static Color ChordTint(int lane) => lane == 0
+            ? new Color32(111, 164, 246, 255) : new Color32(255, 152, 67, 255);
         private readonly float[] pulseUntil = new float[SpinTrack.MaxLanes];
+        private readonly TargetReveal[] targetReveals = new TargetReveal[SpinTrack.MaxLanes];
         private readonly OrbitBoardEffects effects = new OrbitBoardEffects();
         private RhythmSession session;
         private float effectIntensity = 1f;
         private float boardKick = 1.4f;
-        private float handTrail = 0.45f;
 
-        public void ConfigureFeedback(float intensity, float kick, float trail)
+        private struct TargetReveal
+        {
+            public ScheduledNote Note;
+            public float StartedAt;
+            public float Duration;
+        }
+
+        public void ConfigureFeedback(float intensity, float kick)
         {
             effectIntensity = Mathf.Clamp(intensity, 0f, 2f);
             boardKick = Mathf.Clamp(kick, 0f, 3f);
-            handTrail = Mathf.Clamp01(trail);
         }
 
         public void Initialize(RhythmSession owner)
@@ -74,6 +85,7 @@ namespace Spin.Rhythm
         private void ResetEffects()
         {
             Array.Clear(pulseUntil, 0, pulseUntil.Length);
+            Array.Clear(targetReveals, 0, targetReveals.Length);
             effects.Clear();
             SetVerticesDirty();
         }
@@ -118,20 +130,50 @@ namespace Spin.Rhythm
             // Notes, the hand and nearby judgement labels use the same presentation transform.
             GetPresentationGeometry(track, out Vector2 center, out float scale);
             double songTime = session.SongTime;
+            float sweepAngle = (float)SweepGeometry.AngleDegrees(songTime - track.FirstBeatOffset,
+                track.SecondsPerRevolution);
+            float platter = track.Lanes[track.Lanes.Count - 1].Radius * scale * (1f + NoteRadiusRatio);
+            DrawJogWheel(mesh, center, platter + 4f, sweepAngle - 90f);
 
             for (int lane = 0; lane < track.Lanes.Count; lane++)
             {
                 float pulse = Mathf.Clamp01((pulseUntil[lane] - now) / PressDuration);
                 pulse *= pulse;
                 float radius = scale * track.Lanes[lane].Radius;
-                Ring(mesh, center, radius, 1.7f + pulse * 0.4f,
-                    Alpha(track.Lanes[lane].Color, 0.19f + pulse * 0.24f));
-                DrawBeatTicks(mesh, center, radius, track.Lanes[lane].Color);
+                Color tint = ChordTint(lane);
+                Ring(mesh, center, radius, 2.5f, Alpha(tint, .51f + pulse * .22f));
+                DrawBeatTicks(mesh, center, radius, tint);
             }
 
-            effects.Draw(mesh, track, center, scale, now, effectIntensity);
-            if (session.State != SessionState.Finished) DrawNotes(mesh, track, center, scale, songTime);
-            DrawHand(mesh, track, center, scale, songTime);
+            DrawHand(mesh, track, center, scale, sweepAngle);
+            bool textured = material.HasProperty(CueNoteTexture) && material.GetTexture(CueNoteTexture) != null;
+            DrawContacts(mesh, track, center, scale, now, textured);
+            if (session.State != SessionState.Finished) DrawNotes(mesh, track, center, scale, songTime, now, textured);
+        }
+
+        private void DrawJogWheel(VertexHelper mesh, Vector2 center, float radius, float rotation)
+        {
+            if (!material.HasProperty(JogWheelTexture))
+            {
+                Disc(mesh, center, radius, Color.black, 128);
+                return;
+            }
+
+            DrawArtwork(mesh, center, radius, rotation, 2f, Color.white);
+        }
+
+        private static void DrawArtwork(VertexHelper mesh, Vector2 center, float radius, float rotation,
+            float uvStart, Color tint, float rimScale = 1f)
+        {
+            Vector2 right = Polar(Vector2.zero, radius, rotation);
+            Vector2 up = new Vector2(-right.y, right.x);
+            int start = mesh.currentVertCount;
+            mesh.AddVert(center - right - up, tint, new Vector4(uvStart, 0f, rimScale, 0f));
+            mesh.AddVert(center - right + up, tint, new Vector4(uvStart, 1f, rimScale, 0f));
+            mesh.AddVert(center + right + up, tint, new Vector4(uvStart + 1f, 1f, rimScale, 0f));
+            mesh.AddVert(center + right - up, tint, new Vector4(uvStart + 1f, 0f, rimScale, 0f));
+            mesh.AddTriangle(start, start + 1, start + 2);
+            mesh.AddTriangle(start, start + 2, start + 3);
         }
 
         private static void DrawBeatTicks(VertexHelper mesh, Vector2 center, float radius, Color tint)
@@ -139,65 +181,199 @@ namespace Spin.Rhythm
             for (int tick = 0; tick < 16; tick++)
             {
                 bool beat = tick % 4 == 0;
-                bool halfBeat = tick % 2 == 0;
-                float length = beat ? 14f : halfBeat ? 9f : 5f;
-                float width = beat ? 1.8f : halfBeat ? 1.35f : 1f;
-                float opacity = beat ? 0.62f : halfBeat ? 0.38f : 0.22f;
+                float length = beat ? 9f : 4f;
                 float angle = 90f - tick * 22.5f;
-                Line(mesh, Polar(center, radius - length * 0.5f, angle),
-                    Polar(center, radius + length * 0.5f, angle), width, Alpha(tint, opacity));
+                Line(mesh, Polar(center, radius, angle), Polar(center, radius + length, angle),
+                    1.35f, Alpha(tint, beat ? .63f : .32f));
             }
         }
 
-        private void DrawNotes(VertexHelper mesh, SpinTrack track, Vector2 center, float scale, double songTime)
+        private void DrawNotes(VertexHelper mesh, SpinTrack track, Vector2 center, float scale, double songTime,
+            float now, bool textured)
         {
             double lookAhead = track.SecondsPerRevolution * VisibleRevolution;
             const double goodWindow = SpinTrack.GoodWindowSeconds;
-            for (int i = 0; i < session.Notes.Count; i++)
+            var notes = session.Notes;
+            int targetedLanes = 0;
+            for (int i = 0; i < notes.Count; i++)
             {
-                ScheduledNote note = session.Notes[i];
+                ScheduledNote note = notes[i];
+                if (note.Time - songTime > lookAhead) break;
                 bool holding = note.State == NoteState.Holding;
                 if (note.State != NoteState.Pending && !holding) continue;
                 double headTime = holding ? Math.Max(note.Time, songTime) : note.Time;
                 double remaining = headTime - songTime;
-                if (remaining > lookAhead || (!holding && remaining < -goodWindow)) continue;
-                float fade = Mathf.Clamp01((float)((lookAhead - remaining) / 0.16));
-                bool chord = note.Kind == NoteKind.Chord;
-                Color tint = chord ? ChordTint(note.Lane) : track.Lanes[note.Lane].Color;
-                float radius = track.Lanes[note.Lane].Radius * scale;
-                Vector2 position = NotePosition(track, note.Lane, headTime, center, scale);
+                if (!holding && remaining < -goodWindow) continue;
+                Color laneTint = ChordTint(note.Lane);
+                Color tint = Alpha(laneTint, NoteOpacity(remaining, lookAhead));
+                float laneRadius = track.Lanes[note.Lane].Radius;
+                float rimScale = track.Lanes[0].Radius / laneRadius;
+                float radius = laneRadius * scale;
                 float noteRadius = radius * NoteRadiusRatio;
-                bool inHitWindow = holding || Math.Abs(remaining) <= goodWindow;
                 if (note.Kind == NoteKind.Hold)
                 {
                     double visibleEnd = Math.Min(note.EndTime, songTime + lookAhead);
                     float from = (float)SweepGeometry.AngleDegrees(headTime - track.FirstBeatOffset, track.SecondsPerRevolution);
                     float to = from - (float)((visibleEnd - headTime) / track.SecondsPerRevolution * 360.0);
-                    Arc(mesh, center, radius, noteRadius * .7f, from, to, Alpha(tint, fade * .35f), 96);
-                    if (note.EndTime <= songTime + lookAhead)
-                        Ring(mesh, NotePosition(track, note.Lane, note.EndTime, center, scale),
-                            noteRadius * .65f, 2.4f, Alpha(tint, fade), 40);
+                    bool showTail = note.EndTime <= songTime + lookAhead;
+                    float tailRadius = noteRadius * .46f;
+                    // Stop the ribbon at the rims so the center marks stay clear.
+                    from -= Mathf.Rad2Deg * noteRadius / radius;
+                    if (showTail) to += Mathf.Rad2Deg * tailRadius / radius;
+                    if (from > to)
+                    {
+                        int segments = Mathf.CeilToInt((from - to) / 4f);
+                        Arc(mesh, center, radius, 7f, from, to, Alpha(Ink, tint.a), segments);
+                        Arc(mesh, center, radius, 5f, from, to, Alpha(tint, tint.a * (holding ? .85f : .51f)),
+                            segments);
+                    }
+                    if (showTail)
+                        DrawNote(mesh, NotePosition(track, note.Lane, note.EndTime, center, scale),
+                            tailRadius, Alpha(laneTint, NoteOpacity(note.EndTime - songTime, lookAhead)),
+                            false, textured, rimScale);
                 }
-                Disc(mesh, position, noteRadius, Alpha(tint, fade * (inHitWindow ? 0.13f : 0.025f)), 40);
-                Ring(mesh, position, noteRadius, inHitWindow ? 2.4f : 1.95f, Alpha(tint, fade), 56);
-                if (chord)
-                    Ring(mesh, position, noteRadius * .62f, 2.2f, Alpha(tint, fade), 40);
+                Vector2 position = NotePosition(track, note.Lane, headTime, center, scale);
+                double holdAge = songTime - (note.Time + note.StartError);
+                if (holding && session.IsRunning && effectIntensity > 0f
+                    && holdAge >= 0d && holdAge < OrbitBoardEffects.ContactDuration)
+                    DrawContact(mesh, position, noteRadius, tint, false, textured, (float)holdAge,
+                        Mathf.Clamp01(effectIntensity), rimScale, keepBody: true);
+                else
+                    DrawNote(mesh, position, noteRadius, tint, note.Kind == NoteKind.Chord, textured, rimScale);
+
+                int laneBit = 1 << note.Lane;
+                if (!holding && (targetedLanes & laneBit) == 0)
+                {
+                    float reveal = TargetRevealProgress(note, now, remaining);
+                    // Midpoint of the painted rim between the shader's face and trim edges.
+                    float outlineRadius = textured ? noteRadius * (1f - .135f * rimScale) : noteRadius;
+                    DrawTargetCue(mesh, position, noteRadius, outlineRadius, tint, remaining, reveal);
+                    targetedLanes |= laneBit;
+                }
+            }
+
+            for (int lane = 0; lane < track.Lanes.Count; lane++)
+                if ((targetedLanes & (1 << lane)) == 0)
+                    targetReveals[lane] = default;
+        }
+
+        private float TargetRevealProgress(ScheduledNote note, float now, double remaining)
+        {
+            ref TargetReveal reveal = ref targetReveals[note.Lane];
+            if (reveal.Note != note)
+            {
+                reveal.Note = note;
+                reveal.StartedAt = now;
+                reveal.Duration = Mathf.Clamp((float)remaining, .04f, TargetRevealDuration);
+            }
+
+            float progress = Mathf.Clamp01((now - reveal.StartedAt) / reveal.Duration);
+            return 1f - (1f - progress) * (1f - progress);
+        }
+
+        private static float NoteOpacity(double remaining, double lookAhead)
+        {
+            const double near = SpinTrack.GoodWindowSeconds;
+            if (remaining <= near || lookAhead <= near) return 1f;
+            return Mathf.SmoothStep(1f, .10f, (float)((remaining - near) / (lookAhead - near)));
+        }
+
+        private static float TargetLock(double remaining)
+        {
+            return Mathf.SmoothStep(0f, 1f, 1f - (float)(remaining / SpinTrack.GoodWindowSeconds));
+        }
+
+        private static void DrawTargetCue(VertexHelper mesh, Vector2 position, float noteRadius, float outlineRadius,
+            Color tint, double remaining, float reveal)
+        {
+            if (reveal <= 0f) return;
+            float locked = TargetLock(remaining);
+            float gap = Mathf.Clamp(noteRadius * .32f, 8f, 15f);
+            float bezel = Mathf.Lerp(noteRadius + gap, outlineRadius, locked);
+            float tickStart = Mathf.Max(noteRadius, bezel + Mathf.Lerp(2.6f, 0f, locked));
+            float tickLength = Mathf.Lerp(8f, 4f, locked) * reveal;
+            float opacity = tint.a * Mathf.Lerp(.64f, 1f, locked) * reveal;
+            Color ink = Alpha(Ink, opacity * (1f - locked));
+            Color paint = Alpha(Color.Lerp(tint, Cream, Mathf.Lerp(.20f, .52f, locked)), opacity);
+
+            for (int quarter = 0; quarter < 4; quarter++)
+            {
+                float angle = quarter * 90f;
+                float from = angle + 13f;
+                float to = Mathf.Lerp(from + 6f, angle + (quarter % 2 == 0 ? 64f : 74f), reveal);
+                Arc(mesh, position, bezel, 4.4f, from, to, ink, 14);
+                Arc(mesh, position, bezel, Mathf.Lerp(2.1f, 1.8f, locked), from, to, paint, 14);
+                Arc(mesh, position, bezel - gap * .44f, .9f, from + 7f * reveal, from + 23f * reveal,
+                    Alpha(tint, opacity * (1f - locked) * .48f), 6);
+                Line(mesh, Polar(position, tickStart, angle), Polar(position, tickStart + tickLength, angle),
+                    1.8f, paint);
             }
         }
 
-        private void DrawHand(VertexHelper mesh, SpinTrack track, Vector2 center, float scale, double songTime)
+        private void DrawContacts(VertexHelper mesh, SpinTrack track, Vector2 center, float scale,
+            float now, bool textured)
         {
-            float angle = (float)SweepGeometry.AngleDegrees(songTime - track.FirstBeatOffset, track.SecondsPerRevolution);
-            float length = track.Lanes[track.Lanes.Count - 1].Radius * scale * (1f + NoteRadiusRatio) + 12f;
-            if (session.IsRunning && handTrail > 0f)
+            if (effectIntensity <= 0f) return;
+            foreach (OrbitBoardEffects.Contact contact in effects.Contacts)
             {
-                for (int i = 5; i >= 1; i--)
-                    Line(mesh, center, Polar(center, length, angle + i * 0.65f), 1f,
-                        Alpha(HandColor, handTrail * (6 - i) * 0.022f));
+                float age = now - contact.At;
+                if (contact.Strength <= 0f || age < 0f || age >= OrbitBoardEffects.ContactDuration) continue;
+                float laneRadius = track.Lanes[contact.Lane].Radius;
+                float radius = laneRadius * scale * NoteRadiusRatio;
+                Vector2 position = NotePosition(track, contact.Lane, contact.Time, center, scale);
+                DrawContact(mesh, position, radius, ChordTint(contact.Lane), contact.Chord, textured, age,
+                    Mathf.Clamp01(effectIntensity * contact.Strength), track.Lanes[0].Radius / laneRadius);
             }
-            Line(mesh, center, Polar(center, length, angle), 1.8f, HandColor);
-            Disc(mesh, center, 3f, HandColor);
-            Ring(mesh, center, 8f, 1.2f, Alpha(HandColor, 0.3f), 32);
+        }
+
+        private static void DrawContact(VertexHelper mesh, Vector2 position, float radius, Color tint,
+            bool chord, bool textured, float age, float strength, float rimScale, bool keepBody = false)
+        {
+            float progress = age / OrbitBoardEffects.ContactDuration;
+            float pressedRadius = radius * OrbitBoardEffects.ContactScale(age, strength);
+            float fade = 1f - progress;
+            float flash = Mathf.Clamp01(1f - age / .058f) * strength;
+            float ringRadius = radius * Mathf.Lerp(.96f, 1.20f, Mathf.SmoothStep(0f, 1f, progress));
+            Color rim = Color.Lerp(tint, Cream, .43f);
+            float snap = Mathf.Clamp01(age / .018f);
+            Ring(mesh, position, ringRadius, Mathf.Lerp(2.8f, .8f, progress),
+                Alpha(rim, snap * fade * fade * strength), 40);
+            Disc(mesh, position, pressedRadius * .91f, Alpha(tint, flash * .44f), 32);
+            DrawNote(mesh, position, pressedRadius,
+                Alpha(Color.Lerp(tint, Cream, flash * .48f), keepBody ? 1f : fade * fade),
+                chord, textured, rimScale);
+        }
+
+        private static void DrawNote(VertexHelper mesh, Vector2 position, float radius, Color tint, bool chord,
+            bool textured, float rimScale)
+        {
+            if (textured)
+            {
+                DrawArtwork(mesh, position, radius, 0f, 4f, tint, rimScale);
+                if (chord)
+                {
+                    Vector2 gap = Vector2.right * (radius * .40f);
+                    Vector2 tick = Vector2.up * (radius * .22f);
+                    Color mark = Alpha(Color.Lerp(tint, Cream, .36f), tint.a);
+                    Line(mesh, position - gap - tick, position - gap + tick, 2.6f, mark);
+                    Line(mesh, position + gap - tick, position + gap + tick, 2.6f, mark);
+                }
+                return;
+            }
+            float stroke = Mathf.Min(3.2f, radius * rimScale * .28f);
+            Disc(mesh, position, radius, Alpha(tint, .21f * tint.a), 48);
+            Ring(mesh, position, radius, stroke + 2f, Alpha(Ink, tint.a), 48);
+            Ring(mesh, position, radius, stroke, tint, 48);
+            if (chord)
+                Ring(mesh, position, radius * .64f, stroke * .60f, tint, 40);
+            Disc(mesh, position, Mathf.Min(3f, radius * .20f), Alpha(Color.Lerp(tint, Cream, .35f), tint.a), 16);
+        }
+
+        private static void DrawHand(VertexHelper mesh, SpinTrack track, Vector2 center, float scale, float angle)
+        {
+            float length = track.Lanes[track.Lanes.Count - 1].Radius * scale * (1f + NoteRadiusRatio) + 12f;
+            float hub = track.Lanes[0].Radius * scale * .6f;
+            Line(mesh, Polar(center, hub, angle), Polar(center, length, angle), 2f, Cream);
         }
     }
 }

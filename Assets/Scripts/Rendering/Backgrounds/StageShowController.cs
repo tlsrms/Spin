@@ -85,7 +85,8 @@ namespace Spin.Rhythm
                 frame = show.Sample(beat);
                 style = show.Style;
             }
-            board.localScale = boardScale * (reducedMotion ? 1f : zoom);
+            // Keep explicit map cues while freezing continuous background motion.
+            board.localScale = boardScale * zoom;
             float fadeSeconds = custom ? 2f : show.FadeOutSeconds;
             float fade = session.State == SessionState.Finished ? 0f :
                 fadeSeconds > 0f

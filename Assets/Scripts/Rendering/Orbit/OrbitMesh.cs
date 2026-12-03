@@ -68,5 +68,19 @@ namespace Spin.Rhythm
             mesh.AddTriangle(start, start + 1, start + 2);
             mesh.AddTriangle(start, start + 2, start + 3);
         }
+
+        public static void Slash(VertexHelper mesh, Vector2 tail, Vector2 tip, float width, Color tint)
+        {
+            Vector2 direction = (tip - tail).normalized;
+            Vector2 normal = new Vector2(-direction.y, direction.x) * (width * .5f);
+            Vector2 shoulder = Vector2.Lerp(tail, tip, .72f);
+            int start = mesh.currentVertCount;
+            mesh.AddVert(tail, tint, Vector2.zero);
+            mesh.AddVert(shoulder + normal, tint, Vector2.zero);
+            mesh.AddVert(tip, tint, Vector2.zero);
+            mesh.AddVert(shoulder - normal, tint, Vector2.zero);
+            mesh.AddTriangle(start, start + 1, start + 2);
+            mesh.AddTriangle(start, start + 2, start + 3);
+        }
     }
 }

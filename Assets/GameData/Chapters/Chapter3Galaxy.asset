@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   number: 2
   displayName: SUSTAINED LIGHT
-  description: "Grow from short holds on both orbits into a five-level journey of fixed-key chords and tap answers."
+  description: "Imperial interference cuts into the music. Hold the carrier steady on either deck to keep the pirate broadcast alive."
   primary: {r: 0.62, g: 0.52, b: 1, a: 1}
   secondary: {r: 0.98, g: 0.72, b: 0.4, a: 1}
   levels:

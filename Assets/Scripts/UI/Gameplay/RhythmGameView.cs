@@ -12,17 +12,18 @@ namespace Spin.Rhythm
         [SerializeField] private OrbitBoardGraphic board;
         [SerializeField] private Text centerLabel;
         [SerializeField] private Text feedbackLabel;
+        [SerializeField] private Text trackLabel;
+        [SerializeField] private Text tempoLabel;
         [Header("Feedback")]
         [SerializeField, Range(0f, 2f)] private float effectIntensity = 1f;
         [Tooltip("Small board impulse in canvas units. Zero disables movement.")]
         [SerializeField, Range(0f, 3f)] private float boardKick = 1.4f;
-        [SerializeField, Range(0f, 1f)] private float handTrail = 0.45f;
         [Header("Timing debug")]
         [SerializeField] private bool showTimingDebug = true;
         [SerializeField, Min(0.1f)] private float timingDebugDuration = 1f;
         [SerializeField] private bool showTimingHistory = true;
 
-        private static readonly Color Foreground = new Color(0.9f, 0.89f, 0.85f);
+        private static readonly Color Foreground = OrbitBoardGraphic.Cream;
         private static readonly Color Muted = new Color(0.45f, 0.45f, 0.44f);
         private int displayedValue = -1;
         private float centerPunchedAt = float.NegativeInfinity;
@@ -35,9 +36,14 @@ namespace Spin.Rhythm
         private Vector3 centerBaseScale;
         private Vector3 feedbackBaseScale;
         private Vector2 feedbackBasePosition;
+        private RectTransform layout;
+        private RectTransform canvasRect;
 
         private void Awake()
         {
+            layout = (RectTransform)board.transform.parent;
+            canvasRect = (RectTransform)centerLabel.canvas.rootCanvas.transform;
+            FitLayout();
             Font fallback = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
             foreach (Text label in GetComponentsInChildren<Text>(true))
                 if (label.font == null) label.font = fallback;
@@ -61,7 +67,7 @@ namespace Spin.Rhythm
 
         private void ApplyFeedbackSettings()
         {
-            if (board != null) board.ConfigureFeedback(effectIntensity, boardKick, handTrail);
+            if (board != null) board.ConfigureFeedback(effectIntensity, boardKick);
         }
 
         private void OnEnable()
@@ -109,17 +115,23 @@ namespace Spin.Rhythm
             centerLabel.rectTransform.anchoredPosition = new Vector2(0f, session.State == SessionState.Paused ? 56f : 0f);
             centerLabel.fontSize = 32;
             centerLabel.color = Foreground;
+            if (trackLabel != null) trackLabel.text = session.Track == null ? "" : session.Track.DisplayName;
+            if (tempoLabel != null) tempoLabel.text = session.Track == null ? "" : $"{session.Track.Bpm:0.#} BPM";
 
             switch (session.State)
             {
                 case SessionState.Paused:
-                    centerLabel.text = "PAUSED";
+                    centerLabel.text = "BROADCAST PAUSED";
                     centerLabel.fontSize = 18;
                     centerLabel.color = Muted;
                     break;
                 case SessionState.Finished:
-                    feedbackLabel.text = StageProgressRecord.IsConquest(session.GetResult()) ? "CLEAR" : "FAILED";
-                    feedbackLabel.color = Muted;
+                    RunResult result = session.GetResult();
+                    bool clear = StageProgressRecord.IsConquest(result);
+                    centerLabel.text = clear ? "CLEAR" : "FAILED";
+                    centerLabel.color = clear ? OrbitBoardGraphic.ChordTint(0) : OrbitBoardGraphic.ChordTint(1);
+                    feedbackLabel.text = $"{(clear ? "SIGNAL DELIVERED" : "SIGNAL LOST")}    /    {result.accuracy:0.#}%    /    MAX COMBO  {result.maxCombo}";
+                    feedbackLabel.color = Foreground;
                     break;
                 case SessionState.Invalid:
                     centerLabel.text = "!";
@@ -129,6 +141,7 @@ namespace Spin.Rhythm
 
         private void Update()
         {
+            FitLayout();
             timingHistory.Update(showTimingHistory && session.State == SessionState.Finished);
             timingOffset.Update();
             progressBar.Update();
@@ -148,6 +161,12 @@ namespace Spin.Rhythm
             UpdateMotion();
             noteJudgements.Update();
             timingDebug.Update(showTimingDebug, timingDebugDuration);
+        }
+
+        private void FitLayout()
+        {
+            float fit = Mathf.Min(canvasRect.rect.width / layout.rect.width, canvasRect.rect.height / layout.rect.height);
+            layout.localScale = Vector3.one * Mathf.Max(.01f, fit);
         }
 
         private void ShowJudgement(HitResult result)

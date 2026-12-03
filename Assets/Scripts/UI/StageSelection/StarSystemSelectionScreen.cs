@@ -85,11 +85,11 @@ namespace Spin.Rhythm
                 if (flashSelection) map.PulseSelectedStage(finale);
                 shownTrack = track;
                 wasInside = insideSystem;
-                stageNumber.text = insideSystem ? $"{system.Level.Number}-{stage.Number}" : $"LEVEL {system.Level.Number:00}";
-                stageNumber.fontSize = insideSystem ? 64 : 24;
+                stageNumber.text = insideSystem ? $"TRACK   {system.Level.Number}-{stage.Number}" : $"BAND   /   {system.Level.Number:00}";
+                stageNumber.fontSize = insideSystem ? 35 : 26;
                 selectedStageTitle = insideSystem ? track.DisplayName : system.Level.DisplayName;
                 stageTitle.text = selectedStageTitle;
-                stageBadge.text = finale ? "FINAL STAGE" : string.Empty;
+                stageBadge.text = finale ? "MAIN BROADCAST" : insideSystem ? "TRACK PREVIEW" : "RELAY DIRECTORY";
                 stageBadge.color = finale ? SelectionSpaceArt.Gold : SelectionSpaceArt.Muted;
                 stageReveal.Configure(track, stage.Number, finale);
                 string description = insideSystem ? map.SelectedDescription : map.SelectedSystemDescription;
@@ -174,6 +174,9 @@ namespace Spin.Rhythm
             stageReveal.Present(age, Time.unscaledTime);
             selectionFlash.Present(age, flashSelection, stageReveal.IsFinale, map.SelectedAccent);
             stageDetails.alpha = hasSelection ? Mathf.Clamp01(age / .06f) : 0f;
+            stageMetadata.canvasRenderer.SetAlpha(Mathf.Clamp01((age - .04f) / .08f));
+            stageRecord.canvasRenderer.SetAlpha(Mathf.Clamp01((age - .04f) / .08f));
+            stageDescription.canvasRenderer.SetAlpha(Mathf.Clamp01((age - .08f) / .09f));
             float slide = Mathf.Pow(1f - Mathf.Clamp01(age / .16f), 3f) * 8f;
             var details = (RectTransform)stageDetails.transform;
             details.anchoredPosition = new Vector2(design.rect.width * .24f + slide, 0f);

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   number: 1
   displayName: FIRST LIGHT
-  description: "Follow the first signal through five star systems. Every rhythm brings another corner of this galaxy to life."
+  description: "Music is forbidden here. BLUE cues the first record. ORANGE opens the mic. Somewhere in this galaxy, a listener tunes in."
   primary: {r: 0.42, g: 0.60, b: 0.9, a: 1}
   secondary: {r: 0.98, g: 0.65, b: 0.44, a: 1}
   levels:

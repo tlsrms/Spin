@@ -15,14 +15,14 @@ namespace Spin.Rhythm
         public StageProgressBar(RhythmSession session, RectTransform canvas)
         {
             this.session = session;
-            root = CreateImage("Stage progress", canvas, new Color(0.35f, 0.34f, 0.31f, 0.5f));
+            root = CreateImage("Stage progress", canvas, OrbitMesh.Alpha(OrbitBoardGraphic.Cream, .24f));
             root.anchorMin = new Vector2(0f, 1f);
             root.anchorMax = Vector2.one;
             root.pivot = new Vector2(0.5f, 1f);
             root.offsetMin = new Vector2(24f, -27f);
             root.offsetMax = new Vector2(-24f, -24f);
 
-            fill = CreateImage("Progress fill", root, new Color(0.95f, 0.73f, 0.38f));
+            fill = CreateImage("Progress fill", root, OrbitBoardGraphic.Cream);
             fill.anchorMin = Vector2.zero;
             fill.anchorMax = new Vector2(0f, 1f);
             fill.offsetMin = fill.offsetMax = Vector2.zero;
