@@ -3,6 +3,7 @@ Shader "SPIN/UI/Selection Atmosphere"
     Properties
     {
         [PerRendererData] _MainTex ("Sprite Texture", 2D) = "white" {}
+        _CockpitTex ("Cockpit Painting", 2D) = "black" {}
         _StencilComp ("Stencil Comparison", Float) = 8
         _Stencil ("Stencil ID", Float) = 0
         _StencilOp ("Stencil Operation", Float) = 0
@@ -56,6 +57,7 @@ Shader "SPIN/UI/Selection Atmosphere"
                 float2 localPosition : TEXCOORD1;
                 UNITY_VERTEX_OUTPUT_STEREO
             };
+            sampler2D _CockpitTex;
             float4 _ClipRect;
 
             float Hash21(float2 coordinates)
@@ -149,7 +151,9 @@ Shader "SPIN/UI/Selection Atmosphere"
             {
                 float4 color = input.color;
                 // Solid geometry, compact stellar glows, and irregular nebulae share one authored material.
-                if (input.uv.x > 4.5)
+                if (input.uv.x < -2.5)
+                    color *= tex2D(_CockpitTex, input.uv.xy + float2(4, 0));
+                else if (input.uv.x > 4.5)
                 {
                     float shape = floor((input.uv.x - 4) / 4);
                     color.a *= NebulaDensity(input.uv.xy - float2(6 + shape * 4, 0), input.uv.zw, shape);

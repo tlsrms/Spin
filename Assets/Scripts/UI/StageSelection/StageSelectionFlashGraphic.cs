@@ -1,6 +1,5 @@
 using UnityEngine;
 using UnityEngine.UI;
-using static Spin.Rhythm.OrbitMesh;
 
 namespace Spin.Rhythm
 {
@@ -32,15 +31,8 @@ namespace Spin.Rhythm
             float opacity = Opacity;
             if (opacity < .001f) return;
             Rect bounds = rectTransform.rect;
-            Color color = Alpha(tint, opacity);
-            mesh.AddVert(new Vector2(bounds.xMin, bounds.yMin), color, Vector2.zero);
-            mesh.AddVert(new Vector2(bounds.xMin, bounds.yMax), color, Vector2.zero);
-            mesh.AddVert(new Vector2(bounds.xMax, bounds.yMax), color, Vector2.zero);
-            mesh.AddVert(new Vector2(bounds.xMax, bounds.yMin), color, Vector2.zero);
-            mesh.AddTriangle(0, 1, 2);
-            mesh.AddTriangle(0, 2, 3);
-            SelectionSpaceArt.Glow(mesh, bounds.center + new Vector2(-bounds.width * .22f, -bounds.height * .12f),
-                bounds.size * .7f, tint, opacity * .65f);
+            Vector2 focus = bounds.center + Vector2.Scale(bounds.size, new Vector2(-.17f, .035f));
+            SelectionSpaceArt.Glow(mesh, focus, bounds.size * .32f, tint, opacity * .6f);
         }
     }
 }

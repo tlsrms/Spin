@@ -13,6 +13,19 @@ namespace Spin.Rhythm
         public static readonly Color Gold = new Color(.95f, .73f, .38f);
         public static readonly Color SelectionOrange = new Color(1f, .52f, .18f);
 
+        // Negative U selects the cockpit illustration in the atmosphere material.
+        public static void Cockpit(VertexHelper mesh, Rect viewport, float opacity)
+        {
+            Color tint = Alpha(Color.white, opacity);
+            int first = mesh.currentVertCount;
+            mesh.AddVert(viewport.min, tint, new Vector2(-4f, 0f));
+            mesh.AddVert(new Vector2(viewport.xMin, viewport.yMax), tint, new Vector2(-4f, 1f));
+            mesh.AddVert(viewport.max, tint, new Vector2(-3f, 1f));
+            mesh.AddVert(new Vector2(viewport.xMax, viewport.yMin), tint, new Vector2(-3f, 0f));
+            mesh.AddTriangle(first, first + 1, first + 2);
+            mesh.AddTriangle(first, first + 2, first + 3);
+        }
+
         // Unwrapped system travel keeps parallax continuous even across the first/last system.
         public static void Background(VertexHelper mesh, Rect bounds, float travel = 0f)
         {

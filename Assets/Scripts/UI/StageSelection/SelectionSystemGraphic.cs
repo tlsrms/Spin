@@ -131,6 +131,8 @@ namespace Spin.Rhythm
         {
             UpdateAvailability();
             visibility.alpha = opacity;
+            visibility.interactable = visibility.blocksRaycasts = selected && opacity > .98f;
+            if (opacity <= .001f) return;
             float delta = Mathf.Max(0f, time - clock);
             clock = time;
             restoration = Mathf.MoveTowards(restoration, system.Conquest, delta * 1.8f);
@@ -142,14 +144,12 @@ namespace Spin.Rhythm
             orbitPlane.localRotation = overviewPlaneRotation;
             foreach (SelectionStarGraphic star in stars)
                 if (star.gameObject.activeSelf) star.AdvanceOrbit(time);
-            if (opacity <= .001f) return;
             SpinTrack activeTrack = selected && selectedStage >= 0 && selectedStage < system.Planets.Count
                 ? system.Planets[selectedStage].Track : null;
             Color accent = Accent;
             for (int index = 0; index < stars.Length; index++)
-                if (boundStageIndices[index] < shownUnlockedCount)
-                    stars[index].Present(stars[index].Track == activeTrack, system.IsStageConquered(boundStageIndices[index]),
-                        detail, time, accent, selectionStyle, scale);
+                stars[index].Present(stars[index].Track == activeTrack, system.IsStageConquered(boundStageIndices[index]),
+                    detail, time, accent, selectionStyle, scale);
             SetVerticesDirty();
         }
 
@@ -170,7 +170,7 @@ namespace Spin.Rhythm
             StageBackdropStyle style = system == null ? Show.Style : selectionStyle;
             float motion = chapterTwoLevel > 0 ? 1f : Show.Motion;
             SelectionSystemArt.Ambient(mesh, plane, radius, style, Show.Sample(66), clock * motion,
-                decorationStrength * emphasis * Show.Intensity, restoration, completionCloud, chapterTwoLevel);
+                decorationStrength * emphasis * Show.Intensity * .22f, restoration, completionCloud, chapterTwoLevel);
         }
     }
 }

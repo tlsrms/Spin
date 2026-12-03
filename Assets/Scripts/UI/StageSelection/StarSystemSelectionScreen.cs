@@ -14,12 +14,17 @@ namespace Spin.Rhythm
         [SerializeField] private CanvasGroup stageDetails;
         [SerializeField] private StageSelectionRevealGraphic stageReveal;
         [SerializeField] private StageSelectionFlashGraphic selectionFlash;
+        [SerializeField] private Text actionLabel;
+        [SerializeField] private Text navLabel;
+        [SerializeField] private Button previousTarget;
+        [SerializeField] private Button nextTarget;
         [SerializeField] private Text stageBadge;
         [SerializeField] private Text stageNumber;
         [SerializeField] private Text stageTitle;
         [SerializeField] private Text stageDescription;
         [SerializeField] private Text stageMetadata;
         [SerializeField] private Text stageRecord;
+        [SerializeField] private GameObject debugPanel;
         [SerializeField] private Text debugProgress;
         [SerializeField] private Button debugClearLess;
         [SerializeField] private Button debugClearMore;
@@ -80,17 +85,21 @@ namespace Spin.Rhythm
                 StageSystem system = systems[systemIndex];
                 StagePlanet stage = system.Planets[stageIndex];
                 SpinTrack track = stage.Track;
+                actionLabel.text = insideSystem ? "PLAY" : "ENTER SYSTEM";
+                navLabel.text = insideSystem ? "ORBIT NAV" : "SYSTEM NAV";
+                previousTarget.interactable = nextTarget.interactable =
+                    (insideSystem ? system.UnlockedStageCount : systems.Count) > 1;
                 bool finale = insideSystem && stage.IsMainStage;
                 flashSelection = !immediate && insideSystem && (!wasInside || shownTrack != track);
                 if (flashSelection) map.PulseSelectedStage(finale);
                 shownTrack = track;
                 wasInside = insideSystem;
-                stageNumber.text = insideSystem ? $"TRACK   {system.Level.Number}-{stage.Number}" : $"BAND   /   {system.Level.Number:00}";
+                stageNumber.text = insideSystem ? $"TRACK   {system.Level.Number}-{stage.Number}" : $"SYSTEM   /   {system.Level.Number:00}";
                 stageNumber.fontSize = insideSystem ? 35 : 26;
                 selectedStageTitle = insideSystem ? track.DisplayName : system.Level.DisplayName;
                 stageTitle.text = selectedStageTitle;
-                stageBadge.text = finale ? "MAIN BROADCAST" : insideSystem ? "TRACK PREVIEW" : "RELAY DIRECTORY";
-                stageBadge.color = finale ? SelectionSpaceArt.Gold : SelectionSpaceArt.Muted;
+                stageBadge.text = finale ? "MAIN BROADCAST" : insideSystem ? "PRACTICE BROADCAST" : "STAR SYSTEM";
+                stageBadge.color = SelectionSpaceArt.Gold;
                 stageReveal.Configure(track, stage.Number, finale);
                 string description = insideSystem ? map.SelectedDescription : map.SelectedSystemDescription;
                 stageDescription.text = description ?? string.Empty;
@@ -129,6 +138,8 @@ namespace Spin.Rhythm
             debugClearMore.interactable = debugClearAll.interactable = cleared < total;
             debugRestoreSaved.interactable = displayedSystem != null && displayedSystem.HasDebugProgress;
         }
+
+        public void ToggleDiagnostics() => debugPanel.SetActive(!debugPanel.activeSelf);
 
         private void RemoveDebugClear() => RequestDebugClears(-1);
         private void AddDebugClear() => RequestDebugClears(1);
@@ -179,7 +190,7 @@ namespace Spin.Rhythm
             stageDescription.canvasRenderer.SetAlpha(Mathf.Clamp01((age - .08f) / .09f));
             float slide = Mathf.Pow(1f - Mathf.Clamp01(age / .16f), 3f) * 8f;
             var details = (RectTransform)stageDetails.transform;
-            details.anchoredPosition = new Vector2(design.rect.width * .24f + slide, 0f);
+            details.anchoredPosition = new Vector2(design.rect.width * .43f - 328f + slide, design.rect.height * .035f);
         }
 
         private void Fit()

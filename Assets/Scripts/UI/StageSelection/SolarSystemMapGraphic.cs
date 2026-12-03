@@ -9,34 +9,36 @@ namespace Spin.Rhythm
     {
         [SerializeField] private RectTransform systemSpace;
         [SerializeField] private SelectionSystemGraphic[] systemViews;
-        [SerializeField] private Vector2 focus = new Vector2(-.22f, -.12f);
-        [SerializeField, Range(.1f, .6f)] private float radiusFraction = .38f;
+        [SerializeField] private Vector2 focus = new Vector2(-.17f, .035f);
+        [SerializeField, Range(.1f, .6f)] private float radiusFraction = .3f;
         [SerializeField, Min(100f)] private float systemSpacing = 360f;
-        [SerializeField, Min(.1f)] private float scrollDuration = .42f;
+        [SerializeField, Min(.1f)] private float scrollDuration = .28f;
         private SelectionSystemGraphic[] boundSystems;
         private SpinChapter chapter;
         private int selectedSystem = -1, selectedStage;
         private bool inside;
+        private float detail;
         private float clock;
         private float scrollPosition, scrollFrom, scrollTarget, scrollProgress = 1f;
         private float entryProgress = 1f;
         public bool IsTransitioning => scrollProgress < 1f;
-        public float Zoom => inside ? 1f : 0f;
+        public float Zoom => Mathf.SmoothStep(0f, 1f, detail);
         private SelectionSystemGraphic Selected => boundSystems != null && selectedSystem >= 0
             && selectedSystem < boundSystems.Length ? boundSystems[selectedSystem] : null;
         public string SelectedDescription => Selected == null ? string.Empty : Selected.DescriptionFor(selectedStage);
         public string SelectedSystemDescription => Selected == null ? string.Empty : Selected.Summary;
         public Color SelectedAccent => Selected == null ? SelectionSpaceArt.Gold : Selected.Accent;
-        private float Radius => Mathf.Min(rectTransform.rect.width * radiusFraction, rectTransform.rect.height * .92f);
+        private float Radius => Mathf.Min(rectTransform.rect.width * radiusFraction, rectTransform.rect.height * .48f);
         public Vector2 DestinationCenter => rectTransform.rect.center + Vector2.Scale(rectTransform.rect.size, focus);
         public float DestinationRadius => Radius * 1.25f;
         public Vector2 GalaxyCenter => GalaxyArt.EntryCenter(rectTransform.rect, DestinationCenter, entryProgress);
         public float GalaxyRadius => GalaxyArt.EntryRadius(rectTransform.rect, DestinationRadius, entryProgress);
-        private float MapScale => Selected == null ? 1f : Mathf.Max(.01f, Radius / Selected.Radius)
+        private float MapScale => Selected == null ? 1f : Mathf.Max(.01f, Radius / Selected.Radius) * Mathf.Lerp(.91f, 1f, Zoom)
             * GalaxyRadius / Mathf.Max(1f, DestinationRadius);
 
         public void SetEntryProgress(float progress)
         {
+            if (Mathf.Approximately(entryProgress, progress)) return;
             entryProgress = Mathf.Clamp01(progress);
             Present();
             SetVerticesDirty();
@@ -78,6 +80,7 @@ namespace Spin.Rhythm
             selectedSystem = system;
             selectedStage = stage;
             inside = insideSystem;
+            if (immediate) detail = inside ? 1f : 0f;
             if (immediate || previous < 0)
             {
                 scrollPosition = scrollFrom = scrollTarget = Mathf.Max(0, system);
@@ -108,6 +111,7 @@ namespace Spin.Rhythm
             if (boundSystems == null) return;
             float delta = Time.unscaledDeltaTime;
             clock += delta;
+            detail = Mathf.MoveTowards(detail, inside ? 1f : 0f, delta / .22f);
             scrollProgress = Mathf.MoveTowards(scrollProgress, 1f, delta / scrollDuration);
             scrollPosition = Mathf.Lerp(scrollFrom, scrollTarget, Mathf.SmoothStep(0f, 1f, scrollProgress));
             Present();
@@ -126,12 +130,10 @@ namespace Spin.Rhythm
                     relative = Mathf.Repeat(relative + boundSystems.Length * .5f, boundSystems.Length) - boundSystems.Length * .5f;
                 else relative = 0f;
                 var view = boundSystems[index];
-                view.rectTransform.anchoredPosition = Vector2.down * (relative * systemSpacing);
+                float distance = Mathf.Abs(relative);
                 bool selected = index == selectedSystem;
-                float distance = Mathf.Abs(relative * systemSpacing * MapScale);
-                float proximity = 1f - Mathf.SmoothStep(0f, 1f,
-                    Mathf.InverseLerp(rectTransform.rect.height * .56f, rectTransform.rect.height * 1.12f, distance));
-                float opacity = selectedSystem < 0 ? 0f : proximity * (selected ? 1f : .65f);
+                float opacity = selectedSystem < 0 ? 0f : 1f - Mathf.SmoothStep(0f, 1f, distance);
+                view.rectTransform.anchoredPosition = Vector2.down * relative * systemSpacing * .22f;
                 view.Present(selected, selectedStage, Zoom, clock, opacity);
             }
         }
@@ -139,7 +141,9 @@ namespace Spin.Rhythm
         protected override void OnPopulateMesh(VertexHelper mesh)
         {
             mesh.Clear();
-            GalaxyArt.Draw(mesh, GalaxyCenter, GalaxyRadius, chapter, clock, .16f);
+            if (chapter == null) return;
+            // The home galaxy recedes behind the system while the windshield stays fixed.
+            GalaxyArt.Draw(mesh, GalaxyCenter, GalaxyRadius, chapter, clock, .16f * entryProgress);
         }
     }
 }

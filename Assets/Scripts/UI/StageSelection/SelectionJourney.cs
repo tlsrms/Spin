@@ -18,8 +18,10 @@ namespace Spin.Rhythm
         [SerializeField] private Text chapterNumber;
         [SerializeField] private Text chapterName;
         [SerializeField] private Text chapterDescription;
+        [SerializeField] private Button previousGalaxy;
+        [SerializeField] private Button nextGalaxy;
         private const float ClusterDuration = .65f;
-        [SerializeField, Min(.1f)] private float chapterDuration = 1.35f;
+        [SerializeField, Min(.1f)] private float chapterDuration = .5f;
         private List<ChapterGalaxy> galaxies;
         private Page page;
         private int chapterIndex;
@@ -43,6 +45,7 @@ namespace Spin.Rhythm
             galaxies.Sort((left, right) => left.Chapter.Number.CompareTo(right.Chapter.Number));
             chapterIndex = galaxies.Count == 0 ? GalaxyMapGraphic.MapEditorIndex : 0;
             space.Configure(galaxies);
+            space.GalaxyClicked += PickGalaxy;
             stages.ExitChapterRequested += LeaveChapter;
             Cursor.visible = false;
 
@@ -89,33 +92,53 @@ namespace Spin.Rhythm
                 return;
             }
 
-            if (frame.Cancelled) { GoTo(Page.Title); return; }
-            if (frame.Horizontal != 0)
+            if (frame.Cancelled) BackFromGalaxies();
+            else if (frame.Horizontal != 0) MoveGalaxy(frame.Horizontal);
+            else if (frame.Confirmed) OpenGalaxy();
+        }
+
+        private bool CanPickGalaxy => editor == null && galaxies != null && page == Page.Chapters
+            && (!IsTransitioning || (fromDepth < 1f && space.RevealProgress > 0f));
+
+        public void BackFromGalaxies()
+        {
+            if (CanPickGalaxy) GoTo(Page.Title);
+        }
+
+        public void PreviousGalaxy() => MoveGalaxy(-1);
+        public void NextGalaxy() => MoveGalaxy(1);
+
+        private void MoveGalaxy(int direction)
+        {
+            if (!CanPickGalaxy) return;
+            int next = Mathf.Clamp(chapterIndex + direction, GalaxyMapGraphic.MapEditorIndex, galaxies.Count - 1);
+            if (next == chapterIndex) return;
+            chapterIndex = next;
+            RefreshChapterInfo();
+            Apply();
+        }
+
+        private void PickGalaxy(int index)
+        {
+            if (index == chapterIndex) OpenGalaxy();
+            else MoveGalaxy(index - chapterIndex);
+        }
+
+        public void OpenGalaxy()
+        {
+            if (!CanPickGalaxy || space.IsTravelling) return;
+            if (chapterIndex == GalaxyMapGraphic.MapEditorIndex)
             {
-                int next = Mathf.Clamp(chapterIndex + frame.Horizontal, GalaxyMapGraphic.MapEditorIndex, galaxies.Count - 1);
-                if (next != chapterIndex)
+                stages.Present(0f, false);
+                editor = MapEditorController.Open(catalog, galaxies, () =>
                 {
-                    chapterIndex = next;
-                    RefreshChapterInfo();
+                    editor = null;
+                    menuInput.Consume();
                     Apply();
-                }
-                return;
+                });
             }
-            if (frame.Confirmed && !space.IsTravelling)
-            {
-                if (chapterIndex == GalaxyMapGraphic.MapEditorIndex)
-                {
-                    stages.Present(0f, false);
-                    editor = MapEditorController.Open(catalog, galaxies, () =>
-                    {
-                        editor = null;
-                        menuInput.Consume();
-                        Apply();
-                    });
-                }
-                else if (stages.OpenChapter(galaxies[chapterIndex])) GoTo(Page.Stages);
-                else chapterDescription.text = "CHAPTER UNAVAILABLE";
-            }
+            else if (stages.OpenChapter(galaxies[chapterIndex])) GoTo(Page.Stages);
+            else chapterDescription.text = "CHAPTER UNAVAILABLE";
         }
 
         private void GoTo(Page destination)
@@ -139,6 +162,8 @@ namespace Spin.Rhythm
 
         private void RefreshChapterInfo()
         {
+            previousGalaxy.interactable = chapterIndex > GalaxyMapGraphic.MapEditorIndex;
+            nextGalaxy.interactable = chapterIndex < galaxies.Count - 1;
             if (chapterIndex == GalaxyMapGraphic.MapEditorIndex)
             {
                 chapterNumber.text = "BLACK HOLE";
@@ -170,20 +195,25 @@ namespace Spin.Rhythm
             float cluster = Mathf.Clamp01(depth), chapter = Mathf.Clamp01(depth - 1f);
             // Clear the layout, coast out of warp, then reveal the galaxies.
             title.Present(1f - Mathf.SmoothStep(0f, 1f, Mathf.Clamp01(cluster / .05f)));
-            Cursor.visible = page == Page.Stages && !IsTransitioning;
+            Cursor.visible = page != Page.Title && !IsTransitioning;
             float stageAlpha = Mathf.SmoothStep(0f, 1f, Mathf.InverseLerp(.12f, 1f, chapter));
             levelMap.SetEntryProgress(chapter);
             stages.Present(stageAlpha, !IsTransitioning && page == Page.Stages);
             float warp = 1f - Mathf.SmoothStep(0f, 1f, Mathf.InverseLerp(.05f, .65f, cluster));
             space.Present(depth, chapterIndex, levelMap.DestinationCenter, levelMap.DestinationRadius, warp);
-            bool observing = page == Page.Chapters && depth <= 1f && !space.IsTravelling;
+            bool observing = page == Page.Chapters && depth <= 1f;
             chapterInfo.alpha = observing ? space.RevealProgress : 0f;
             chapterInfo.gameObject.SetActive(chapterInfo.alpha > .001f);
-            chapterInfo.interactable = chapterInfo.blocksRaycasts = false;
+            chapterInfo.interactable = chapterInfo.blocksRaycasts = observing && !IsTransitioning;
+            float lockAmount = space.LockAmount;
+            chapterNumber.canvasRenderer.SetAlpha(lockAmount);
+            chapterName.canvasRenderer.SetAlpha(lockAmount);
+            chapterDescription.canvasRenderer.SetAlpha(lockAmount);
         }
 
         private void OnDestroy()
         {
+            if (space != null) space.GalaxyClicked -= PickGalaxy;
             if (stages != null) stages.ExitChapterRequested -= LeaveChapter;
         }
     }

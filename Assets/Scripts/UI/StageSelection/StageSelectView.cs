@@ -134,18 +134,33 @@ namespace Spin.Rhythm
         internal void HandleInput(SelectionInputFrame frame)
         {
             if (!CanNavigate) return;
-            if ((frame.Cancelled || frame.Confirmed) && screen.IsTransitioning) return;
-            if (frame.Cancelled)
-            {
-                if (navigation.LeaveSystem()) RefreshSelection();
-                else ExitChapterRequested?.Invoke();
-            }
-            else if (frame.Confirmed)
-            {
-                if (navigation.EnterSystem()) RefreshSelection();
-                else PlaySelected();
-            }
+            if (frame.Cancelled) Back();
+            else if (frame.Confirmed) ConfirmSelection();
             else if (frame.Direction != 0) Move(frame.Direction);
+        }
+
+        public void Back()
+        {
+            if (!CanNavigate || screen.IsTransitioning) return;
+            if (navigation.LeaveSystem()) RefreshSelection();
+            else ExitChapterRequested?.Invoke();
+        }
+
+        public void ConfirmSelection()
+        {
+            if (!CanNavigate || screen.IsTransitioning) return;
+            if (navigation.EnterSystem()) RefreshSelection();
+            else PlaySelected();
+        }
+
+        public void SelectPlanet(SpinTrack track)
+        {
+            if (!CanNavigate || screen.IsTransitioning) return;
+            StageSystem system = systems[navigation.SystemIndex];
+            int index = system.Planets.FindIndex(planet => planet.Track == track);
+            if (!system.IsStageUnlocked(index) || (navigation.IsInsideSystem && navigation.StageIndex == index)) return;
+            navigation.Restore(navigation.SystemIndex, index, true);
+            RefreshSelection();
         }
 
         public void Previous() => Move(-1);

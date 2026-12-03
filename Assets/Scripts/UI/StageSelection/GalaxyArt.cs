@@ -7,9 +7,9 @@ namespace Spin.Rhythm
     // Shared geometry keeps a chapter recognisable from the supercluster down to its levels.
     internal static class GalaxyArt
     {
-        public const float FocusRadius = 240f;
+        public const float FocusRadius = 272f;
         public static float ViewScale(Rect bounds) => Mathf.Min(bounds.width / 1440f, bounds.height / 900f);
-        public static Vector2 ChapterFocus(Rect bounds) => bounds.center;
+        public static Vector2 ChapterFocus(Rect bounds) => bounds.center + Vector2.up * bounds.height * .055f;
         public static Vector2 EntryCenter(Rect bounds, Vector2 destination, float progress)
             => Vector2.Lerp(ChapterFocus(bounds), destination, progress);
         public static float EntryRadius(Rect bounds, float destination, float progress)

@@ -1,11 +1,12 @@
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.EventSystems;
 using static Spin.Rhythm.OrbitMesh;
 
 namespace Spin.Rhythm
 {
     [RequireComponent(typeof(CanvasRenderer))]
-    public sealed class SelectionStarGraphic : Graphic
+    public sealed class SelectionStarGraphic : Graphic, IPointerClickHandler
     {
         [SerializeField] private SpinTrack track;
         [SerializeField] private bool mainStage;
@@ -13,10 +14,10 @@ namespace Spin.Rhythm
         [SerializeField, TextArea(2, 5)] private string description;
         [SerializeField, Min(.1f)] private float orbitalSpeed = 6f;
         [SerializeField] private bool selected;
-        private bool conquered, orbitInitialized;
-        private float detail = 1f, orbitRadius, initialAngle;
+        private bool conquered, orbitInitialized, unlocked = true;
         private StageBackdropStyle style;
         private Color tone = SelectionSpaceArt.Gold;
+        private float detail = 1f, orbitRadius, initialAngle;
         private float clock, pulseStartedAt = -100f;
         private bool finalePulse;
         public SpinTrack Track => track;
@@ -25,12 +26,16 @@ namespace Spin.Rhythm
         public string Description => description;
         public void SetUnlocked(bool unlocked)
         {
-            if (gameObject.activeSelf != unlocked) gameObject.SetActive(unlocked);
-            if (orbit != null && orbit.gameObject.activeSelf != unlocked) orbit.gameObject.SetActive(unlocked);
+            this.unlocked = unlocked;
+            raycastTarget = unlocked;
+            if (!gameObject.activeSelf) gameObject.SetActive(true);
+            if (orbit != null && !orbit.gameObject.activeSelf) orbit.gameObject.SetActive(true);
+            canvasRenderer.SetAlpha(unlocked ? 1f : .38f);
         }
 
         public void InitializeOrbit()
         {
+            raycastPadding = Vector4.one * -3f;
             if (orbitInitialized) return;
             orbitInitialized = true;
             Vector2 position = rectTransform.anchoredPosition;
@@ -42,6 +47,12 @@ namespace Spin.Rhythm
         {
             if (mainStage || !orbitInitialized) return;
             rectTransform.anchoredPosition = Polar(Vector2.zero, orbitRadius, initialAngle + time * orbitalSpeed);
+        }
+
+        public void OnPointerClick(PointerEventData eventData)
+        {
+            if (unlocked && eventData.button == PointerEventData.InputButton.Left)
+                GetComponentInParent<StageSelectView>()?.SelectPlanet(track);
         }
 
         public void PulseSelection(float time, bool finale)
@@ -60,9 +71,9 @@ namespace Spin.Rhythm
                 1f / Mathf.Max(.01f, planeScale.y), 1f);
             if (orbit != null)
             {
-                bool lunar = style == StageBackdropStyle.LunarCurrent;
-                orbit.Present(active, complete, zoom, Color.Lerp(SelectionSpaceArt.Starlight, tone, lunar ? .7f : .15f),
-                    lunar ? tone : SelectionSpaceArt.Gold);
+                bool lunar = backdrop == StageBackdropStyle.LunarCurrent;
+                orbit.Present(active, complete, unlocked, zoom, Color.Lerp(SelectionSpaceArt.Starlight, tint, lunar ? .7f : .15f),
+                    lunar ? tint : SelectionSpaceArt.Gold);
             }
             SetVerticesDirty();
         }
@@ -88,15 +99,9 @@ namespace Spin.Rhythm
             SelectionSpaceArt.SelectionOrbits(mesh, point, haloRadius, clock, emphasis, true);
             if (conquered)
                 Disc(mesh, point + new Vector2(radius * .9f, -radius * .9f), .65f, SelectionSpaceArt.Gold, 12);
-            if (highlighted)
-            {
-                if (age >= 0f && age < duration)
-                {
-                    float progress = age / duration;
-                    SelectionSpaceArt.Glow(mesh, point, Vector2.one * radius * 3.5f,
-                        SelectionSpaceArt.SelectionOrange, (1f - progress) * .25f);
-                }
-            }
+            if (highlighted && age >= 0f && age < duration)
+                SelectionSpaceArt.Glow(mesh, point, Vector2.one * radius * 3.5f,
+                    SelectionSpaceArt.SelectionOrange, pulse * .25f);
         }
     }
 }
