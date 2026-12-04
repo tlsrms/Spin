@@ -11,7 +11,7 @@ namespace Spin.Rhythm
 {
     public sealed class BroadcastHubController : MonoBehaviour
     {
-        private enum Terminal { Closed, Listeners, Empire, Archive, Settings }
+        private enum Terminal { Closed, Listeners, Empire, Archive, Settings, CrewBlue, CrewOrange }
         private const string OpeningSeen = "Spin.Hub.Opening.v1";
         private const string FirstClearSeen = "Spin.Hub.FirstClear.v1";
         private const string ReadPrefix = "Spin.Hub.Read.";
@@ -146,6 +146,8 @@ namespace Spin.Rhythm
             if (terminal != Terminal.Closed)
             {
                 if (frame.Cancelled) CloseTerminal();
+                else if (IsCameraOpen && frame.Horizontal != 0)
+                    OpenCamera(frame.Horizontal < 0 ? Terminal.CrewBlue : Terminal.CrewOrange);
                 else if (frame.Horizontal != 0) view.SubmitPage(frame.Horizontal);
                 return;
             }
@@ -163,7 +165,10 @@ namespace Spin.Rhythm
         public void OpenFrequencies()
         {
             if (CanUseDesk && phase != Phase.Shutdown && phase != Phase.Awakening)
+            {
+                view.LogCommand("SCAN /FREQUENCIES");
                 StartCoroutine(Travel(catalog.SelectionScene, frequencies: true));
+            }
         }
 
         public void StartBroadcast()
@@ -226,11 +231,28 @@ namespace Spin.Rhythm
         public void OpenEmpire() => OpenTerminal(Terminal.Empire);
         public void OpenArchive() => OpenTerminal(Terminal.Archive);
         public void OpenSettings() => OpenTerminal(Terminal.Settings);
+        public void OpenBlueCamera() => OpenCamera(Terminal.CrewBlue);
+        public void OpenOrangeCamera() => OpenCamera(Terminal.CrewOrange);
+
+        private bool IsCameraOpen => terminal == Terminal.CrewBlue || terminal == Terminal.CrewOrange;
+
+        private void OpenCamera(Terminal destination)
+        {
+            if ((!CanUseDesk && !IsCameraOpen) || terminal == destination) return;
+            terminal = destination;
+            view.SetControls(false);
+            ViewFocus(null);
+            bool blue = destination == Terminal.CrewBlue;
+            view.LogCommand(blue ? "CONNECT /CAM/BLUE" : "CONNECT /CAM/ORANGE");
+            view.ShowCamera(blue ? BroadcastHubContent.Speaker.Blue : BroadcastHubContent.Speaker.Orange);
+        }
+
         public void CloseTerminal()
         {
             if (terminal == Terminal.Closed) return;
+            if (IsCameraOpen) view.HideCamera();
+            else view.HideTerminal();
             terminal = Terminal.Closed;
-            view.HideTerminal();
             view.SetControls(true);
             ViewFocus(null);
         }
@@ -247,6 +269,7 @@ namespace Spin.Rhythm
             pageIndex = 0;
             view.SetControls(false);
             ViewFocus(null);
+            view.LogCommand("OPEN /" + destination.ToString().ToUpperInvariant());
             RenderTerminal();
         }
 
@@ -333,7 +356,7 @@ namespace Spin.Rhythm
             if (track != null)
             {
                 view.SetPhase(Phase.Preparing, null, false);
-                view.SetOnAir(true);
+                view.LogCommand("TX /CARRIER");
                 yield return new WaitForSecondsRealtime(switchDelay);
                 StageSelectionState.QueuePlay(track);
             }

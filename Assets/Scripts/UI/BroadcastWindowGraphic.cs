@@ -8,6 +8,7 @@ namespace Spin.Rhythm
     public sealed class BroadcastWindowGraphic : Graphic
     {
         [SerializeField, Range(0f, 1f)] private float galaxyBrightness = .62f;
+        [SerializeField] private bool relaysOnly;
         private SpinChapter chapter;
         private float clock;
         private float relayStart;
@@ -33,11 +34,13 @@ namespace Spin.Rhythm
         protected override void OnPopulateMesh(VertexHelper mesh)
         {
             mesh.Clear();
+            if (relaysOnly && !relays) return;
             Rect bounds = rectTransform.rect;
             float radius = Mathf.Min(bounds.width * .20f, bounds.height * .42f);
             if (radius <= 0f) return;
             Vector2 center = bounds.center + new Vector2(Mathf.Sin(clock * .05f) * 7f, 0f);
-            GalaxyArt.Draw(mesh, center, radius, chapter, clock * .45f, galaxyBrightness, .3f);
+            if (galaxyBrightness > 0f)
+                GalaxyArt.Draw(mesh, center, radius, chapter, clock * .45f, galaxyBrightness, .3f);
             for (int i = 0; i < 28; i++)
             {
                 float seed = SelectionSpaceArt.Hash(i * 3 + 1);
@@ -46,7 +49,8 @@ namespace Spin.Rhythm
                 Vector2 point = bounds.min + Vector2.Scale(bounds.size, new Vector2(x, y));
                 float envelope = Mathf.Sin(x * Mathf.PI) * Mathf.Sin(y * Mathf.PI);
                 float brightness = (.48f + Mathf.Sin(clock * (1.2f + seed) + i) * .18f) * envelope;
-                Disc(mesh, point, .5f + seed * .8f, Alpha(SelectionSpaceArt.Starlight, brightness), 6);
+                if (!relaysOnly)
+                    Disc(mesh, point, .5f + seed * .8f, Alpha(SelectionSpaceArt.Starlight, brightness), 6);
                 if (!relays) continue;
                 float distance = Mathf.Abs(x - .5f) * 2f;
                 float elapsed = clock - relayStart - 5f * (1f - distance) * (1f - distance);

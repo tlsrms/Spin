@@ -1,3 +1,5 @@
+using System;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
@@ -7,26 +9,56 @@ namespace Spin.Rhythm
 {
     public sealed class BroadcastHubView : MonoBehaviour
     {
+        [Serializable]
+        private struct CrewFeed
+        {
+            public GameObject root;
+            public Graphic shade;
+            public BroadcastWindowGraphic window;
+            public BroadcastMonitorGraphic monitor;
+
+            public void SetPhase(Phase phase)
+            {
+                window.SetPhase(phase);
+                monitor.SetPhase(phase);
+            }
+        }
+
+        private static readonly string[] BootLines =
+        {
+            "> BOOT /SHIP/CORE",
+            "MEMORY BANKS ........ OK",
+            "CREW CAM BUS ........ OK",
+            "RELAY RECEIVER ...... OK",
+            "AI CONSOLE MOUNTED",
+        };
+
         [SerializeField] private RectTransform frame;
+        [SerializeField] private GameObject desktop, cameraPanel;
         [SerializeField] private CanvasGroup menu;
         [SerializeField] private CanvasGroup terminal;
         [SerializeField] private CanvasGroup subtitles;
         [SerializeField] private CanvasGroup curtain;
         [SerializeField] private Text galaxyName, broadcastStatus, nextTrack;
         [SerializeField] private Text terminalHeading, terminalBody, terminalPage, speaker, line;
+        [SerializeField] private Text systemLog, cameraHeading;
+        [SerializeField] private Graphic logCursor;
         [SerializeField] private Button broadcast, previousPage, nextPage;
         [SerializeField] private Graphic listenerLamp, newsLamp, onAirLamp;
-        [SerializeField] private BroadcastWindowGraphic window;
+        [SerializeField] private BroadcastConsoleGraphic radar, carrier;
         [SerializeField] private Button frequencies;
         [SerializeField] private AudioSource deviceAudio;
         [SerializeField] private AudioClip switchSound;
-        [SerializeField] private RectTransform room;
-        [SerializeField] private BroadcastMonitorGraphic monitor;
+        [SerializeField] private CrewFeed blueFeed, orangeFeed;
         [SerializeField] private AudioSource machinery;
         [SerializeField] private AudioClip warningTone, cutoffTone, tuningTone;
         [SerializeField] private Color blueInk = new Color(.52f, .72f, 1f);
         [SerializeField] private Color orangeInk = new Color(1f, .68f, .43f);
+        [SerializeField] private Color phosphor = new Color(.63f, .93f, .69f);
 
+        private readonly Queue<string> transcript = new Queue<string>(7);
+        private int bootLine;
+        private float bootStarted;
         private float terminalTarget, subtitleTarget;
         private float terminalFade, subtitleFade;
         private bool newMessage, newNews;
@@ -34,22 +66,22 @@ namespace Spin.Rhythm
         private Phase phase;
         private float changedAt;
         private float humVolume;
-        private float roomLight = 1f;
-        private RawImage[] roomLayers;
 
         public void Initialize(SpinChapter chapter, SpinTrack track)
         {
             newsInk = newsLamp.color;
-            if (room != null) roomLayers = room.GetComponentsInChildren<RawImage>(true);
+            bootStarted = Time.unscaledTime;
             if (machinery != null)
             {
                 humVolume = machinery.volume;
                 machinery.Play();
             }
-            galaxyName.text = chapter == null ? string.Empty : chapter.DisplayName;
-            nextTrack.text = track == null ? string.Empty : track.DisplayName;
+            galaxyName.text = chapter == null ? "NO SECTOR LOCK" : chapter.DisplayName;
+            nextTrack.text = track == null ? "No track queued" : track.DisplayName;
             broadcast.interactable = track != null;
-            window.SetChapter(chapter);
+            blueFeed.window.SetChapter(chapter);
+            orangeFeed.window.SetChapter(chapter);
+            radar.SetSector(chapter != null ? chapter.Number : 0);
             foreach (Text label in frame.GetComponentsInChildren<Text>(true))
                 if (label.font == null) label.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
         }
@@ -95,6 +127,38 @@ namespace Spin.Rhythm
 
         public void HideTerminal() => SetPanel(terminal, ref terminalTarget, false);
 
+        public void ShowCamera(BroadcastHubContent.Speaker crew)
+        {
+            bool blue = crew == BroadcastHubContent.Speaker.Blue;
+            cameraHeading.text = blue ? "CREW CAMERA / BLUE" : "CREW CAMERA / ORANGE";
+            cameraHeading.color = blue ? blueInk : orangeInk;
+            desktop.SetActive(false);
+            blueFeed.root.SetActive(blue);
+            orangeFeed.root.SetActive(!blue);
+            cameraPanel.SetActive(true);
+        }
+
+        public void HideCamera()
+        {
+            cameraPanel.SetActive(false);
+            blueFeed.root.SetActive(false);
+            orangeFeed.root.SetActive(false);
+            desktop.SetActive(true);
+        }
+
+        public void LogCommand(string command)
+        {
+            while (bootLine < BootLines.Length) AppendLog(BootLines[bootLine++]);
+            AppendLog("> " + command);
+        }
+
+        private void AppendLog(string entry)
+        {
+            if (transcript.Count == 7) transcript.Dequeue();
+            transcript.Enqueue(entry);
+            systemLog.text = string.Join("\n", transcript);
+        }
+
         public void SubmitBroadcast() => Submit(broadcast);
         public void SubmitPage(int direction) => Submit(direction < 0 ? previousPage : nextPage);
 
@@ -130,8 +194,8 @@ namespace Spin.Rhythm
         public void SetOnAir(bool enabled)
         {
             broadcastStatus.text = enabled ? "ON AIR" : "STANDBY";
-            broadcastStatus.color = enabled ? orangeInk : blueInk;
-            onAirLamp.color = enabled ? orangeInk : new Color(.25f, .12f, .08f);
+            broadcastStatus.color = enabled ? orangeInk : phosphor;
+            onAirLamp.color = enabled ? orangeInk : phosphor;
         }
 
         public void SetStatus(string status) => broadcastStatus.text = status;
@@ -143,10 +207,14 @@ namespace Spin.Rhythm
             frequencies.interactable = value != Phase.Shutdown && value != Phase.Awakening;
             SetOnAir(value == Phase.Preparing);
             if (!string.IsNullOrEmpty(status)) SetStatus(status);
-            newsLamp.color = value == Phase.Warning || value == Phase.Attacked
-                ? new Color(.96f, .29f, .16f) : newsInk;
-            window.SetPhase(value);
-            if (monitor != null) monitor.SetPhase(value);
+            bool alert = value == Phase.Warning || value == Phase.Attacked || value == Phase.Shutdown;
+            if (alert) broadcastStatus.color = onAirLamp.color = orangeInk;
+            newsLamp.color = alert ? orangeInk : newsInk;
+            if (!string.IsNullOrEmpty(status)) LogCommand(status);
+            blueFeed.SetPhase(value);
+            orangeFeed.SetPhase(value);
+            radar.SetPhase(value);
+            carrier.SetPhase(value);
             AudioClip cue = value == Phase.Shutdown ? cutoffTone :
                 value == Phase.Attacked || value == Phase.Warning ? warningTone :
                 value == Phase.Preparing || value == Phase.Authorized ? tuningTone : null;
@@ -166,20 +234,24 @@ namespace Spin.Rhythm
             frame.localScale = Vector3.one * Mathf.Min(host.rect.width / frame.rect.width, host.rect.height / frame.rect.height);
             float time = Time.unscaledTime;
             float age = time - changedAt;
+            while (bootLine < BootLines.Length && time >= bootStarted + .22f + bootLine * .16f)
+                AppendLog(BootLines[bootLine++]);
+            logCursor.canvasRenderer.SetAlpha(Mathf.Repeat(time, .9f) < .56f ? 1f : 0f);
             bool dark = phase == Phase.Shutdown || phase == Phase.Awakening;
             if (machinery != null)
                 machinery.volume = Mathf.MoveTowards(machinery.volume, dark ? 0f : humVolume, Time.unscaledDeltaTime * humVolume);
-            if (roomLayers != null)
+            if (cameraPanel.activeInHierarchy)
             {
                 float impact = phase == Phase.Attacked ? Mathf.Clamp01(1f - age / .38f) : 0f;
                 float target = dark ? .64f : 1f - impact * .58f;
-                float light = Mathf.MoveTowards(roomLight, target, Time.unscaledDeltaTime * (impact > 0f ? 12f : 2.6f));
-                if (light != roomLight)
+                float step = Time.unscaledDeltaTime * (impact > 0f ? 12f : 2.6f);
+                Graphic shade = blueFeed.root.activeSelf ? blueFeed.shade : orangeFeed.shade;
+                Color tint = shade.color;
+                float opacity = Mathf.MoveTowards(tint.a, 1f - target, step);
+                if (opacity != tint.a)
                 {
-                    roomLight = light;
-                    var tint = new Color(light, light, light);
-                    foreach (RawImage layer in roomLayers)
-                        layer.canvasRenderer.SetColor(tint);
+                    tint.a = opacity;
+                    shade.color = tint;
                 }
             }
             listenerLamp.canvasRenderer.SetAlpha(newMessage ? .73f + Mathf.Sin(time * 4.1f) * .26f : .19f);

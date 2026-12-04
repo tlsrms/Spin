@@ -1,0 +1,2004 @@
+fileFormatVersion: 2
+guid: ba3bcb00f7f9f2f4f839893f9d512ee2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8632189345943215877
+    second: ListeningCels_0
+  - first:
+      213: -8403546067986733257
+    second: ListeningCels_1
+  - first:
+      213: -4455735264783270092
+    second: ListeningCels_2
+  - first:
+      213: 2465763817261623445
+    second: ListeningCels_3
+  - first:
+      213: 4044988897368137447
+    second: ListeningCels_4
+  - first:
+      213: 5351124889548239907
+    second: ListeningCels_5
+  - first:
+      213: 4085612831569684374
+    second: ListeningCels_6
+  - first:
+      213: -2354286824701944190
+    second: ListeningCels_7
+  - first:
+      213: -8484310732552397048
+    second: ListeningCels_8
+  - first:
+      213: 3430860744373978937
+    second: ListeningCels_9
+  - first:
+      213: 4824421297588599678
+    second: ListeningCels_10
+  - first:
+      213: -60094513132335575
+    second: ListeningCels_11
+  - first:
+      213: -8915783072595083769
+    second: ListeningCels_12
+  - first:
+      213: -3513467958344407929
+    second: ListeningCels_13
+  - first:
+      213: -8425013238593624692
+    second: ListeningCels_14
+  - first:
+      213: -7539927295129305553
+    second: ListeningCels_15
+  - first:
+      213: 3542792568524004368
+    second: ListeningCels_16
+  - first:
+      213: 2841869178039642021
+    second: ListeningCels_17
+  - first:
+      213: -1914793698462498514
+    second: ListeningCels_18
+  - first:
+      213: -8660808349674518253
+    second: ListeningCels_19
+  - first:
+      213: -9089201546746360161
+    second: ListeningCels_20
+  - first:
+      213: -3688048459439539885
+    second: ListeningCels_21
+  - first:
+      213: 6996369617455015853
+    second: ListeningCels_22
+  - first:
+      213: -8760101981991473200
+    second: ListeningCels_23
+  - first:
+      213: -190474436593790005
+    second: ListeningCels_24
+  - first:
+      213: -6290902175039946239
+    second: ListeningCels_25
+  - first:
+      213: 3999487889747744100
+    second: ListeningCels_26
+  - first:
+      213: -3962219997251359654
+    second: ListeningCels_27
+  - first:
+      213: -3124244243327746334
+    second: ListeningCels_28
+  - first:
+      213: 4939386619824712832
+    second: ListeningCels_29
+  - first:
+      213: -1483680171167931629
+    second: ListeningCels_30
+  - first:
+      213: -572885201247277501
+    second: ListeningCels_31
+  - first:
+      213: -2325751925992374469
+    second: ListeningCels_32
+  - first:
+      213: 4335698966556264047
+    second: ListeningCels_33
+  - first:
+      213: 8133600428885276030
+    second: ListeningCels_34
+  - first:
+      213: -5268245701721720260
+    second: ListeningCels_35
+  - first:
+      213: 3322729053466616549
+    second: ListeningCels_36
+  - first:
+      213: -4958175425452206993
+    second: ListeningCels_37
+  - first:
+      213: 7081823609869649384
+    second: ListeningCels_38
+  - first:
+      213: -2251304359207457465
+    second: ListeningCels_39
+  - first:
+      213: 1777663838849513413
+    second: ListeningCels_40
+  - first:
+      213: 7709708848448352619
+    second: ListeningCels_41
+  - first:
+      213: -7042813812203959380
+    second: ListeningCels_42
+  - first:
+      213: 477636392088296281
+    second: ListeningCels_43
+  - first:
+      213: -2040639101544687826
+    second: ListeningCels_44
+  - first:
+      213: 3348855987500426076
+    second: ListeningCels_45
+  - first:
+      213: 9069426117006445723
+    second: ListeningCels_46
+  - first:
+      213: 6958636316586306144
+    second: ListeningCels_47
+  - first:
+      213: 6279213393602657442
+    second: ListeningCels_48
+  - first:
+      213: 3376036081568745921
+    second: ListeningCels_49
+  - first:
+      213: 8006103746368671571
+    second: ListeningCels_50
+  - first:
+      213: -1815054786900685128
+    second: ListeningCels_51
+  - first:
+      213: -1733594665204537005
+    second: ListeningCels_52
+  - first:
+      213: 2039300128857687435
+    second: ListeningCels_53
+  - first:
+      213: -6268218578727102334
+    second: ListeningCels_54
+  - first:
+      213: -179456459442238996
+    second: ListeningCels_55
+  - first:
+      213: -4216979177485980202
+    second: ListeningCels_56
+  - first:
+      213: 8882552233458755735
+    second: ListeningCels_57
+  - first:
+      213: -6726136168923547684
+    second: ListeningCels_58
+  - first:
+      213: -8767038821269177710
+    second: ListeningCels_59
+  - first:
+      213: -1489747751056278206
+    second: ListeningCels_60
+  - first:
+      213: 863071599962762094
+    second: ListeningCels_61
+  - first:
+      213: 3183547263518109347
+    second: ListeningCels_62
+  - first:
+      213: 6676744248830434721
+    second: ListeningCels_63
+  - first:
+      213: 5633940985742297316
+    second: ListeningCels_64
+  - first:
+      213: 5499335780677882781
+    second: ListeningCels_65
+  - first:
+      213: -6791024305309850325
+    second: ListeningCels_66
+  - first:
+      213: -5157739433721425009
+    second: ListeningCels_67
+  - first:
+      213: -6943441873467245087
+    second: ListeningCels_68
+  - first:
+      213: 7982052447338672316
+    second: ListeningCels_69
+  - first:
+      213: 5652739604008916800
+    second: ListeningCels_70
+  - first:
+      213: 1083154095969959661
+    second: ListeningCels_71
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ListeningCels_0
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 1009
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0a421768d443880800000000000000
+      internalID: -8632189345943215877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_1
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 915
+        width: 93
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7372504006b906b80800000000000000
+      internalID: -8403546067986733257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_2
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1013
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f7969526c0a22c0800000000000000
+      internalID: -4455735264783270092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_3
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 917
+        width: 69
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598e3eba027283220800000000000000
+      internalID: 2465763817261623445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_4
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 915
+        width: 113
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eed60c88ffa22830800000000000000
+      internalID: 4044988897368137447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_5
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 895
+        width: 165
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324364e4cb3034a40800000000000000
+      internalID: 5351124889548239907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_6
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1003
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6972d7b493303b830800000000000000
+      internalID: 4085612831569684374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_7
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 962
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e12424b94e35fd0800000000000000
+      internalID: -2354286824701944190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_8
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 901
+        width: 95
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f1e2e275ca14a80800000000000000
+      internalID: -8484310732552397048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_9
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 867
+        width: 163
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9374e366baddc9f20800000000000000
+      internalID: 3430860744373978937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_10
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 917
+        width: 131
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7bf899fb99c3f240800000000000000
+      internalID: 4824421297588599678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_11
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 855
+        width: 161
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e0cc3db508a2ff0800000000000000
+      internalID: -60094513132335575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_12
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 965
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e77878886c44480800000000000000
+      internalID: -8915783072595083769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_13
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 949
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7842a2dc187ad3fc0800000000000000
+      internalID: -3513467958344407929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_14
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 949
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85e9add817541b80800000000000000
+      internalID: -8425013238593624692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_15
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 959
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ebb85c21ccc5790800000000000000
+      internalID: -7539927295129305553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_16
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 927
+        width: 47
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c54cf02178a2130800000000000000
+      internalID: 3542792568524004368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_17
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 941
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a72f27e5f8507720800000000000000
+      internalID: 2841869178039642021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_18
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 945
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e218cf8b6494d65e0800000000000000
+      internalID: -1914793698462498514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_19
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 951
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319c9e161b0aec780800000000000000
+      internalID: -8660808349674518253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_20
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 925
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e8042995bacd180800000000000000
+      internalID: -9089201546746360161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_21
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 897
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359fdac577b61dcc0800000000000000
+      internalID: -3688048459439539885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_22
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 917
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7edb54919181160800000000000000
+      internalID: 6996369617455015853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_23
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 899
+        width: 35
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dfe33f09addd6680800000000000000
+      internalID: -8760101981991473200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_24
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 929
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3d804528c4b5df0800000000000000
+      internalID: -190474436593790005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_25
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 866
+        width: 95
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102030c6dc932b8a0800000000000000
+      internalID: -6290902175039946239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_26
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 921
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46514e7ab09018730800000000000000
+      internalID: 3999487889747744100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_27
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 917
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c22edb7ed5309c0800000000000000
+      internalID: -3962219997251359654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_28
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 915
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eef3e4e96474a4d0800000000000000
+      internalID: -3124244243327746334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_29
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 867
+        width: 85
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c28f2f5f93c8440800000000000000
+      internalID: 4939386619824712832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_30
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 919
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313ae35ceb8e86be0800000000000000
+      internalID: -1483680171167931629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_31
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 913
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ee39ad1f3bc08f0800000000000000
+      internalID: -572885201247277501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_32
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 911
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f3b8712f449bfd0800000000000000
+      internalID: -2325751925992374469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_33
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 898
+        width: 13
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f664d921d3f7b2c30800000000000000
+      internalID: 4335698966556264047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 45
+        width: 494
+        height: 852
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e75fba41f7a50e070800000000000000
+      internalID: 8133600428885276030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_35
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 875
+        width: 47
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3af567527e63e6b0800000000000000
+      internalID: -5268245701721720260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_36
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 879
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e26fb43874bc1e20800000000000000
+      internalID: 3322729053466616549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_37
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 894
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6499d758b5013bb0800000000000000
+      internalID: -4958175425452206993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_38
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 897
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e541445d01b74260800000000000000
+      internalID: 7081823609869649384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_39
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 875
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74da62cfc92c1c0e0800000000000000
+      internalID: -2251304359207457465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_40
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 893
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c7beacc7d78ba810800000000000000
+      internalID: 1777663838849513413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_41
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 866
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61337199536efa60800000000000000
+      internalID: 7709708848448352619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_42
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 855
+        width: 51
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab4e58f626e24e90800000000000000
+      internalID: -7042813812203959380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_43
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 901
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95bd83a94c7e0a600800000000000000
+      internalID: 477636392088296281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_44
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 877
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2718a58c813ea3e0800000000000000
+      internalID: -2040639101544687826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_45
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 855
+        width: 9
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5327e217c6897e20800000000000000
+      internalID: 3348855987500426076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_46
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 893
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9cc1d460031ddd70800000000000000
+      internalID: 9069426117006445723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_47
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 885
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a624b8cda029060800000000000000
+      internalID: 6958636316586306144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_48
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 889
+        width: 12
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2acbf82105f342750800000000000000
+      internalID: 6279213393602657442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_49
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 882
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c98ecedde61ade20800000000000000
+      internalID: 3376036081568745921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_50
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 864
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f8a3d60f46b1f60800000000000000
+      internalID: 8006103746368671571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_51
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 795
+        width: 79
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be89e2b941afc6e0800000000000000
+      internalID: -1815054786900685128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_52
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 811
+        width: 81
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359a8f346d801f7e0800000000000000
+      internalID: -1733594665204537005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_53
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 863
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8588fa99ac0d4c10800000000000000
+      internalID: 2039300128857687435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_54
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 864
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2889770c960d209a0800000000000000
+      internalID: -6268218578727102334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_55
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 867
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce9cb4a0d41728df0800000000000000
+      internalID: -179456459442238996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_56
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 869
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddaab4d7c74a75c0800000000000000
+      internalID: -4216979177485980202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_57
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 817
+        width: 47
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798692ec13a254b70800000000000000
+      internalID: 8882552233458755735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_58
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 871
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7b76c7ac6f7a2a0800000000000000
+      internalID: -6726136168923547684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_59
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 871
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29af03e44a8355680800000000000000
+      internalID: -8767038821269177710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_60
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 15
+        width: 563
+        height: 843
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d7a5d305a535be0800000000000000
+      internalID: -1489747751056278206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_61
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 0
+        width: 554
+        height: 870
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b22832c0f3afb00800000000000000
+      internalID: 863071599962762094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_62
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 847
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aee9a77e5b3e2c20800000000000000
+      internalID: 3183547263518109347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_63
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 495
+        width: 107
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad9ba7f48f88ac50800000000000000
+      internalID: 6676744248830434721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_64
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 0
+        width: 59
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e80fa40a77cf2e40800000000000000
+      internalID: 5633940985742297316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_65
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 14
+        width: 47
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9396eb71c0915c40800000000000000
+      internalID: 5499335780677882781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_66
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 15
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2566fcef5f61c1a0800000000000000
+      internalID: -6791024305309850325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_67
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 15
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f839209df470c68b0800000000000000
+      internalID: -5157739433721425009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_68
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 23
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed796d6760f3af90800000000000000
+      internalID: -6943441873467245087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_69
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 13
+        width: 41
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb0b82ef862f5ce60800000000000000
+      internalID: 7982052447338672316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_70
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 17
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 047dbb868b0927e40800000000000000
+      internalID: 5652739604008916800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ListeningCels_71
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 15
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee7c4759e2280f00800000000000000
+      internalID: 1083154095969959661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ListeningCels_0: -8632189345943215877
+      ListeningCels_1: -8403546067986733257
+      ListeningCels_10: 4824421297588599678
+      ListeningCels_11: -60094513132335575
+      ListeningCels_12: -8915783072595083769
+      ListeningCels_13: -3513467958344407929
+      ListeningCels_14: -8425013238593624692
+      ListeningCels_15: -7539927295129305553
+      ListeningCels_16: 3542792568524004368
+      ListeningCels_17: 2841869178039642021
+      ListeningCels_18: -1914793698462498514
+      ListeningCels_19: -8660808349674518253
+      ListeningCels_2: -4455735264783270092
+      ListeningCels_20: -9089201546746360161
+      ListeningCels_21: -3688048459439539885
+      ListeningCels_22: 6996369617455015853
+      ListeningCels_23: -8760101981991473200
+      ListeningCels_24: -190474436593790005
+      ListeningCels_25: -6290902175039946239
+      ListeningCels_26: 3999487889747744100
+      ListeningCels_27: -3962219997251359654
+      ListeningCels_28: -3124244243327746334
+      ListeningCels_29: 4939386619824712832
+      ListeningCels_3: 2465763817261623445
+      ListeningCels_30: -1483680171167931629
+      ListeningCels_31: -572885201247277501
+      ListeningCels_32: -2325751925992374469
+      ListeningCels_33: 4335698966556264047
+      ListeningCels_34: 8133600428885276030
+      ListeningCels_35: -5268245701721720260
+      ListeningCels_36: 3322729053466616549
+      ListeningCels_37: -4958175425452206993
+      ListeningCels_38: 7081823609869649384
+      ListeningCels_39: -2251304359207457465
+      ListeningCels_4: 4044988897368137447
+      ListeningCels_40: 1777663838849513413
+      ListeningCels_41: 7709708848448352619
+      ListeningCels_42: -7042813812203959380
+      ListeningCels_43: 477636392088296281
+      ListeningCels_44: -2040639101544687826
+      ListeningCels_45: 3348855987500426076
+      ListeningCels_46: 9069426117006445723
+      ListeningCels_47: 6958636316586306144
+      ListeningCels_48: 6279213393602657442
+      ListeningCels_49: 3376036081568745921
+      ListeningCels_5: 5351124889548239907
+      ListeningCels_50: 8006103746368671571
+      ListeningCels_51: -1815054786900685128
+      ListeningCels_52: -1733594665204537005
+      ListeningCels_53: 2039300128857687435
+      ListeningCels_54: -6268218578727102334
+      ListeningCels_55: -179456459442238996
+      ListeningCels_56: -4216979177485980202
+      ListeningCels_57: 8882552233458755735
+      ListeningCels_58: -6726136168923547684
+      ListeningCels_59: -8767038821269177710
+      ListeningCels_6: 4085612831569684374
+      ListeningCels_60: -1489747751056278206
+      ListeningCels_61: 863071599962762094
+      ListeningCels_62: 3183547263518109347
+      ListeningCels_63: 6676744248830434721
+      ListeningCels_64: 5633940985742297316
+      ListeningCels_65: 5499335780677882781
+      ListeningCels_66: -6791024305309850325
+      ListeningCels_67: -5157739433721425009
+      ListeningCels_68: -6943441873467245087
+      ListeningCels_69: 7982052447338672316
+      ListeningCels_7: -2354286824701944190
+      ListeningCels_70: 5652739604008916800
+      ListeningCels_71: 1083154095969959661
+      ListeningCels_8: -8484310732552397048
+      ListeningCels_9: 3430860744373978937
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
