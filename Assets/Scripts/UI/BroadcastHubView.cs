@@ -16,40 +16,36 @@ namespace Spin.Rhythm
         [SerializeField] private Text terminalHeading, terminalBody, terminalPage, speaker, line;
         [SerializeField] private Button broadcast, previousPage, nextPage;
         [SerializeField] private Graphic listenerLamp, newsLamp, onAirLamp;
-        [SerializeField] private Graphic blue, orange;
         [SerializeField] private BroadcastWindowGraphic window;
         [SerializeField] private Button frequencies;
         [SerializeField] private AudioSource deviceAudio;
         [SerializeField] private AudioClip switchSound;
-        [SerializeField] private RawImage room;
+        [SerializeField] private RectTransform room;
         [SerializeField] private BroadcastMonitorGraphic monitor;
         [SerializeField] private AudioSource machinery;
         [SerializeField] private AudioClip warningTone, cutoffTone, tuningTone;
         [SerializeField] private Color blueInk = new Color(.52f, .72f, 1f);
         [SerializeField] private Color orangeInk = new Color(1f, .68f, .43f);
-        [SerializeField, Min(0f)] private float idleMotion = 1.35f;
 
-        private Vector2 blueSeat, orangeSeat;
         private float terminalTarget, subtitleTarget;
         private float terminalFade, subtitleFade;
         private bool newMessage, newNews;
-        private bool blueSpeaking, orangeSpeaking;
         private Color newsInk;
         private Phase phase;
         private float changedAt;
         private float humVolume;
         private float roomLight = 1f;
+        private RawImage[] roomLayers;
 
         public void Initialize(SpinChapter chapter, SpinTrack track)
         {
             newsInk = newsLamp.color;
+            if (room != null) roomLayers = room.GetComponentsInChildren<RawImage>(true);
             if (machinery != null)
             {
                 humVolume = machinery.volume;
                 machinery.Play();
             }
-            if (blue != null) blueSeat = blue.rectTransform.anchoredPosition;
-            if (orange != null) orangeSeat = orange.rectTransform.anchoredPosition;
             galaxyName.text = chapter == null ? string.Empty : chapter.DisplayName;
             nextTrack.text = track == null ? string.Empty : track.DisplayName;
             broadcast.interactable = track != null;
@@ -114,8 +110,7 @@ namespace Spin.Rhythm
 
         public void ShowLine(BroadcastHubContent.Line entry)
         {
-            blueSpeaking = entry.speaker == BroadcastHubContent.Speaker.Blue;
-            orangeSpeaking = !blueSpeaking;
+            bool blueSpeaking = entry.speaker == BroadcastHubContent.Speaker.Blue;
             speaker.text = blueSpeaking ? "BLUE" : "ORANGE";
             speaker.color = blueSpeaking ? blueInk : orangeInk;
             line.text = entry.text;
@@ -124,7 +119,6 @@ namespace Spin.Rhythm
 
         public void HideDialogue()
         {
-            blueSpeaking = orangeSpeaking = false;
             SetPanel(subtitles, ref subtitleTarget, false);
         }
 
@@ -175,17 +169,19 @@ namespace Spin.Rhythm
             bool dark = phase == Phase.Shutdown || phase == Phase.Awakening;
             if (machinery != null)
                 machinery.volume = Mathf.MoveTowards(machinery.volume, dark ? 0f : humVolume, Time.unscaledDeltaTime * humVolume);
-            if (room != null)
+            if (roomLayers != null)
             {
                 float impact = phase == Phase.Attacked ? Mathf.Clamp01(1f - age / .38f) : 0f;
                 float target = dark ? .64f : 1f - impact * .58f;
-                roomLight = Mathf.MoveTowards(roomLight, target, Time.unscaledDeltaTime * (impact > 0f ? 12f : 2.6f));
-                room.color = new Color(roomLight, roomLight, roomLight);
+                float light = Mathf.MoveTowards(roomLight, target, Time.unscaledDeltaTime * (impact > 0f ? 12f : 2.6f));
+                if (light != roomLight)
+                {
+                    roomLight = light;
+                    var tint = new Color(light, light, light);
+                    foreach (RawImage layer in roomLayers)
+                        layer.canvasRenderer.SetColor(tint);
+                }
             }
-            if (blue != null)
-                blue.rectTransform.anchoredPosition = blueSeat + Vector2.up * idleMotion * Mathf.Sin(time * (blueSpeaking ? 2.2f : 1.1f));
-            if (orange != null)
-                orange.rectTransform.anchoredPosition = orangeSeat + Vector2.up * idleMotion * Mathf.Sin(time * (orangeSpeaking ? 2.45f : 1.35f) + 1.8f);
             listenerLamp.canvasRenderer.SetAlpha(newMessage ? .73f + Mathf.Sin(time * 4.1f) * .26f : .19f);
             bool alert = phase == Phase.Warning || phase == Phase.Attacked;
             newsLamp.canvasRenderer.SetAlpha(newNews || alert ? .73f + Mathf.Sin(time * 3.3f + 1f) * .26f : .19f);
