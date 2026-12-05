@@ -1,6 +1,5 @@
 using UnityEngine;
 using UnityEngine.UI;
-using static Spin.Rhythm.OrbitMesh;
 
 namespace Spin.Rhythm
 {
@@ -8,14 +7,14 @@ namespace Spin.Rhythm
     public sealed class BroadcastMicrophoneLead : Graphic
     {
         [SerializeField] private Vector2 deckSocket;
-        [SerializeField] private Vector2 cableRest;
+        [SerializeField] private Vector2 microphoneSocket;
+        [SerializeField] private bool microphoneOnDesk;
 
-        private Vector2 microphoneSocket;
-
-        public void SetSocket(Vector2 socket)
+        public void SetSocket(Vector2 socket, bool onDesk = false)
         {
-            if (microphoneSocket == socket) return;
+            if (microphoneSocket == socket && microphoneOnDesk == onDesk) return;
             microphoneSocket = socket;
+            microphoneOnDesk = onDesk;
             SetVerticesDirty();
         }
 
@@ -25,39 +24,34 @@ namespace Spin.Rhythm
             if (microphoneSocket == Vector2.zero) return;
             Vector2 origin = new Vector2(rectTransform.rect.xMin, rectTransform.rect.yMax);
             var start = origin + deckSocket;
-            var bend = origin + cableRest;
             var finish = origin + microphoneSocket;
-            Color outline = new Color32(15, 10, 25, 255);
-            Color coil = new Color32(81, 53, 76, 255);
-            Color glare = new Color32(183, 126, 105, 255);
-            Vector2 previous = start;
-            const int segments = 144;
-            for (int i = 1; i <= segments; i++)
-            {
-                float t = i / (float)segments;
-                Vector2 center = CablePoint(t, start, bend, finish);
-                Vector2 tangent = (CablePoint(Mathf.Min(1f, t + .005f), start, bend, finish)
-                    - CablePoint(t - .005f, start, bend, finish)).normalized;
-                var normal = new Vector2(-tangent.y, tangent.x);
-                float amplitude = Mathf.Clamp01(t * 18f) * Mathf.Clamp01((1f - t) * 17f) * 4.2f;
-                float angle = t * 25f * Mathf.PI * 2f;
-                Vector2 point = center + (normal * Mathf.Sin(angle) + tangent * (.53f * Mathf.Cos(angle))) * amplitude;
-                Line(mesh, previous, point, 5.8f, outline);
-                Line(mesh, previous + Vector2.up, point + Vector2.up, 3.1f, coil);
-                if (Mathf.Sin(angle) > .18f)
-                    Line(mesh, previous + Vector2.up * 1.65f, point + Vector2.up * 1.65f, .9f, glare);
-                previous = point;
-            }
+            var departure = start + (microphoneOnDesk ? new Vector2(24f, -18f) : new Vector2(22f, -26f));
+            var approach = finish + (microphoneOnDesk ? new Vector2(16f, 10f) : new Vector2(-23f, -21f));
+            DrawCable(mesh, start, departure, approach, finish, new Vector2(1f, -1.2f), 4.4f, new Color32(30, 10, 21, 112));
+            DrawCable(mesh, start, departure, approach, finish, Vector2.zero, 3.8f, new Color32(35, 18, 26, 255));
+            DrawCable(mesh, start, departure, approach, finish, Vector2.up * .35f, 1.25f, new Color32(156, 108, 118, 255));
         }
 
-        private static Vector2 CablePoint(float t, Vector2 start, Vector2 bend, Vector2 finish)
+        private static void DrawCable(VertexHelper mesh, Vector2 start, Vector2 departure, Vector2 approach,
+            Vector2 finish, Vector2 offset, float width, Color32 color)
         {
-            if (t < .53f)
-                return Bezier(start, start + new Vector2(27f, -13f),
-                    bend + new Vector2(-86f, -21f), bend, t / .53f);
-
-            return Bezier(bend, bend + new Vector2(49f, 5f),
-                finish + new Vector2(-28f, -69f), finish, (t - .53f) / .47f);
+            const int segments = 48;
+            int first = mesh.currentVertCount;
+            for (int i = 0; i <= segments; i++)
+            {
+                float t = i / (float)segments;
+                Vector2 point = Bezier(start, departure, approach, finish, t) + offset;
+                float u = 1f - t;
+                Vector2 tangent = (u * u * (departure - start) + 2f * u * t * (approach - departure)
+                    + t * t * (finish - approach)).normalized;
+                var side = new Vector2(-tangent.y, tangent.x) * (.5f * width);
+                mesh.AddVert(point - side, color, Vector2.zero);
+                mesh.AddVert(point + side, color, Vector2.zero);
+                if (i == 0) continue;
+                int finishPair = first + i * 2;
+                mesh.AddTriangle(finishPair - 2, finishPair - 1, finishPair);
+                mesh.AddTriangle(finishPair - 1, finishPair + 1, finishPair);
+            }
         }
 
         private static Vector2 Bezier(Vector2 a, Vector2 b, Vector2 c, Vector2 d, float t)
