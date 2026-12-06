@@ -10,7 +10,7 @@ namespace Spin.Rhythm
 
         private const int FramesPerSecond = 2;
         private const int FramesPerMotion = 4;
-        private const int SecondsPerPose = 6;
+        private const int SecondsPerLoop = 6;
         private const int BlinkFrame = 6;
 
         [SerializeField] private RawImage upperBody;
@@ -29,25 +29,26 @@ namespace Spin.Rhythm
         private void OnEnable()
         {
             openedAt = Time.unscaledTimeAsDouble;
-            currentUpperCel = -1;
-            ShowPose(Pose.Reading);
-            ShowUpperCel(0);
+            var pose = (Pose)Random.Range(0, (int)Pose.Thinking + 1);
+            ShowPose(pose);
+            ShowUpperCel(CelForFrame(0));
         }
 
         private void Update()
         {
-            double elapsed = (Time.unscaledTimeAsDouble - openedAt) % (3 * SecondsPerPose);
-            var pose = (Pose)(int)(elapsed / SecondsPerPose);
-            int frame = (int)((elapsed % SecondsPerPose) * FramesPerSecond);
-            if (pose != currentPose) ShowPose(pose);
+            double localTime = (Time.unscaledTimeAsDouble - openedAt) % SecondsPerLoop;
+            int cel = CelForFrame((int)(localTime * FramesPerSecond));
+            if (cel != currentUpperCel) ShowUpperCel(cel);
+        }
 
-            int cel = pose switch
+        private int CelForFrame(int frame)
+        {
+            return currentPose switch
             {
                 Pose.Reading => frame % FramesPerMotion,
                 Pose.Broadcasting => FramesPerMotion + (frame / FramesPerSecond) % 2,
                 _ => FramesPerMotion + 2 + (frame == BlinkFrame ? 1 : 0)
             };
-            if (cel != currentUpperCel) ShowUpperCel(cel);
         }
 
         private void ShowPose(Pose pose)

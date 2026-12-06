@@ -28,5 +28,7 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
+    - _InkDetail: 0.14
+    - _LampSpill: 0.8
     - _UseSurfaceMap: 1
     m_Colors: []

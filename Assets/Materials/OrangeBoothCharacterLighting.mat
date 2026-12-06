@@ -38,6 +38,8 @@ Material:
     m_Ints: []
     m_Floats:
     - _ColorMask: 15
+    - _InkDetail: 0.26
+    - _LampSpill: 0.65
     - _Stencil: 0
     - _StencilComp: 8
     - _StencilOp: 0

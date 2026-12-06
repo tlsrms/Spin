@@ -11,14 +11,18 @@ namespace Spin.Rhythm
         private const int MapWidth = 144;
         private const int MapHeight = 108;
         private const float AccentScale = 2f;
+        private const int FirstAccent = 2;
 
         private static readonly int LightMap = Shader.PropertyToID("_BoothLightMap");
         private static readonly int Dimensions = Shader.PropertyToID("_BoothDimensions");
         private static readonly int KeyPosition = Shader.PropertyToID("_BoothKeyPosition");
         private static readonly int KeyColor = Shader.PropertyToID("_BoothKeyColor");
+        private static readonly int EquipmentPosition = Shader.PropertyToID("_BoothEquipmentPosition");
+        private static readonly int EquipmentColor = Shader.PropertyToID("_BoothEquipmentColor");
         private static readonly int Ambient = Shader.PropertyToID("_BoothAmbient");
 
         [SerializeField] private Light source;
+        [SerializeField] private Light equipmentLight;
         [SerializeField] private Light[] accents;
         [SerializeField] private Color ambientColor = new Color(.66f, .72f, .84f);
 
@@ -37,13 +41,13 @@ namespace Spin.Rhythm
             booth = (RectTransform)transform;
             lightMap = new Texture2D(MapWidth, MapHeight, TextureFormat.RGBA32, false, true)
             {
-                name = "BLUE booth light field",
+                name = gameObject.name + " light field",
                 hideFlags = HideFlags.HideAndDontSave,
                 filterMode = FilterMode.Bilinear,
                 wrapMode = TextureWrapMode.Clamp,
             };
 
-            positions = new Vector4[1 + (accents?.Length ?? 0)];
+            positions = new Vector4[FirstAccent + (accents?.Length ?? 0)];
             radiances = new Vector4[positions.Length];
             receivers = GetComponentsInChildren<BroadcastBoothLightCoordinates>(true);
             Canvas.willRenderCanvases += UpdateLighting;
@@ -60,7 +64,7 @@ namespace Spin.Rhythm
             lit = new Material(original) { hideFlags = HideFlags.HideAndDontSave };
             lit.SetTexture(LightMap, lightMap);
             lit.SetVector(Ambient, QualitySettings.activeColorSpace == ColorSpace.Linear ? ambientColor.linear : ambientColor);
-            SetKey(lit, booth.rect);
+            SetLightParameters(lit, booth.rect);
             materials.Add(original, lit);
             return lit;
         }
@@ -72,8 +76,9 @@ namespace Spin.Rhythm
             bool dirty = !initialized || rect != lastRect;
             Matrix4x4 worldToLocal = booth.worldToLocalMatrix;
             dirty |= ReadLight(source, 0, rect.min, worldToLocal, linear);
-            for (int i = 1; i < positions.Length; i++)
-                dirty |= ReadLight(accents[i - 1], i, rect.min, worldToLocal, linear);
+            dirty |= ReadLight(equipmentLight, 1, rect.min, worldToLocal, linear);
+            for (int i = FirstAccent; i < positions.Length; i++)
+                dirty |= ReadLight(accents[i - FirstAccent], i, rect.min, worldToLocal, linear);
 
             Vector4 ambient = linear ? ambientColor.linear : ambientColor;
             foreach (Material material in materials.Values)
@@ -83,7 +88,7 @@ namespace Spin.Rhythm
             lastRect = rect;
             initialized = true;
             foreach (Material material in materials.Values)
-                SetKey(material, rect);
+                SetLightParameters(material, rect);
 
             Vector4 key = positions[0];
             for (int y = 0; y < MapHeight; y++)
@@ -93,7 +98,7 @@ namespace Spin.Rhythm
                 {
                     float px = (x + .5f) * rect.width / MapWidth;
                     Vector3 trim = Vector3.zero;
-                    for (int i = 1; i < positions.Length; i++)
+                    for (int i = FirstAccent; i < positions.Length; i++)
                     {
                         Vector4 radiance = radiances[i];
                         trim += new Vector3(radiance.x, radiance.y, radiance.z) * Falloff(positions[i], px, py);
@@ -108,11 +113,13 @@ namespace Spin.Rhythm
             lightMap.Apply(false, false);
         }
 
-        private void SetKey(Material material, Rect rect)
+        private void SetLightParameters(Material material, Rect rect)
         {
             material.SetVector(Dimensions, new Vector4(rect.width, rect.height, 0f, 0f));
             material.SetVector(KeyPosition, positions[0]);
             material.SetVector(KeyColor, radiances[0]);
+            material.SetVector(EquipmentPosition, positions[1]);
+            material.SetVector(EquipmentColor, radiances[1]);
         }
 
         private bool ReadLight(Light lamp, int slot, Vector2 origin, Matrix4x4 worldToLocal, bool linear)
