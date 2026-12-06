@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.InputSystem.UI;
 using UnityEngine.UI;
 
 namespace Spin.Rhythm
@@ -14,6 +15,28 @@ namespace Spin.Rhythm
         [SerializeField] private Text feedbackLabel;
         [SerializeField] private Text trackLabel;
         [SerializeField] private Text tempoLabel;
+        [Header("Gameplay HUD")]
+        [SerializeField] private RectTransform progressBarRoot;
+        [SerializeField] private RectTransform progressFill;
+        [SerializeField] private RectTransform statsRoot;
+        [SerializeField] private Text scoreEcho;
+        [SerializeField] private Text scoreLabel;
+        [SerializeField] private Text comboLabel;
+        [SerializeField] private Text[] scoreDeltaLabels;
+        [SerializeField] private Text[] noteJudgementLabels;
+
+        [Header("Timing Panels")]
+        [SerializeField] private RectTransform timingHistoryRoot;
+        [SerializeField] private RectTransform timingScrollThumb;
+        [SerializeField] private Text timingRangeLabel;
+        [SerializeField] private TimingHistoryPanel.Row[] timingHistoryRows;
+        [SerializeField] private RectTransform timingOffsetRoot;
+        [SerializeField] private Text timingOffsetLabel;
+        [SerializeField] private Button decreaseOffset;
+        [SerializeField] private Button resetOffset;
+        [SerializeField] private Button increaseOffset;
+        [SerializeField] private InputSystemUIInputModule pointerInput;
+
         [Header("Feedback")]
         [SerializeField, Range(0f, 2f)] private float effectIntensity = 1f;
         [Tooltip("Small board impulse in canvas units. Zero disables movement.")]
@@ -44,23 +67,19 @@ namespace Spin.Rhythm
             layout = (RectTransform)board.transform.parent;
             canvasRect = (RectTransform)centerLabel.canvas.rootCanvas.transform;
             FitLayout();
-            Font fallback = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
-            foreach (Text label in GetComponentsInChildren<Text>(true))
-                if (label.font == null) label.font = fallback;
             centerBaseScale = centerLabel.rectTransform.localScale;
             feedbackBaseScale = feedbackLabel.rectTransform.localScale;
             feedbackBasePosition = feedbackLabel.rectTransform.anchoredPosition;
             timingDebug = new TimingDebugFeedback(feedbackLabel);
             board.Initialize(session);
             ApplyFeedbackSettings();
-            noteJudgements = new NoteJudgementPool(board, feedbackLabel);
-            timingHistory = new TimingHistoryPanel(session, keyboardInput,
-                (RectTransform)centerLabel.canvas.rootCanvas.transform, feedbackLabel.font);
-            timingOffset = new TimingOffsetControl(session,
-                (RectTransform)centerLabel.canvas.rootCanvas.transform, feedbackLabel.font);
-            progressBar = new StageProgressBar(session, (RectTransform)centerLabel.canvas.rootCanvas.transform);
-            statsHud = new GameplayStatsHud(session,
-                (RectTransform)centerLabel.canvas.rootCanvas.transform, feedbackLabel.font);
+            noteJudgements = new NoteJudgementPool(board, noteJudgementLabels);
+            timingHistory = new TimingHistoryPanel(session, keyboardInput, canvasRect, timingHistoryRoot,
+                timingScrollThumb, timingRangeLabel, timingHistoryRows);
+            timingOffset = new TimingOffsetControl(session, timingOffsetRoot, timingOffsetLabel,
+                decreaseOffset, resetOffset, increaseOffset, pointerInput);
+            progressBar = new StageProgressBar(session, progressBarRoot, progressFill);
+            statsHud = new GameplayStatsHud(session, statsRoot, scoreEcho, scoreLabel, comboLabel, scoreDeltaLabels);
         }
 
         private void OnValidate() => ApplyFeedbackSettings();
@@ -91,14 +110,7 @@ namespace Spin.Rhythm
             statsHud.Hide();
         }
 
-        private void OnDestroy()
-        {
-            noteJudgements?.Dispose();
-            timingHistory?.Dispose();
-            timingOffset?.Dispose();
-            progressBar?.Dispose();
-            statsHud?.Dispose();
-        }
+        private void OnDestroy() => timingOffset?.Dispose();
 
         private void RefreshState()
         {
@@ -196,6 +208,5 @@ namespace Spin.Rhythm
             if (age < 0f || age > 0.3f) return 0f;
             return Mathf.Exp(-18f * age) * Mathf.Cos(24f * age);
         }
-
     }
 }

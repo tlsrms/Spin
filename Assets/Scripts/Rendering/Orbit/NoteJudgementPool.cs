@@ -3,10 +3,9 @@ using UnityEngine.UI;
 
 namespace Spin.Rhythm
 {
-    // Prewarm once so chords and rapid notes keep independent labels without per-hit object creation.
+    // Reuse scene labels so chords and rapid notes keep independent feedback.
     internal sealed class NoteJudgementPool
     {
-        private const int Capacity = 12;
         private const float Duration = 0.55f;
 
         private sealed class Entry
@@ -20,32 +19,16 @@ namespace Spin.Rhythm
             public Color Tint;
         }
 
-        private readonly Entry[] entries = new Entry[Capacity];
+        private readonly Entry[] entries;
         private readonly OrbitBoardGraphic board;
         private int next;
 
-        public NoteJudgementPool(OrbitBoardGraphic owner, Text styleSource)
+        public NoteJudgementPool(OrbitBoardGraphic owner, Text[] labels)
         {
             board = owner;
-            for (int i = 0; i < entries.Length; i++)
-            {
-                Text label = Object.Instantiate(styleSource, board.rectTransform, false);
-                label.name = $"Note judgement {i + 1}";
-                label.text = string.Empty;
-                label.raycastTarget = false;
-                label.alignment = TextAnchor.MiddleCenter;
-                label.resizeTextForBestFit = false;
-                label.fontSize = 16;
-                label.fontStyle = FontStyle.Bold;
-                label.supportRichText = false;
-                RectTransform rect = label.rectTransform;
-                rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(0.5f, 0.5f);
-                rect.sizeDelta = new Vector2(112f, 26f);
-                rect.localScale = Vector3.one;
-                rect.localRotation = Quaternion.identity;
-                label.gameObject.SetActive(false);
-                entries[i] = new Entry { Label = label };
-            }
+            entries = new Entry[labels.Length];
+            for (int index = 0; index < entries.Length; index++)
+                entries[index] = new Entry { Label = labels[index] };
         }
 
         public void Show(HitResult result, Color tint)
@@ -99,12 +82,6 @@ namespace Spin.Rhythm
                 entry.Active = false;
                 if (entry.Label != null) entry.Label.gameObject.SetActive(false);
             }
-        }
-
-        public void Dispose()
-        {
-            foreach (Entry entry in entries)
-                if (entry.Label != null) Object.Destroy(entry.Label.gameObject);
         }
     }
 }

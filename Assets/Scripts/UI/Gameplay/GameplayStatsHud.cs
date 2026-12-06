@@ -1,12 +1,11 @@
-using System;
 using System.Globalization;
 using UnityEngine;
 using UnityEngine.UI;
 
 namespace Spin.Rhythm
 {
-    // Always visible for a valid track, including pause and results. No scene wiring is required.
-    internal sealed class GameplayStatsHud : IDisposable
+    // Always visible for a valid track, including pause and results.
+    internal sealed class GameplayStatsHud
     {
         private static readonly Color RestColor = OrbitBoardGraphic.Cream;
         private readonly RhythmSession session;
@@ -22,26 +21,15 @@ namespace Spin.Rhythm
         private Color judgementTint;
         private bool missed;
 
-        public GameplayStatsHud(RhythmSession session, RectTransform canvas, Font font)
+        public GameplayStatsHud(RhythmSession session, RectTransform root, Text scoreEcho, Text scoreLabel,
+            Text comboLabel, Text[] deltaLabels)
         {
             this.session = session;
-            var element = new GameObject("Score and combo", typeof(RectTransform));
-            element.layer = canvas.gameObject.layer;
-            root = (RectTransform)element.transform;
-            root.SetParent(canvas, false);
-            root.anchorMin = Vector2.zero;
-            root.anchorMax = Vector2.one;
-            root.pivot = new Vector2(.5f, .5f);
-            root.anchoredPosition = root.sizeDelta = Vector2.zero;
-            scoreEcho = CreateLabel("Score afterglow", font, 32, -44f, 42f, Color.clear);
-            scoreLabel = CreateLabel("Score", font, 32, -44f, 42f, RestColor);
-            comboLabel = CreateLabel("Combo", font, 38, 0f, 64f, RestColor);
-            comboLabel.fontStyle = FontStyle.BoldAndItalic;
-            comboLabel.supportRichText = true;
-            scoreLabel.fontStyle = scoreEcho.fontStyle = FontStyle.Bold;
-            comboLabel.rectTransform.anchorMin = comboLabel.rectTransform.anchorMax =
-                comboLabel.rectTransform.pivot = new Vector2(.5f, .5f);
-            deltas = new ScoreDeltaPopupPool(root, font);
+            this.root = root;
+            this.scoreEcho = scoreEcho;
+            this.scoreLabel = scoreLabel;
+            this.comboLabel = comboLabel;
+            deltas = new ScoreDeltaPopupPool(deltaLabels);
             Update();
         }
 
@@ -114,36 +102,10 @@ namespace Spin.Rhythm
             deltas.Clear();
         }
 
-        private Text CreateLabel(string name, Font font, int size, float y, float height, Color tint)
-        {
-            var element = new GameObject(name, typeof(RectTransform), typeof(CanvasRenderer), typeof(Text));
-            element.layer = root.gameObject.layer;
-            var rect = (RectTransform)element.transform;
-            rect.SetParent(root, false);
-            rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(.5f, 1f);
-            rect.anchoredPosition = new Vector2(0f, y);
-            rect.sizeDelta = new Vector2(320f, height);
-            Text label = element.GetComponent<Text>();
-            label.font = font;
-            label.fontSize = size;
-            label.alignment = TextAnchor.MiddleCenter;
-            label.color = tint;
-            label.supportRichText = false;
-            label.raycastTarget = false;
-            label.horizontalOverflow = HorizontalWrapMode.Overflow;
-            label.verticalOverflow = VerticalWrapMode.Truncate;
-            return label;
-        }
-
         public void Hide()
         {
             ResetFeedback();
             if (root != null) root.gameObject.SetActive(false);
-        }
-
-        public void Dispose()
-        {
-            if (root != null) UnityEngine.Object.Destroy(root.gameObject);
         }
     }
 }

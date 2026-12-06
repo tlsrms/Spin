@@ -14,6 +14,7 @@ namespace Spin.Rhythm
         private const float RestDuration = 1f;
 
         [SerializeField] private RawImage upperBody;
+        [SerializeField] private Texture2D closedEyes;
         [SerializeField] private RectTransform fader;
         [SerializeField] private Vector2[] faderPositions;
         [SerializeField] private GameObject cueLight;
@@ -22,21 +23,33 @@ namespace Spin.Rhythm
         private int firstFrame;
         private int currentFrame;
         private Graphic faderArtwork;
+        private Texture openEyes;
+        private BroadcastBlink blink;
+
+        private void Awake() => openEyes = upperBody.texture;
 
         private void OnEnable()
         {
             faderArtwork = fader.GetComponent<Graphic>();
             openedAt = Time.unscaledTimeAsDouble;
             firstFrame = Random.Range(0, MotionCount) * FramesPerMotion;
+            blink.Reset(openedAt);
             ShowFrame(firstFrame);
+        }
+
+        private void OnDisable()
+        {
+            if (upperBody != null) upperBody.texture = openEyes;
         }
 
         private void Update()
         {
-            double localTime = (Time.unscaledTimeAsDouble - openedAt) % (MotionDuration + RestDuration);
+            double now = Time.unscaledTimeAsDouble;
+            double localTime = (now - openedAt) % (MotionDuration + RestDuration);
             int cel = Mathf.Min((int)(localTime * FramesPerSecond), FramesPerMotion - 1);
             int frame = firstFrame + cel;
             if (frame != currentFrame) ShowFrame(frame);
+            upperBody.texture = blink.IsClosed(now) && closedEyes != null ? closedEyes : openEyes;
         }
 
         private void ShowFrame(int frame)

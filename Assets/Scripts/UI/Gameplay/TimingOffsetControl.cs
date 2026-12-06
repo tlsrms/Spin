@@ -1,7 +1,6 @@
 using System;
 using System.Globalization;
 using UnityEngine;
-using UnityEngine.Events;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.UI;
@@ -20,35 +19,27 @@ namespace Spin.Rhythm
         private readonly Button decrease;
         private readonly Button reset;
         private readonly Button increase;
-        private readonly GraphicRaycaster ownedRaycaster;
         private int displayedOffset = int.MinValue;
         private bool wasEditable;
         private bool initialized;
 
-        public TimingOffsetControl(RhythmSession session, RectTransform canvas, Font font)
+        public TimingOffsetControl(RhythmSession session, RectTransform root, Text valueLabel,
+            Button decrease, Button reset, Button increase, InputSystemUIInputModule pointerInput)
         {
             this.session = session;
-            root = NewRect("Timing offset control", canvas);
-            root.anchorMin = root.anchorMax = root.pivot = new Vector2(1f, 0f);
-            root.anchoredPosition = new Vector2(-24f, 24f);
-            root.sizeDelta = new Vector2(280f, 40f);
-            var background = root.gameObject.AddComponent<Image>();
-            background.color = new Color(0.025f, 0.028f, 0.037f, 0.96f);
-            background.raycastTarget = false;
+            this.root = root;
+            this.valueLabel = valueLabel;
+            this.decrease = decrease;
+            this.reset = reset;
+            this.increase = increase;
+            decrease.onClick.AddListener(Decrease);
+            reset.onClick.AddListener(Reset);
+            increase.onClick.AddListener(Increase);
 
-            valueLabel = MakeLabel(root, "Offset value", font, 14, 12f, 6f, 140f, 28f);
-            decrease = MakeButton("Decrease offset", "-", font, 158f, () => Adjust(-1));
-            reset = MakeButton("Reset offset", "0", font, 192f, () => session.SetTimingOffset(0));
-            increase = MakeButton("Increase offset", "+", font, 226f, () => Adjust(1));
-
-            if (canvas.GetComponent<GraphicRaycaster>() == null)
-                ownedRaycaster = canvas.gameObject.AddComponent<GraphicRaycaster>();
             if (EventSystem.current == null)
             {
-                var pointerInput = new GameObject("Gameplay pointer input", typeof(EventSystem));
-                pointerInput.transform.SetParent(root, false);
-                pointerInput.GetComponent<EventSystem>().sendNavigationEvents = false;
-                pointerInput.AddComponent<InputSystemUIInputModule>().AssignDefaultActions();
+                if (pointerInput.actionsAsset == null) pointerInput.AssignDefaultActions();
+                pointerInput.gameObject.SetActive(true);
             }
             Update();
         }
@@ -78,50 +69,9 @@ namespace Spin.Rhythm
             Update();
         }
 
-        private Button MakeButton(string name, string text, Font font, float x, UnityAction onClick)
-        {
-            RectTransform rect = NewRect(name, root);
-            rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(0f, 1f);
-            rect.anchoredPosition = new Vector2(x, -6f);
-            rect.sizeDelta = new Vector2(28f, 28f);
-            var background = rect.gameObject.AddComponent<Image>();
-            background.color = new Color(0.14f, 0.16f, 0.2f);
-            var button = rect.gameObject.AddComponent<Button>();
-            button.targetGraphic = background;
-            button.navigation = new Navigation { mode = Navigation.Mode.None };
-            button.onClick.AddListener(onClick);
-            Text label = MakeLabel(rect, "Label", font, 16, 0f, 0f, 28f, 28f);
-            label.alignment = TextAnchor.MiddleCenter;
-            return button;
-        }
-
-        private static Text MakeLabel(RectTransform parent, string name, Font font, int size,
-            float x, float y, float width, float height)
-        {
-            RectTransform rect = NewRect(name, parent);
-            rect.anchorMin = rect.anchorMax = rect.pivot = new Vector2(0f, 1f);
-            rect.anchoredPosition = new Vector2(x, -y);
-            rect.sizeDelta = new Vector2(width, height);
-            var label = rect.gameObject.AddComponent<Text>();
-            label.font = font;
-            label.fontSize = size;
-            label.color = Foreground;
-            label.alignment = TextAnchor.MiddleLeft;
-            label.horizontalOverflow = HorizontalWrapMode.Overflow;
-            label.verticalOverflow = VerticalWrapMode.Truncate;
-            label.supportRichText = false;
-            label.raycastTarget = false;
-            return label;
-        }
-
-        private static RectTransform NewRect(string name, RectTransform parent)
-        {
-            var element = new GameObject(name, typeof(RectTransform));
-            element.layer = parent.gameObject.layer;
-            var rect = (RectTransform)element.transform;
-            rect.SetParent(parent, false);
-            return rect;
-        }
+        private void Decrease() => Adjust(-1);
+        private void Increase() => Adjust(1);
+        private void Reset() => session.SetTimingOffset(0);
 
         public void Hide()
         {
@@ -130,8 +80,9 @@ namespace Spin.Rhythm
 
         public void Dispose()
         {
-            if (root != null) UnityEngine.Object.Destroy(root.gameObject);
-            if (ownedRaycaster != null) UnityEngine.Object.Destroy(ownedRaycaster);
+            if (decrease != null) decrease.onClick.RemoveListener(Decrease);
+            if (reset != null) reset.onClick.RemoveListener(Reset);
+            if (increase != null) increase.onClick.RemoveListener(Increase);
         }
     }
 }

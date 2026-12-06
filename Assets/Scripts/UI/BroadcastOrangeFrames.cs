@@ -11,10 +11,10 @@ namespace Spin.Rhythm
         private const int FramesPerSecond = 2;
         private const int FramesPerMotion = 4;
         private const int SecondsPerLoop = 6;
-        private const int BlinkFrame = 6;
 
         [SerializeField] private RawImage upperBody;
         [SerializeField] private RawImage foregroundArms;
+        [SerializeField] private Texture2D closedEyes;
         [SerializeField] private Rect[] upperCels;
         [SerializeField] private Rect[] armCels;
         [SerializeField] private GameObject restingMicrophone;
@@ -25,29 +25,51 @@ namespace Spin.Rhythm
         private double openedAt;
         private int currentUpperCel;
         private Pose currentPose;
+        private Texture openUpperBody;
+        private Texture openArms;
+        private BroadcastBlink blink;
+
+        private void Awake()
+        {
+            openUpperBody = upperBody.texture;
+            openArms = foregroundArms.texture;
+        }
 
         private void OnEnable()
         {
             openedAt = Time.unscaledTimeAsDouble;
             var pose = (Pose)Random.Range(0, (int)Pose.Thinking + 1);
+            blink.Reset(openedAt);
             ShowPose(pose);
-            ShowUpperCel(CelForFrame(0));
+            ShowUpperCel(CelForFrame(0, false));
+        }
+
+        private void OnDisable()
+        {
+            if (upperBody != null) upperBody.texture = openUpperBody;
+            if (foregroundArms != null) foregroundArms.texture = openArms;
         }
 
         private void Update()
         {
-            double localTime = (Time.unscaledTimeAsDouble - openedAt) % SecondsPerLoop;
-            int cel = CelForFrame((int)(localTime * FramesPerSecond));
+            double now = Time.unscaledTimeAsDouble;
+            double localTime = (now - openedAt) % SecondsPerLoop;
+            bool isBlinking = currentPose != Pose.Broadcasting && blink.IsClosed(now);
+            int cel = CelForFrame((int)(localTime * FramesPerSecond), isBlinking);
             if (cel != currentUpperCel) ShowUpperCel(cel);
+
+            bool useClosedEyes = isBlinking && currentPose == Pose.Reading && closedEyes != null;
+            upperBody.texture = useClosedEyes ? closedEyes : openUpperBody;
+            foregroundArms.texture = useClosedEyes ? closedEyes : openArms;
         }
 
-        private int CelForFrame(int frame)
+        private int CelForFrame(int frame, bool isBlinking)
         {
             return currentPose switch
             {
                 Pose.Reading => frame % FramesPerMotion,
                 Pose.Broadcasting => FramesPerMotion + (frame / FramesPerSecond) % 2,
-                _ => FramesPerMotion + 2 + (frame == BlinkFrame ? 1 : 0)
+                _ => FramesPerMotion + 2 + (isBlinking ? 1 : 0)
             };
         }
 

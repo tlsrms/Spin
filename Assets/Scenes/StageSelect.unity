@@ -132,7 +132,7 @@ GameObject:
   - component: {fileID: 1004}
   - component: {fileID: 1470993400}
   m_Layer: 0
-  m_Name: Main Camera
+  m_Name: Stage Select Camera
   m_TagString: MainCamera
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -527,7 +527,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2007}
   m_Layer: 5
-  m_Name: Space
+  m_Name: Space Backdrop
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -604,7 +604,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2011}
   m_Layer: 5
-  m_Name: Systems
+  m_Name: Star Systems
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -658,7 +658,7 @@ GameObject:
   - component: {fileID: 2045}
   - component: {fileID: 2046}
   m_Layer: 5
-  m_Name: 00 DAWN ORBIT
+  m_Name: System 00 - Dawn Orbit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -738,7 +738,7 @@ GameObject:
   - component: {fileID: 2019}
   - component: {fileID: 2020}
   m_Layer: 5
-  m_Name: Orbit 0-1
+  m_Name: Orbit 01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -775,7 +775,7 @@ GameObject:
   - component: {fileID: 2023}
   - component: {fileID: 2024}
   m_Layer: 5
-  m_Name: Orbit 0-2
+  m_Name: Orbit 02
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -812,7 +812,7 @@ GameObject:
   - component: {fileID: 2027}
   - component: {fileID: 2028}
   m_Layer: 5
-  m_Name: Orbit 0-3
+  m_Name: Orbit 03
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -849,7 +849,7 @@ GameObject:
   - component: {fileID: 2031}
   - component: {fileID: 2032}
   m_Layer: 5
-  m_Name: Stage 0-1 FIRST SIGNAL
+  m_Name: Stage 0-1 - First Signal
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -886,7 +886,7 @@ GameObject:
   - component: {fileID: 2035}
   - component: {fileID: 2036}
   m_Layer: 5
-  m_Name: Stage 0-2 SMALL LEAP
+  m_Name: Stage 0-2 - Small Leap
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -923,7 +923,7 @@ GameObject:
   - component: {fileID: 2039}
   - component: {fileID: 2040}
   m_Layer: 5
-  m_Name: Stage 0-3 SHARED LIGHT
+  m_Name: Stage 0-3 - Shared Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -960,7 +960,7 @@ GameObject:
   - component: {fileID: 2043}
   - component: {fileID: 2044}
   m_Layer: 5
-  m_Name: Stage 0-4 DAWN ORBIT
+  m_Name: Stage 0-4 - Dawn Orbit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -998,7 +998,7 @@ GameObject:
   - component: {fileID: 2088}
   - component: {fileID: 2089}
   m_Layer: 5
-  m_Name: 01 LUNAR CURRENT
+  m_Name: System 01 - Lunar Current
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1080,7 +1080,7 @@ GameObject:
   - component: {fileID: 2054}
   - component: {fileID: 2055}
   m_Layer: 5
-  m_Name: Orbit 1-1
+  m_Name: Orbit 01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1117,7 +1117,7 @@ GameObject:
   - component: {fileID: 2058}
   - component: {fileID: 2059}
   m_Layer: 5
-  m_Name: Orbit 1-2
+  m_Name: Orbit 02
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1154,7 +1154,7 @@ GameObject:
   - component: {fileID: 2062}
   - component: {fileID: 2063}
   m_Layer: 5
-  m_Name: Orbit 1-3
+  m_Name: Orbit 03
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1191,7 +1191,7 @@ GameObject:
   - component: {fileID: 2066}
   - component: {fileID: 2067}
   m_Layer: 5
-  m_Name: Orbit 1-4
+  m_Name: Orbit 04
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1228,7 +1228,7 @@ GameObject:
   - component: {fileID: 2070}
   - component: {fileID: 2071}
   m_Layer: 5
-  m_Name: Stage 1-1 MOONLIT STEPS
+  m_Name: Stage 1-1 - Moonlit Steps
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1265,7 +1265,7 @@ GameObject:
   - component: {fileID: 2074}
   - component: {fileID: 2075}
   m_Layer: 5
-  m_Name: Stage 1-2 TIDAL PAIRS
+  m_Name: Stage 1-2 - Tidal Pairs
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1302,7 +1302,7 @@ GameObject:
   - component: {fileID: 2078}
   - component: {fileID: 2079}
   m_Layer: 5
-  m_Name: Stage 1-3 SILVER STREAM
+  m_Name: Stage 1-3 - Silver Stream
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1339,7 +1339,7 @@ GameObject:
   - component: {fileID: 2082}
   - component: {fileID: 2083}
   m_Layer: 5
-  m_Name: Stage 1-4 LUNAR HARMONY
+  m_Name: Stage 1-4 - Lunar Harmony
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1376,7 +1376,7 @@ GameObject:
   - component: {fileID: 2086}
   - component: {fileID: 2087}
   m_Layer: 5
-  m_Name: Stage 1-5 LUNAR CURRENT
+  m_Name: Stage 1-5 - Lunar Current
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1414,7 +1414,7 @@ GameObject:
   - component: {fileID: 2139}
   - component: {fileID: 2140}
   m_Layer: 5
-  m_Name: 02 FIRST ORBIT
+  m_Name: System 02 - First Orbit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1498,7 +1498,7 @@ GameObject:
   - component: {fileID: 2097}
   - component: {fileID: 2098}
   m_Layer: 5
-  m_Name: Orbit 2-1
+  m_Name: Orbit 01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1535,7 +1535,7 @@ GameObject:
   - component: {fileID: 2101}
   - component: {fileID: 2102}
   m_Layer: 5
-  m_Name: Orbit 2-2
+  m_Name: Orbit 02
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1572,7 +1572,7 @@ GameObject:
   - component: {fileID: 2105}
   - component: {fileID: 2106}
   m_Layer: 5
-  m_Name: Orbit 2-3
+  m_Name: Orbit 03
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1609,7 +1609,7 @@ GameObject:
   - component: {fileID: 2109}
   - component: {fileID: 2110}
   m_Layer: 5
-  m_Name: Orbit 2-4
+  m_Name: Orbit 04
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1646,7 +1646,7 @@ GameObject:
   - component: {fileID: 2113}
   - component: {fileID: 2114}
   m_Layer: 5
-  m_Name: Orbit 2-5
+  m_Name: Orbit 05
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1683,7 +1683,7 @@ GameObject:
   - component: {fileID: 2117}
   - component: {fileID: 2118}
   m_Layer: 5
-  m_Name: Stage 2-1 FIRST CONTACT
+  m_Name: Stage 2-1 - First Contact
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1720,7 +1720,7 @@ GameObject:
   - component: {fileID: 2121}
   - component: {fileID: 2122}
   m_Layer: 5
-  m_Name: Stage 2-2 BACK AND FORTH
+  m_Name: Stage 2-2 - Back And Forth
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1757,7 +1757,7 @@ GameObject:
   - component: {fileID: 2125}
   - component: {fileID: 2126}
   m_Layer: 5
-  m_Name: Stage 2-3 DOUBLE STEP
+  m_Name: Stage 2-3 - Double Step
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1794,7 +1794,7 @@ GameObject:
   - component: {fileID: 2129}
   - component: {fileID: 2130}
   m_Layer: 5
-  m_Name: Stage 2-4 OFFBEAT
+  m_Name: Stage 2-4 - Offbeat
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1831,7 +1831,7 @@ GameObject:
   - component: {fileID: 2133}
   - component: {fileID: 2134}
   m_Layer: 5
-  m_Name: Stage 2-5 TOGETHER
+  m_Name: Stage 2-5 - Together
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1868,7 +1868,7 @@ GameObject:
   - component: {fileID: 2137}
   - component: {fileID: 2138}
   m_Layer: 5
-  m_Name: Stage 2-6 NEON ORBIT
+  m_Name: Stage 2-6 - Neon Orbit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1906,7 +1906,7 @@ GameObject:
   - component: {fileID: 2190}
   - component: {fileID: 2191}
   m_Layer: 5
-  m_Name: 03 PRISM PARADE
+  m_Name: System 03 - Prism Parade
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1990,7 +1990,7 @@ GameObject:
   - component: {fileID: 2148}
   - component: {fileID: 2149}
   m_Layer: 5
-  m_Name: Orbit 3-1
+  m_Name: Orbit 01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2027,7 +2027,7 @@ GameObject:
   - component: {fileID: 2152}
   - component: {fileID: 2153}
   m_Layer: 5
-  m_Name: Orbit 3-2
+  m_Name: Orbit 02
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2064,7 +2064,7 @@ GameObject:
   - component: {fileID: 2156}
   - component: {fileID: 2157}
   m_Layer: 5
-  m_Name: Orbit 3-3
+  m_Name: Orbit 03
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2101,7 +2101,7 @@ GameObject:
   - component: {fileID: 2160}
   - component: {fileID: 2161}
   m_Layer: 5
-  m_Name: Orbit 3-4
+  m_Name: Orbit 04
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2138,7 +2138,7 @@ GameObject:
   - component: {fileID: 2164}
   - component: {fileID: 2165}
   m_Layer: 5
-  m_Name: Orbit 3-5
+  m_Name: Orbit 05
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2175,7 +2175,7 @@ GameObject:
   - component: {fileID: 2168}
   - component: {fileID: 2169}
   m_Layer: 5
-  m_Name: Stage 3-1 SIDEWALK SKIP
+  m_Name: Stage 3-1 - Sidewalk Skip
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2212,7 +2212,7 @@ GameObject:
   - component: {fileID: 2172}
   - component: {fileID: 2173}
   m_Layer: 5
-  m_Name: Stage 3-2 DOUBLE BOUNCE
+  m_Name: Stage 3-2 - Double Bounce
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2249,7 +2249,7 @@ GameObject:
   - component: {fileID: 2176}
   - component: {fileID: 2177}
   m_Layer: 5
-  m_Name: Stage 3-3 PRISM CHASE
+  m_Name: Stage 3-3 - Prism Chase
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2286,7 +2286,7 @@ GameObject:
   - component: {fileID: 2180}
   - component: {fileID: 2181}
   m_Layer: 5
-  m_Name: Stage 3-4 POCKET SPARK
+  m_Name: Stage 3-4 - Pocket Spark
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2323,7 +2323,7 @@ GameObject:
   - component: {fileID: 2184}
   - component: {fileID: 2185}
   m_Layer: 5
-  m_Name: Stage 3-5 TOGETHER WE GLOW
+  m_Name: Stage 3-5 - Together We Glow
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2360,7 +2360,7 @@ GameObject:
   - component: {fileID: 2188}
   - component: {fileID: 2189}
   m_Layer: 5
-  m_Name: Stage 3-6 PRISM PARADE
+  m_Name: Stage 3-6 - Prism Parade
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2398,7 +2398,7 @@ GameObject:
   - component: {fileID: 2233}
   - component: {fileID: 2234}
   m_Layer: 5
-  m_Name: 04 GRAVITY DRIVE
+  m_Name: System 04 - Gravity Drive
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2480,7 +2480,7 @@ GameObject:
   - component: {fileID: 2199}
   - component: {fileID: 2200}
   m_Layer: 5
-  m_Name: Orbit 4-1
+  m_Name: Orbit 01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2517,7 +2517,7 @@ GameObject:
   - component: {fileID: 2203}
   - component: {fileID: 2204}
   m_Layer: 5
-  m_Name: Orbit 4-2
+  m_Name: Orbit 02
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2554,7 +2554,7 @@ GameObject:
   - component: {fileID: 2207}
   - component: {fileID: 2208}
   m_Layer: 5
-  m_Name: Orbit 4-3
+  m_Name: Orbit 03
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2591,7 +2591,7 @@ GameObject:
   - component: {fileID: 2211}
   - component: {fileID: 2212}
   m_Layer: 5
-  m_Name: Orbit 4-4
+  m_Name: Orbit 04
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2628,7 +2628,7 @@ GameObject:
   - component: {fileID: 2215}
   - component: {fileID: 2216}
   m_Layer: 5
-  m_Name: Stage 4-1 GRAVITY WAKE
+  m_Name: Stage 4-1 - Gravity Wake
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2665,7 +2665,7 @@ GameObject:
   - component: {fileID: 2219}
   - component: {fileID: 2220}
   m_Layer: 5
-  m_Name: Stage 4-2 ION SWITCH
+  m_Name: Stage 4-2 - Ion Switch
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2702,7 +2702,7 @@ GameObject:
   - component: {fileID: 2223}
   - component: {fileID: 2224}
   m_Layer: 5
-  m_Name: Stage 4-3 PULSE RELAY
+  m_Name: Stage 4-3 - Pulse Relay
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2739,7 +2739,7 @@ GameObject:
   - component: {fileID: 2227}
   - component: {fileID: 2228}
   m_Layer: 5
-  m_Name: Stage 4-4 CORE RESONANCE
+  m_Name: Stage 4-4 - Core Resonance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2776,7 +2776,7 @@ GameObject:
   - component: {fileID: 2231}
   - component: {fileID: 2232}
   m_Layer: 5
-  m_Name: Stage 4-5 GRAVITY DRIVE
+  m_Name: Stage 4-5 - Gravity Drive
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2813,7 +2813,7 @@ GameObject:
   - component: {fileID: 2243}
   - component: {fileID: 2244}
   m_Layer: 5
-  m_Name: Stage Title
+  m_Name: Stage Title Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4792,7 +4792,7 @@ GameObject:
   - component: {fileID: 4006}
   - component: {fileID: 4007}
   m_Layer: 5
-  m_Name: Stage Number
+  m_Name: Stage Number Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4829,7 +4829,7 @@ GameObject:
   - component: {fileID: 4010}
   - component: {fileID: 4011}
   m_Layer: 5
-  m_Name: Stage Description
+  m_Name: Stage Description Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4866,7 +4866,7 @@ GameObject:
   - component: {fileID: 4014}
   - component: {fileID: 4015}
   m_Layer: 5
-  m_Name: Stage Metadata
+  m_Name: Stage Metadata Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4903,7 +4903,7 @@ GameObject:
   - component: {fileID: 4018}
   - component: {fileID: 4019}
   m_Layer: 5
-  m_Name: Stage Record
+  m_Name: Stage Record Panel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5329,7 +5329,7 @@ GameObject:
   - component: {fileID: 7002}
   - component: {fileID: 7003}
   m_Layer: 5
-  m_Name: System Clear Debug
+  m_Name: Stage Progress Debug Panel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5409,7 +5409,7 @@ GameObject:
   - component: {fileID: 7012}
   - component: {fileID: 7013}
   m_Layer: 5
-  m_Name: Debug DEBUG / CLEAR 0 OF 4 / SAVED
+  m_Name: Progress Summary Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5489,7 +5489,7 @@ GameObject:
   - component: {fileID: 7023}
   - component: {fileID: 7024}
   m_Layer: 5
-  m_Name: Debug -1
+  m_Name: Decrease Clear Count Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5609,7 +5609,7 @@ GameObject:
   - component: {fileID: 7027}
   - component: {fileID: 7028}
   m_Layer: 5
-  m_Name: Debug -1
+  m_Name: Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5689,7 +5689,7 @@ GameObject:
   - component: {fileID: 7033}
   - component: {fileID: 7034}
   m_Layer: 5
-  m_Name: Debug +1
+  m_Name: Increase Clear Count Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5809,7 +5809,7 @@ GameObject:
   - component: {fileID: 7037}
   - component: {fileID: 7038}
   m_Layer: 5
-  m_Name: Debug +1
+  m_Name: Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5889,7 +5889,7 @@ GameObject:
   - component: {fileID: 7043}
   - component: {fileID: 7044}
   m_Layer: 5
-  m_Name: Debug ALL
+  m_Name: Clear All Stages Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6009,7 +6009,7 @@ GameObject:
   - component: {fileID: 7047}
   - component: {fileID: 7048}
   m_Layer: 5
-  m_Name: Debug ALL
+  m_Name: Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6089,7 +6089,7 @@ GameObject:
   - component: {fileID: 7053}
   - component: {fileID: 7054}
   m_Layer: 5
-  m_Name: Debug SAVED
+  m_Name: Restore Saved Progress Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6209,7 +6209,7 @@ GameObject:
   - component: {fileID: 7057}
   - component: {fileID: 7058}
   m_Layer: 5
-  m_Name: Debug SAVED
+  m_Name: Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6305,7 +6305,7 @@ GameObject:
   - component: {fileID: 7102}
   - component: {fileID: 7103}
   m_Layer: 5
-  m_Name: Selection EventSystem
+  m_Name: Stage Select Event System
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6385,7 +6385,7 @@ GameObject:
   - component: {fileID: 71033}
   - component: {fileID: 71034}
   m_Layer: 5
-  m_Name: 03-01 FIRST PAIR
+  m_Name: System 03-01 - First Pair
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6477,7 +6477,7 @@ GameObject:
   - component: {fileID: 71007}
   - component: {fileID: 71008}
   m_Layer: 5
-  m_Name: Orbit 0-1
+  m_Name: Orbit 01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6542,7 +6542,7 @@ GameObject:
   - component: {fileID: 71011}
   - component: {fileID: 71012}
   m_Layer: 5
-  m_Name: Orbit 0-2
+  m_Name: Orbit 02
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6607,7 +6607,7 @@ GameObject:
   - component: {fileID: 71015}
   - component: {fileID: 71016}
   m_Layer: 5
-  m_Name: Orbit 0-3
+  m_Name: Orbit 03
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6672,7 +6672,7 @@ GameObject:
   - component: {fileID: 71019}
   - component: {fileID: 71020}
   m_Layer: 5
-  m_Name: Stage 3-1-1 PRISM ECHO
+  m_Name: Stage 3-1-1 - Prism Echo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6743,7 +6743,7 @@ GameObject:
   - component: {fileID: 71023}
   - component: {fileID: 71024}
   m_Layer: 5
-  m_Name: Stage 3-1-2 SPLIT LUMEN
+  m_Name: Stage 3-1-2 - Split Lumen
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6814,7 +6814,7 @@ GameObject:
   - component: {fileID: 71027}
   - component: {fileID: 71028}
   m_Layer: 5
-  m_Name: Stage 3-1-3 PHASE PAIR
+  m_Name: Stage 3-1-3 - Phase Pair
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6885,7 +6885,7 @@ GameObject:
   - component: {fileID: 71031}
   - component: {fileID: 71032}
   m_Layer: 5
-  m_Name: Stage 3-1-4 GLASS BLOOM
+  m_Name: Stage 3-1-4 - Glass Bloom
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6997,7 +6997,7 @@ GameObject:
   - component: {fileID: 72033}
   - component: {fileID: 72034}
   m_Layer: 5
-  m_Name: 03-02 SOLAR PAIR
+  m_Name: System 03-02 - Solar Pair
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7089,7 +7089,7 @@ GameObject:
   - component: {fileID: 72007}
   - component: {fileID: 72008}
   m_Layer: 5
-  m_Name: Orbit 0-1
+  m_Name: Orbit 01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7154,7 +7154,7 @@ GameObject:
   - component: {fileID: 72011}
   - component: {fileID: 72012}
   m_Layer: 5
-  m_Name: Orbit 0-2
+  m_Name: Orbit 02
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7219,7 +7219,7 @@ GameObject:
   - component: {fileID: 72015}
   - component: {fileID: 72016}
   m_Layer: 5
-  m_Name: Orbit 0-3
+  m_Name: Orbit 03
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7284,7 +7284,7 @@ GameObject:
   - component: {fileID: 72019}
   - component: {fileID: 72020}
   m_Layer: 5
-  m_Name: Stage 3-2-1 DUET WAKE
+  m_Name: Stage 3-2-1 - Duet Wake
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7355,7 +7355,7 @@ GameObject:
   - component: {fileID: 72023}
   - component: {fileID: 72024}
   m_Layer: 5
-  m_Name: Stage 3-2-2 AMBER LOCK
+  m_Name: Stage 3-2-2 - Amber Lock
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7426,7 +7426,7 @@ GameObject:
   - component: {fileID: 72027}
   - component: {fileID: 72028}
   m_Layer: 5
-  m_Name: Stage 3-2-3 SOLAR TWINS
+  m_Name: Stage 3-2-3 - Solar Twins
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7497,7 +7497,7 @@ GameObject:
   - component: {fileID: 72031}
   - component: {fileID: 72032}
   m_Layer: 5
-  m_Name: Stage 3-2-4 TWIN HORIZON
+  m_Name: Stage 3-2-4 - Twin Horizon
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7609,7 +7609,7 @@ GameObject:
   - component: {fileID: 73033}
   - component: {fileID: 73034}
   m_Layer: 5
-  m_Name: 03-03 BINARY RELAY
+  m_Name: System 03-03 - Binary Relay
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7701,7 +7701,7 @@ GameObject:
   - component: {fileID: 73007}
   - component: {fileID: 73008}
   m_Layer: 5
-  m_Name: Orbit 0-1
+  m_Name: Orbit 01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7766,7 +7766,7 @@ GameObject:
   - component: {fileID: 73011}
   - component: {fileID: 73012}
   m_Layer: 5
-  m_Name: Orbit 0-2
+  m_Name: Orbit 02
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7831,7 +7831,7 @@ GameObject:
   - component: {fileID: 73015}
   - component: {fileID: 73016}
   m_Layer: 5
-  m_Name: Orbit 0-3
+  m_Name: Orbit 03
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7896,7 +7896,7 @@ GameObject:
   - component: {fileID: 73019}
   - component: {fileID: 73020}
   m_Layer: 5
-  m_Name: Stage 3-3-1 RELAY LINES
+  m_Name: Stage 3-3-1 - Relay Lines
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7967,7 +7967,7 @@ GameObject:
   - component: {fileID: 73023}
   - component: {fileID: 73024}
   m_Layer: 5
-  m_Name: Stage 3-3-2 OPPOSITE ENDS
+  m_Name: Stage 3-3-2 - Opposite Ends
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8038,7 +8038,7 @@ GameObject:
   - component: {fileID: 73027}
   - component: {fileID: 73028}
   m_Layer: 5
-  m_Name: Stage 3-3-3 TWIN RELAY
+  m_Name: Stage 3-3-3 - Twin Relay
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8109,7 +8109,7 @@ GameObject:
   - component: {fileID: 73031}
   - component: {fileID: 73032}
   m_Layer: 5
-  m_Name: Stage 3-3-4 CROSSFIRE
+  m_Name: Stage 3-3-4 - Crossfire
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8221,7 +8221,7 @@ GameObject:
   - component: {fileID: 74033}
   - component: {fileID: 74034}
   m_Layer: 5
-  m_Name: 03-04 COUNTERSPIN
+  m_Name: System 03-04 - Counterspin
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8313,7 +8313,7 @@ GameObject:
   - component: {fileID: 74007}
   - component: {fileID: 74008}
   m_Layer: 5
-  m_Name: Orbit 0-1
+  m_Name: Orbit 01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8378,7 +8378,7 @@ GameObject:
   - component: {fileID: 74011}
   - component: {fileID: 74012}
   m_Layer: 5
-  m_Name: Orbit 0-2
+  m_Name: Orbit 02
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8443,7 +8443,7 @@ GameObject:
   - component: {fileID: 74015}
   - component: {fileID: 74016}
   m_Layer: 5
-  m_Name: Orbit 0-3
+  m_Name: Orbit 03
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8508,7 +8508,7 @@ GameObject:
   - component: {fileID: 74019}
   - component: {fileID: 74020}
   m_Layer: 5
-  m_Name: Stage 3-4-1 ANCHORED ECHO
+  m_Name: Stage 3-4-1 - Anchored Echo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8579,7 +8579,7 @@ GameObject:
   - component: {fileID: 74023}
   - component: {fileID: 74024}
   m_Layer: 5
-  m_Name: Stage 3-4-2 SUSTAIN DOUBLES
+  m_Name: Stage 3-4-2 - Sustain Doubles
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8650,7 +8650,7 @@ GameObject:
   - component: {fileID: 74027}
   - component: {fileID: 74028}
   m_Layer: 5
-  m_Name: Stage 3-4-3 COUNTERWEIGHT
+  m_Name: Stage 3-4-3 - Counterweight
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8721,7 +8721,7 @@ GameObject:
   - component: {fileID: 74031}
   - component: {fileID: 74032}
   m_Layer: 5
-  m_Name: Stage 3-4-4 LATTICE DRIVE
+  m_Name: Stage 3-4-4 - Lattice Drive
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8833,7 +8833,7 @@ GameObject:
   - component: {fileID: 75033}
   - component: {fileID: 75034}
   m_Layer: 5
-  m_Name: 03-05 BINARY BLOOM
+  m_Name: System 03-05 - Binary Bloom
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8925,7 +8925,7 @@ GameObject:
   - component: {fileID: 75007}
   - component: {fileID: 75008}
   m_Layer: 5
-  m_Name: Orbit 0-1
+  m_Name: Orbit 01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8990,7 +8990,7 @@ GameObject:
   - component: {fileID: 75011}
   - component: {fileID: 75012}
   m_Layer: 5
-  m_Name: Orbit 0-2
+  m_Name: Orbit 02
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9055,7 +9055,7 @@ GameObject:
   - component: {fileID: 75015}
   - component: {fileID: 75016}
   m_Layer: 5
-  m_Name: Orbit 0-3
+  m_Name: Orbit 03
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9120,7 +9120,7 @@ GameObject:
   - component: {fileID: 75019}
   - component: {fileID: 75020}
   m_Layer: 5
-  m_Name: Stage 3-5-1 TRIPLE CURRENT
+  m_Name: Stage 3-5-1 - Triple Current
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9191,7 +9191,7 @@ GameObject:
   - component: {fileID: 75023}
   - component: {fileID: 75024}
   m_Layer: 5
-  m_Name: Stage 3-5-2 FUSION PULSE
+  m_Name: Stage 3-5-2 - Fusion Pulse
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9262,7 +9262,7 @@ GameObject:
   - component: {fileID: 75027}
   - component: {fileID: 75028}
   m_Layer: 5
-  m_Name: Stage 3-5-3 TWIN ENGINE
+  m_Name: Stage 3-5-3 - Twin Engine
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9333,7 +9333,7 @@ GameObject:
   - component: {fileID: 75031}
   - component: {fileID: 75032}
   m_Layer: 5
-  m_Name: Stage 3-5-4 BINARY BLOOM
+  m_Name: Stage 3-5-4 - Binary Bloom
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9445,7 +9445,7 @@ GameObject:
   - component: {fileID: 81009}
   - component: {fileID: 81010}
   m_Layer: 5
-  m_Name: 04-01 FLOWER ROCKET
+  m_Name: System 04-01 - Flower Rocket
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9531,7 +9531,7 @@ GameObject:
   - component: {fileID: 81007}
   - component: {fileID: 81008}
   m_Layer: 5
-  m_Name: Stage 4-1-1 FLOWER ROCKET
+  m_Name: Stage 4-1-1 - Flower Rocket
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9644,7 +9644,7 @@ GameObject:
   m_Component:
   - component: {fileID: 10015}
   m_Layer: 5
-  m_Name: Title and Galaxy Layout 1600x900
+  m_Name: Title Layout
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9890,7 +9890,7 @@ GameObject:
   - component: {fileID: 20002}
   - component: {fileID: 20003}
   m_Layer: 5
-  m_Name: Supercluster and Chapter Galaxies
+  m_Name: Chapter Galaxy Map
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10030,7 +10030,7 @@ GameObject:
   - component: {fileID: 20112}
   - component: {fileID: 20113}
   m_Layer: 5
-  m_Name: Chapter Number
+  m_Name: Chapter Number Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10109,7 +10109,7 @@ GameObject:
   - component: {fileID: 20122}
   - component: {fileID: 20123}
   m_Layer: 5
-  m_Name: Chapter Name
+  m_Name: Chapter Name Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10188,7 +10188,7 @@ GameObject:
   - component: {fileID: 20132}
   - component: {fileID: 20133}
   m_Layer: 5
-  m_Name: Chapter Description
+  m_Name: Chapter Description Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10330,7 +10330,7 @@ GameObject:
   - component: {fileID: 33033}
   - component: {fileID: 33034}
   m_Layer: 5
-  m_Name: 02-1 FIRST SUSTAIN
+  m_Name: System 02-1 - First Sustain
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10422,7 +10422,7 @@ GameObject:
   - component: {fileID: 33007}
   - component: {fileID: 33008}
   m_Layer: 5
-  m_Name: Orbit 0-1
+  m_Name: Orbit 01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10487,7 +10487,7 @@ GameObject:
   - component: {fileID: 33011}
   - component: {fileID: 33012}
   m_Layer: 5
-  m_Name: Orbit 0-2
+  m_Name: Orbit 02
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10552,7 +10552,7 @@ GameObject:
   - component: {fileID: 33015}
   - component: {fileID: 33016}
   m_Layer: 5
-  m_Name: Orbit 0-3
+  m_Name: Orbit 03
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10617,7 +10617,7 @@ GameObject:
   - component: {fileID: 33019}
   - component: {fileID: 33020}
   m_Layer: 5
-  m_Name: Stage 2-1-1 FIRST SUSTAIN
+  m_Name: Stage 2-1-1 - First Sustain
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10688,7 +10688,7 @@ GameObject:
   - component: {fileID: 33023}
   - component: {fileID: 33024}
   m_Layer: 5
-  m_Name: Stage 2-1-2 AMBER SUSTAIN
+  m_Name: Stage 2-1-2 - Amber Sustain
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10759,7 +10759,7 @@ GameObject:
   - component: {fileID: 33027}
   - component: {fileID: 33028}
   m_Layer: 5
-  m_Name: Stage 2-1-3 ALTERNATING ARCS
+  m_Name: Stage 2-1-3 - Alternating Arcs
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10830,7 +10830,7 @@ GameObject:
   - component: {fileID: 33031}
   - component: {fileID: 33032}
   m_Layer: 5
-  m_Name: Stage 2-1-4 HELD HORIZON
+  m_Name: Stage 2-1-4 - Held Horizon
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10942,7 +10942,7 @@ GameObject:
   - component: {fileID: 34033}
   - component: {fileID: 34034}
   m_Layer: 5
-  m_Name: 02-2 LINKED ORBITS
+  m_Name: System 02-2 - Linked Orbits
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11034,7 +11034,7 @@ GameObject:
   - component: {fileID: 34007}
   - component: {fileID: 34008}
   m_Layer: 5
-  m_Name: Orbit 0-1
+  m_Name: Orbit 01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11099,7 +11099,7 @@ GameObject:
   - component: {fileID: 34011}
   - component: {fileID: 34012}
   m_Layer: 5
-  m_Name: Orbit 0-2
+  m_Name: Orbit 02
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11164,7 +11164,7 @@ GameObject:
   - component: {fileID: 34015}
   - component: {fileID: 34016}
   m_Layer: 5
-  m_Name: Orbit 0-3
+  m_Name: Orbit 03
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11229,7 +11229,7 @@ GameObject:
   - component: {fileID: 34019}
   - component: {fileID: 34020}
   m_Layer: 5
-  m_Name: Stage 2-2-1 LONGER LIGHT
+  m_Name: Stage 2-2-1 - Longer Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11300,7 +11300,7 @@ GameObject:
   - component: {fileID: 34023}
   - component: {fileID: 34024}
   m_Layer: 5
-  m_Name: Stage 2-2-2 AMBER ANCHOR
+  m_Name: Stage 2-2-2 - Amber Anchor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11371,7 +11371,7 @@ GameObject:
   - component: {fileID: 34027}
   - component: {fileID: 34028}
   m_Layer: 5
-  m_Name: Stage 2-2-3 ORBIT COMPANION
+  m_Name: Stage 2-2-3 - Orbit Companion
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11442,7 +11442,7 @@ GameObject:
   - component: {fileID: 34031}
   - component: {fileID: 34032}
   m_Layer: 5
-  m_Name: Stage 2-2-4 LINKED ORBITS
+  m_Name: Stage 2-2-4 - Linked Orbits
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11554,7 +11554,7 @@ GameObject:
   - component: {fileID: 35033}
   - component: {fileID: 35034}
   m_Layer: 5
-  m_Name: 02-3 SUSTAINED DAWN
+  m_Name: System 02-3 - Sustained Dawn
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11646,7 +11646,7 @@ GameObject:
   - component: {fileID: 35007}
   - component: {fileID: 35008}
   m_Layer: 5
-  m_Name: Orbit 0-1
+  m_Name: Orbit 01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11711,7 +11711,7 @@ GameObject:
   - component: {fileID: 35011}
   - component: {fileID: 35012}
   m_Layer: 5
-  m_Name: Orbit 0-2
+  m_Name: Orbit 02
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11776,7 +11776,7 @@ GameObject:
   - component: {fileID: 35015}
   - component: {fileID: 35016}
   m_Layer: 5
-  m_Name: Orbit 0-3
+  m_Name: Orbit 03
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11841,7 +11841,7 @@ GameObject:
   - component: {fileID: 35019}
   - component: {fileID: 35020}
   m_Layer: 5
-  m_Name: Stage 2-3-1 WIDE ARC
+  m_Name: Stage 2-3-1 - Wide Arc
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11912,7 +11912,7 @@ GameObject:
   - component: {fileID: 35023}
   - component: {fileID: 35024}
   m_Layer: 5
-  m_Name: Stage 2-3-2 FULL REVOLUTION
+  m_Name: Stage 2-3-2 - Full Revolution
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11983,7 +11983,7 @@ GameObject:
   - component: {fileID: 35027}
   - component: {fileID: 35028}
   m_Layer: 5
-  m_Name: Stage 2-3-3 BALANCED ORBIT
+  m_Name: Stage 2-3-3 - Balanced Orbit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12054,7 +12054,7 @@ GameObject:
   - component: {fileID: 35031}
   - component: {fileID: 35032}
   m_Layer: 5
-  m_Name: Stage 2-3-4 SUSTAINED DAWN
+  m_Name: Stage 2-3-4 - Sustained Dawn
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12166,7 +12166,7 @@ GameObject:
   - component: {fileID: 42033}
   - component: {fileID: 42034}
   m_Layer: 5
-  m_Name: 02-4 SHIFTED CURRENT
+  m_Name: System 02-4 - Shifted Current
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12258,7 +12258,7 @@ GameObject:
   - component: {fileID: 42007}
   - component: {fileID: 42008}
   m_Layer: 5
-  m_Name: Orbit 0-1
+  m_Name: Orbit 01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12323,7 +12323,7 @@ GameObject:
   - component: {fileID: 42011}
   - component: {fileID: 42012}
   m_Layer: 5
-  m_Name: Orbit 0-2
+  m_Name: Orbit 02
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12388,7 +12388,7 @@ GameObject:
   - component: {fileID: 42015}
   - component: {fileID: 42016}
   m_Layer: 5
-  m_Name: Orbit 0-3
+  m_Name: Orbit 03
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12453,7 +12453,7 @@ GameObject:
   - component: {fileID: 42019}
   - component: {fileID: 42020}
   m_Layer: 5
-  m_Name: Stage 2-4-1 SWAPPED ANCHOR
+  m_Name: Stage 2-4-1 - Swapped Anchor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12524,7 +12524,7 @@ GameObject:
   - component: {fileID: 42023}
   - component: {fileID: 42024}
   m_Layer: 5
-  m_Name: Stage 2-4-2 REDLINE RELAY
+  m_Name: Stage 2-4-2 - Redline Relay
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12595,7 +12595,7 @@ GameObject:
   - component: {fileID: 42027}
   - component: {fileID: 42028}
   m_Layer: 5
-  m_Name: Stage 2-4-3 TWIN COMPASS
+  m_Name: Stage 2-4-3 - Twin Compass
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12666,7 +12666,7 @@ GameObject:
   - component: {fileID: 42031}
   - component: {fileID: 42032}
   m_Layer: 5
-  m_Name: Stage 2-4-4 SHIFTED CURRENT
+  m_Name: Stage 2-4-4 - Shifted Current
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12778,7 +12778,7 @@ GameObject:
   - component: {fileID: 43033}
   - component: {fileID: 43034}
   m_Layer: 5
-  m_Name: 02-5 POLARIS RALLY
+  m_Name: System 02-5 - Polaris Rally
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12870,7 +12870,7 @@ GameObject:
   - component: {fileID: 43007}
   - component: {fileID: 43008}
   m_Layer: 5
-  m_Name: Orbit 0-1
+  m_Name: Orbit 01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12935,7 +12935,7 @@ GameObject:
   - component: {fileID: 43011}
   - component: {fileID: 43012}
   m_Layer: 5
-  m_Name: Orbit 0-2
+  m_Name: Orbit 02
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13000,7 +13000,7 @@ GameObject:
   - component: {fileID: 43015}
   - component: {fileID: 43016}
   m_Layer: 5
-  m_Name: Orbit 0-3
+  m_Name: Orbit 03
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13065,7 +13065,7 @@ GameObject:
   - component: {fileID: 43019}
   - component: {fileID: 43020}
   m_Layer: 5
-  m_Name: Stage 2-5-1 ORBIT CROSSOVER
+  m_Name: Stage 2-5-1 - Orbit Crossover
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13136,7 +13136,7 @@ GameObject:
   - component: {fileID: 43023}
   - component: {fileID: 43024}
   m_Layer: 5
-  m_Name: Stage 2-5-2 SCARLET ACCELERATION
+  m_Name: Stage 2-5-2 - Scarlet Acceleration
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13207,7 +13207,7 @@ GameObject:
   - component: {fileID: 43027}
   - component: {fileID: 43028}
   m_Layer: 5
-  m_Name: Stage 2-5-3 STARBOARD SURGE
+  m_Name: Stage 2-5-3 - Starboard Surge
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13278,7 +13278,7 @@ GameObject:
   - component: {fileID: 43031}
   - component: {fileID: 43032}
   m_Layer: 5
-  m_Name: Stage 2-5-4 POLARIS RALLY
+  m_Name: Stage 2-5-4 - Polaris Rally
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13389,7 +13389,7 @@ GameObject:
   - component: {fileID: 283727371}
   - component: {fileID: 283727370}
   m_Layer: 5
-  m_Name: Receiver dossier
+  m_Name: Receiver Dossier
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13468,7 +13468,7 @@ GameObject:
   - component: {fileID: 812638184}
   - component: {fileID: 812638183}
   m_Layer: 5
-  m_Name: Description rule
+  m_Name: Description Rule
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13543,7 +13543,7 @@ GameObject:
   - component: {fileID: 1517026610}
   - component: {fileID: 1517026609}
   m_Layer: 5
-  m_Name: Metadata rule
+  m_Name: Metadata Rule
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13618,7 +13618,7 @@ GameObject:
   - component: {fileID: 1531099831}
   - component: {fileID: 1531099830}
   m_Layer: 5
-  m_Name: Carrier index
+  m_Name: Carrier Index
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13693,7 +13693,7 @@ GameObject:
   - component: {fileID: 1580673759}
   - component: {fileID: 1580673758}
   m_Layer: 5
-  m_Name: Header rail
+  m_Name: Header Rail
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13786,7 +13786,7 @@ GameObject:
   - component: {fileID: 900203}
   - component: {fileID: 900204}
   m_Layer: 5
-  m_Name: Galaxy navigation
+  m_Name: Galaxy Navigation Hint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13909,7 +13909,7 @@ GameObject:
   - component: {fileID: 900207}
   - component: {fileID: 900208}
   m_Layer: 5
-  m_Name: Galaxy navigation Label
+  m_Name: Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13989,7 +13989,7 @@ GameObject:
   - component: {fileID: 900223}
   - component: {fileID: 900224}
   m_Layer: 5
-  m_Name: Previous galaxy
+  m_Name: Previous Galaxy Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14112,7 +14112,7 @@ GameObject:
   - component: {fileID: 900243}
   - component: {fileID: 900244}
   m_Layer: 5
-  m_Name: Next galaxy
+  m_Name: Next Galaxy Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14235,7 +14235,7 @@ GameObject:
   - component: {fileID: 900263}
   - component: {fileID: 900264}
   m_Layer: 5
-  m_Name: Plot course
+  m_Name: Plot Course Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14358,7 +14358,7 @@ GameObject:
   - component: {fileID: 900267}
   - component: {fileID: 900268}
   m_Layer: 5
-  m_Name: Plot course Label
+  m_Name: Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14438,7 +14438,7 @@ GameObject:
   - component: {fileID: 900283}
   - component: {fileID: 900284}
   m_Layer: 5
-  m_Name: System navigation
+  m_Name: System Navigation Hint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14561,7 +14561,7 @@ GameObject:
   - component: {fileID: 900287}
   - component: {fileID: 900288}
   m_Layer: 5
-  m_Name: System navigation Label
+  m_Name: Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14641,7 +14641,7 @@ GameObject:
   - component: {fileID: 900303}
   - component: {fileID: 900304}
   m_Layer: 5
-  m_Name: Previous target
+  m_Name: Previous Stage Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14764,7 +14764,7 @@ GameObject:
   - component: {fileID: 900323}
   - component: {fileID: 900324}
   m_Layer: 5
-  m_Name: Tune receiver
+  m_Name: Select Stage Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14887,7 +14887,7 @@ GameObject:
   - component: {fileID: 900327}
   - component: {fileID: 900328}
   m_Layer: 5
-  m_Name: Tune receiver Label
+  m_Name: Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14967,7 +14967,7 @@ GameObject:
   - component: {fileID: 900343}
   - component: {fileID: 900344}
   m_Layer: 5
-  m_Name: Next target
+  m_Name: Next Stage Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -15090,7 +15090,7 @@ GameObject:
   - component: {fileID: 900363}
   - component: {fileID: 900364}
   m_Layer: 5
-  m_Name: Receiver diagnostics
+  m_Name: Receiver Diagnostics Hint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -15213,7 +15213,7 @@ GameObject:
   - component: {fileID: 900367}
   - component: {fileID: 900368}
   m_Layer: 5
-  m_Name: Receiver diagnostics Label
+  m_Name: Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

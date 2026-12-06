@@ -16,33 +16,14 @@ namespace Spin.Rhythm
             public int Row;
         }
 
-        private readonly Popup[] popups = new Popup[8];
+        private readonly Popup[] popups;
         private int next;
 
-        public ScoreDeltaPopupPool(RectTransform parent, Font font)
+        public ScoreDeltaPopupPool(Text[] labels)
         {
+            popups = new Popup[labels.Length];
             for (int index = 0; index < popups.Length; index++)
-            {
-                var element = new GameObject("Score change " + index, typeof(RectTransform), typeof(CanvasRenderer), typeof(Text));
-                element.layer = parent.gameObject.layer;
-                var rect = (RectTransform)element.transform;
-                rect.SetParent(parent, false);
-                rect.anchorMin = rect.anchorMax = new Vector2(.5f, 1f);
-                rect.pivot = new Vector2(0f, 1f);
-                rect.anchoredPosition = new Vector2(0f, -32f);
-                rect.sizeDelta = new Vector2(100f, 22f);
-                Text label = element.GetComponent<Text>();
-                label.font = font;
-                label.fontSize = 14;
-                label.alignment = TextAnchor.MiddleLeft;
-                label.color = Color.clear;
-                label.supportRichText = false;
-                label.raycastTarget = false;
-                label.horizontalOverflow = HorizontalWrapMode.Overflow;
-                label.verticalOverflow = VerticalWrapMode.Truncate;
-                element.SetActive(false);
-                popups[index] = new Popup { Label = label };
-            }
+                popups[index] = new Popup { Label = labels[index] };
         }
 
         public void Show(int points, Color tint)

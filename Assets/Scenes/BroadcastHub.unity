@@ -396,7 +396,7 @@ GameObject:
   - component: {fileID: 11527179}
   - component: {fileID: 11527178}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Right Vent 01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -546,7 +546,7 @@ GameObject:
   - component: {fileID: 31791381}
   - component: {fileID: 31791380}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Left Vent 02
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -622,7 +622,7 @@ GameObject:
   - component: {fileID: 37811561}
   - component: {fileID: 37811560}
   m_Layer: 0
-  m_Name: ORANGE microphone resting beside the LP deck
+  m_Name: Desk Microphone
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -706,7 +706,7 @@ GameObject:
   - component: {fileID: 44329087}
   - component: {fileID: 44329086}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Right Vent 07
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -779,7 +779,7 @@ GameObject:
   m_Component:
   - component: {fileID: 50052131}
   m_Layer: 0
-  m_Name: Application
+  m_Name: Application Panel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -943,7 +943,7 @@ GameObject:
   - component: {fileID: 89994350}
   - component: {fileID: 89994349}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Right Vent 12
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1017,7 +1017,7 @@ GameObject:
   - component: {fileID: 90590576}
   - component: {fileID: 90590577}
   m_Layer: 0
-  m_Name: Skip
+  m_Name: Skip Dialogue Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1277,7 +1277,7 @@ GameObject:
   - component: {fileID: 104536371}
   - component: {fileID: 104536370}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Right Vent 05
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1656,7 +1656,7 @@ GameObject:
   - component: {fileID: 117367354}
   - component: {fileID: 117367353}
   m_Layer: 0
-  m_Name: Key Label
+  m_Name: Button Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1735,7 +1735,7 @@ GameObject:
   - component: {fileID: 117669558}
   - component: {fileID: 117669557}
   m_Layer: 0
-  m_Name: Key Label
+  m_Name: Button Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2197,7 +2197,7 @@ GameObject:
   - component: {fileID: 171568244}
   - component: {fileID: 171568245}
   m_Layer: 0
-  m_Name: Channel
+  m_Name: Speaker Name
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2506,7 +2506,7 @@ GameObject:
   - component: {fileID: 219173643}
   - component: {fileID: 805960211000}
   m_Layer: 0
-  m_Name: Overhead beams and ceiling
+  m_Name: Ceiling Beams
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2580,7 +2580,7 @@ GameObject:
   - component: {fileID: 222629772}
   - component: {fileID: 222629771}
   m_Layer: 0
-  m_Name: ORANGE organized foreground CDs cassettes and labels (1)
+  m_Name: Desk CDs and Cassettes
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2737,7 +2737,7 @@ GameObject:
   m_Component:
   - component: {fileID: 228434097}
   m_Layer: 0
-  m_Name: Broadcast Room Art
+  m_Name: Broadcast Room Illustration
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3160,7 +3160,7 @@ GameObject:
   - component: {fileID: 255877021}
   - component: {fileID: 255877020}
   m_Layer: 0
-  m_Name: Receiver phosphor
+  m_Name: Receiver Phosphor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3620,7 +3620,7 @@ GameObject:
   - component: {fileID: 306044486}
   - component: {fileID: 805960211001}
   m_Layer: 0
-  m_Name: BLUE front chair armrest
+  m_Name: Chair Front Armrest
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3693,7 +3693,7 @@ GameObject:
   - component: {fileID: 306044490}
   - component: {fileID: 805960211002}
   m_Layer: 0
-  m_Name: BLUE rear chair armrest
+  m_Name: Chair Rear Armrest
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3893,7 +3893,7 @@ GameObject:
   - component: {fileID: 317039850}
   - component: {fileID: 317039851}
   m_Layer: 0
-  m_Name: Orange Feed
+  m_Name: Orange Feed Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4080,7 +4080,7 @@ GameObject:
   - component: {fileID: 328071995}
   - component: {fileID: 328071994}
   m_Layer: 0
-  m_Name: ORANGE mirrored back chair armrest (1)
+  m_Name: Chair Back Armrest Overlay
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4334,7 +4334,7 @@ GameObject:
   - component: {fileID: 365705074}
   - component: {fileID: 365705073}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Left Vent 08
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4524,7 +4524,7 @@ GameObject:
   - component: {fileID: 375109341}
   - component: {fileID: 375109342}
   m_Layer: 0
-  m_Name: Listener Mail
+  m_Name: Listener Mail Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4709,7 +4709,7 @@ GameObject:
   - component: {fileID: 382760371}
   - component: {fileID: 382760370}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Right Vent 10
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4784,7 +4784,7 @@ GameObject:
   - component: {fileID: 386046128}
   - component: {fileID: 386046127}
   m_Layer: 0
-  m_Name: Corner Vertical
+  m_Name: Bottom Right Corner Vertical
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5613,7 +5613,7 @@ GameObject:
   - component: {fileID: 483841671}
   - component: {fileID: 483841670}
   m_Layer: 0
-  m_Name: Key Label
+  m_Name: Button Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5691,7 +5691,7 @@ GameObject:
   - component: {fileID: 483869965}
   - component: {fileID: 483869966}
   m_Layer: 0
-  m_Name: ORANGE rack pilot wash
+  m_Name: Audio Rack Glow
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5723,8 +5723,8 @@ Light:
   serializedVersion: 13
   m_Type: 2
   m_Color: {r: 1, g: 0.76, b: 0.51, a: 1}
-  m_Intensity: 0.64
-  m_Range: 230
+  m_Intensity: 0.92
+  m_Range: 255
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
   m_CookieSize2D: {x: 0.5, y: 0.5}
@@ -5937,7 +5937,7 @@ GameObject:
   - component: {fileID: 507525692}
   - component: {fileID: 805960211003}
   m_Layer: 0
-  m_Name: Clean cabin background
+  m_Name: Cabin Backdrop
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6429,7 +6429,7 @@ GameObject:
   - component: {fileID: 540468449}
   - component: {fileID: 540468451}
   m_Layer: 0
-  m_Name: BLUE Ceiling Light
+  m_Name: Ceiling Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6479,7 +6479,7 @@ MonoBehaviour:
   - {fileID: 805960210023}
   - {fileID: 805960210026}
   - {fileID: 805960210029}
-  ambientColor: {r: 0.73, g: 0.77, b: 0.89, a: 1}
+  ambientColor: {r: 0.65, g: 0.69, b: 0.81, a: 1}
 --- !u!108 &540468451
 Light:
   m_ObjectHideFlags: 0
@@ -6491,7 +6491,7 @@ Light:
   serializedVersion: 13
   m_Type: 2
   m_Color: {r: 1, g: 0.78, b: 0.53, a: 1}
-  m_Intensity: 1.96
+  m_Intensity: 2.35
   m_Range: 905
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -6711,7 +6711,7 @@ GameObject:
   - component: {fileID: 562265725}
   - component: {fileID: 562265724}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Left Vent 09
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6940,7 +6940,7 @@ GameObject:
   - component: {fileID: 570778304}
   - component: {fileID: 570778305}
   m_Layer: 0
-  m_Name: Boot and Command Log
+  m_Name: Boot And Command Log
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7093,7 +7093,7 @@ GameObject:
   - component: {fileID: 578388470}
   - component: {fileID: 578388469}
   m_Layer: 0
-  m_Name: Booth machinery
+  m_Name: Booth Ambience Audio
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7223,7 +7223,7 @@ GameObject:
   - component: {fileID: 584934319}
   - component: {fileID: 584934318}
   m_Layer: 0
-  m_Name: Key Label
+  m_Name: Button Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7456,7 +7456,7 @@ GameObject:
   - component: {fileID: 606898743}
   - component: {fileID: 606898742}
   m_Layer: 0
-  m_Name: Key Label
+  m_Name: Button Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7535,7 +7535,7 @@ GameObject:
   - component: {fileID: 608454522}
   - component: {fileID: 608454521}
   m_Layer: 0
-  m_Name: CRT phosphor
+  m_Name: CRT Phosphor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7671,7 +7671,7 @@ GameObject:
   - component: {fileID: 609728098}
   - component: {fileID: 609728097}
   m_Layer: 0
-  m_Name: Corner Vertical
+  m_Name: Top Right Corner Vertical
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7746,7 +7746,7 @@ GameObject:
   - component: {fileID: 611743291}
   - component: {fileID: 611743290}
   m_Layer: 0
-  m_Name: Corner Vertical
+  m_Name: Bottom Left Corner Vertical
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -7895,7 +7895,7 @@ GameObject:
   - component: {fileID: 625273595}
   - component: {fileID: 625273596}
   m_Layer: 0
-  m_Name: Close Feed
+  m_Name: Close Feed Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8006,7 +8006,7 @@ GameObject:
   - component: {fileID: 647712688}
   - component: {fileID: 805960211004}
   m_Layer: 0
-  m_Name: Large side-on CRT
+  m_Name: CRT Monitor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8080,7 +8080,7 @@ GameObject:
   - component: {fileID: 651385318}
   - component: {fileID: 651385317}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Left Vent 04
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8155,7 +8155,7 @@ GameObject:
   - component: {fileID: 659070031}
   - component: {fileID: 659070030}
   m_Layer: 0
-  m_Name: Corner Horizontal
+  m_Name: Top Left Corner Horizontal
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8231,7 +8231,7 @@ GameObject:
   - component: {fileID: 659070282}
   - component: {fileID: 659070281}
   m_Layer: 0
-  m_Name: ORANGE upper body behind table
+  m_Name: Character Upper Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8369,7 +8369,7 @@ GameObject:
   - component: {fileID: 662594356}
   - component: {fileID: 805960211005}
   m_Layer: 0
-  m_Name: Recessed observation port
+  m_Name: Window Frame
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8442,7 +8442,7 @@ GameObject:
   - component: {fileID: 663979507}
   - component: {fileID: 663979506}
   m_Layer: 0
-  m_Name: Corner Horizontal
+  m_Name: Bottom Left Corner Horizontal
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8593,7 +8593,7 @@ GameObject:
   - component: {fileID: 666415574}
   - component: {fileID: 666415573}
   m_Layer: 0
-  m_Name: Event System
+  m_Name: Broadcast Event System
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -8685,7 +8685,7 @@ GameObject:
   - component: {fileID: 670921278}
   - component: {fileID: 670921277}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Left Vent 06
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9282,7 +9282,7 @@ GameObject:
   - component: {fileID: 755282802}
   - component: {fileID: 755282801}
   m_Layer: 0
-  m_Name: Corner Vertical
+  m_Name: Bottom Right Corner Vertical
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9432,7 +9432,7 @@ GameObject:
   - component: {fileID: 771612122}
   - component: {fileID: 771612121}
   m_Layer: 0
-  m_Name: Key Label
+  m_Name: Button Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9512,7 +9512,7 @@ GameObject:
   - component: {fileID: 785264907}
   - component: {fileID: 806061000010}
   m_Layer: 0
-  m_Name: Coiled microphone lead
+  m_Name: Microphone Cable
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9577,7 +9577,7 @@ GameObject:
   - component: {fileID: 794489037}
   - component: {fileID: 794489036}
   m_Layer: 0
-  m_Name: BLUE back chair armrest (1)
+  m_Name: Chair Back Armrest Overlay
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9961,7 +9961,7 @@ GameObject:
   - component: {fileID: 854501730}
   - component: {fileID: 854501729}
   m_Layer: 0
-  m_Name: Space behind glass
+  m_Name: Space Behind Glass
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10034,7 +10034,7 @@ GameObject:
   - component: {fileID: 869527280}
   - component: {fileID: 869527279}
   m_Layer: 0
-  m_Name: ORANGE observation glass
+  m_Name: Window Glass
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10108,7 +10108,7 @@ GameObject:
   - component: {fileID: 874048289}
   - component: {fileID: 805960211006}
   m_Layer: 0
-  m_Name: Large operator keyboard
+  m_Name: Keyboard
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10179,7 +10179,7 @@ GameObject:
   - component: {fileID: 880766057}
   - component: {fileID: 880766058}
   m_Layer: 0
-  m_Name: Archive
+  m_Name: Archive Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10365,7 +10365,7 @@ GameObject:
   - component: {fileID: 881220052}
   - component: {fileID: 881220051}
   m_Layer: 0
-  m_Name: Key Label
+  m_Name: Button Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10444,7 +10444,7 @@ GameObject:
   - component: {fileID: 887878162}
   - component: {fileID: 887878161}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Right Vent 08
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10519,7 +10519,7 @@ GameObject:
   - component: {fileID: 896492677}
   - component: {fileID: 896492676}
   m_Layer: 0
-  m_Name: Key Label
+  m_Name: Button Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10898,7 +10898,7 @@ GameObject:
   - component: {fileID: 939104960}
   - component: {fileID: 939104959}
   m_Layer: 0
-  m_Name: Bezel
+  m_Name: Screen Bezel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11121,7 +11121,7 @@ GameObject:
   - component: {fileID: 955168511}
   - component: {fileID: 955168510}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Left Vent 07
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11345,7 +11345,7 @@ GameObject:
   - component: {fileID: 986420100}
   - component: {fileID: 986420101}
   m_Layer: 0
-  m_Name: Close Application
+  m_Name: Close Application Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11499,7 +11499,7 @@ GameObject:
   - component: {fileID: 991303877}
   - component: {fileID: 991303876}
   m_Layer: 0
-  m_Name: Next
+  m_Name: Next Page Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11714,7 +11714,7 @@ GameObject:
   - component: {fileID: 1008316151}
   - component: {fileID: 1008316150}
   m_Layer: 0
-  m_Name: ORANGE foreground arm cels
+  m_Name: Character Foreground Arm
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -11948,7 +11948,7 @@ GameObject:
   - component: {fileID: 1013044520}
   - component: {fileID: 1013044519}
   m_Layer: 0
-  m_Name: Incoming Dialogue
+  m_Name: Dialogue Text
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12177,7 +12177,7 @@ GameObject:
   - component: {fileID: 1027953435}
   - component: {fileID: 1027953434}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Right Vent 02
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12528,7 +12528,7 @@ GameObject:
   - component: {fileID: 1060613224}
   - component: {fileID: 1060613223}
   m_Layer: 0
-  m_Name: Key Label
+  m_Name: Button Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12754,7 +12754,7 @@ GameObject:
   - component: {fileID: 1089435920}
   - component: {fileID: 1089435919}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Right Vent 13
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12831,7 +12831,7 @@ GameObject:
   - component: {fileID: 1104547230}
   - component: {fileID: 1104547233}
   m_Layer: 0
-  m_Name: Free arm
+  m_Name: Free Arm
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12975,7 +12975,7 @@ GameObject:
   - component: {fileID: 1106169374}
   - component: {fileID: 1106169373}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Left Vent 01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13050,7 +13050,7 @@ GameObject:
   - component: {fileID: 1112127066}
   - component: {fileID: 1112127065}
   m_Layer: 0
-  m_Name: Key Label
+  m_Name: Button Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13203,7 +13203,7 @@ GameObject:
   - component: {fileID: 1121059695}
   - component: {fileID: 1121059696}
   m_Layer: 0
-  m_Name: Advance
+  m_Name: Advance Dialogue Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13534,7 +13534,7 @@ GameObject:
   - component: {fileID: 1135614334}
   - component: {fileID: 1135614333}
   m_Layer: 0
-  m_Name: Device Switch
+  m_Name: Console Switch Audio
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13889,7 +13889,7 @@ GameObject:
   - component: {fileID: 1172999442}
   - component: {fileID: 1172999441}
   m_Layer: 0
-  m_Name: Case
+  m_Name: Console Case
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14038,7 +14038,7 @@ GameObject:
   - component: {fileID: 1179082383}
   - component: {fileID: 1179082384}
   m_Layer: 0
-  m_Name: Imperial Wire
+  m_Name: Imperial Wire Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14225,7 +14225,7 @@ GameObject:
   - component: {fileID: 1193009864}
   - component: {fileID: 1193009865}
   m_Layer: 0
-  m_Name: Blue Camera
+  m_Name: Blue Camera Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14491,7 +14491,7 @@ GameObject:
   - component: {fileID: 1219345662}
   - component: {fileID: 1219345661}
   m_Layer: 0
-  m_Name: Key Label
+  m_Name: Button Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14946,7 +14946,7 @@ GameObject:
   - component: {fileID: 1252642998}
   - component: {fileID: 1252642997}
   m_Layer: 0
-  m_Name: Window relay lights
+  m_Name: Window Relay Lights
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -15009,7 +15009,7 @@ GameObject:
   - component: {fileID: 1252750602}
   - component: {fileID: 1252750603}
   m_Layer: 0
-  m_Name: Page
+  m_Name: Page Counter
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -15089,7 +15089,7 @@ GameObject:
   - component: {fileID: 1257482151}
   - component: {fileID: 805960211007}
   m_Layer: 0
-  m_Name: Rack, trunking and cable runs
+  m_Name: Equipment Rack and Cables
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -15162,7 +15162,7 @@ GameObject:
   - component: {fileID: 1261377120}
   - component: {fileID: 1261377119}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Left Vent 05
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -15237,7 +15237,7 @@ GameObject:
   - component: {fileID: 1263618607}
   - component: {fileID: 1263618606}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Left Vent 03
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -15312,7 +15312,7 @@ GameObject:
   - component: {fileID: 1265474980}
   - component: {fileID: 1265474979}
   m_Layer: 0
-  m_Name: Corner Vertical
+  m_Name: Top Left Corner Vertical
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -15462,7 +15462,7 @@ GameObject:
   - component: {fileID: 1282105995}
   - component: {fileID: 1282105994}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Right Vent 09
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -15613,7 +15613,7 @@ GameObject:
   - component: {fileID: 1289272805}
   - component: {fileID: 1289272804}
   m_Layer: 0
-  m_Name: ORANGE scattered desk papers and photographs
+  m_Name: Desk Papers and Photos
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -15776,7 +15776,7 @@ GameObject:
   - component: {fileID: 1302352387}
   - component: {fileID: 1302352386}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Left Vent 12
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -15851,7 +15851,7 @@ GameObject:
   - component: {fileID: 1303156406}
   - component: {fileID: 1303156405}
   m_Layer: 0
-  m_Name: Observation Window
+  m_Name: Window Glass
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -15988,7 +15988,7 @@ GameObject:
   - component: {fileID: 1316839012}
   - component: {fileID: 1316839013}
   m_Layer: 0
-  m_Name: Settings
+  m_Name: Settings Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -16174,7 +16174,7 @@ GameObject:
   - component: {fileID: 1332623080}
   - component: {fileID: 1332623079}
   m_Layer: 0
-  m_Name: Corner Horizontal
+  m_Name: Top Left Corner Horizontal
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -16302,7 +16302,7 @@ GameObject:
   - component: {fileID: 1341718347}
   - component: {fileID: 1341718346}
   m_Layer: 0
-  m_Name: ORANGE CRT phosphor
+  m_Name: CRT Phosphor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -16362,7 +16362,7 @@ GameObject:
   - component: {fileID: 1353811241}
   - component: {fileID: 1353811240}
   m_Layer: 0
-  m_Name: Frequencies
+  m_Name: Frequencies Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -16548,7 +16548,7 @@ GameObject:
   - component: {fileID: 1355245740}
   - component: {fileID: 1355245739}
   m_Layer: 0
-  m_Name: Main Camera
+  m_Name: Broadcast Camera
   m_TagString: MainCamera
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17002,7 +17002,7 @@ GameObject:
   - component: {fileID: 1384634836}
   - component: {fileID: 1384634835}
   m_Layer: 0
-  m_Name: Corner Horizontal
+  m_Name: Bottom Left Corner Horizontal
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17075,7 +17075,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1387832588}
   m_Layer: 0
-  m_Name: 16x9 Frame
+  m_Name: Monitor Frame
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17198,7 +17198,7 @@ GameObject:
   - component: {fileID: 1402231690}
   - component: {fileID: 1402231689}
   m_Layer: 0
-  m_Name: Key Label
+  m_Name: Button Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17277,7 +17277,7 @@ GameObject:
   - component: {fileID: 1409171559}
   - component: {fileID: 1409171558}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Right Vent 06
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17352,7 +17352,7 @@ GameObject:
   - component: {fileID: 1414709915}
   - component: {fileID: 1414709914}
   m_Layer: 0
-  m_Name: Key Label
+  m_Name: Button Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17731,7 +17731,7 @@ GameObject:
   - component: {fileID: 1453623472}
   - component: {fileID: 1453623471}
   m_Layer: 0
-  m_Name: Glass
+  m_Name: Screen Glass
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17932,7 +17932,7 @@ GameObject:
   - component: {fileID: 1494802367}
   - component: {fileID: 805960211008}
   m_Layer: 0
-  m_Name: Fore-and-aft mixer
+  m_Name: Audio Mixer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -18005,7 +18005,7 @@ GameObject:
   - component: {fileID: 1496253755}
   - component: {fileID: 1496253754}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Left Vent 10
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -18080,7 +18080,7 @@ GameObject:
   - component: {fileID: 1497236772}
   - component: {fileID: 1497236771}
   m_Layer: 0
-  m_Name: Corner Vertical
+  m_Name: Bottom Left Corner Vertical
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -18305,7 +18305,7 @@ GameObject:
   - component: {fileID: 1519421224}
   - component: {fileID: 1519421223}
   m_Layer: 0
-  m_Name: Corner Vertical
+  m_Name: Top Right Corner Vertical
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -18760,7 +18760,7 @@ GameObject:
   - component: {fileID: 1540183657}
   - component: {fileID: 805960211009}
   m_Layer: 0
-  m_Name: Recessed wall instrumentation
+  m_Name: Wall Control Panel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -18837,7 +18837,7 @@ GameObject:
   - component: {fileID: 1547560875}
   - component: {fileID: 1547560874}
   m_Layer: 0
-  m_Name: Corner Horizontal
+  m_Name: Top Right Corner Horizontal
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -19032,7 +19032,7 @@ GameObject:
   - component: {fileID: 1563472098}
   - component: {fileID: 805960211010}
   m_Layer: 0
-  m_Name: BLUE fixed portrait and arm cels
+  m_Name: Character Upper Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -19104,7 +19104,7 @@ GameObject:
   - component: {fileID: 1574404110}
   - component: {fileID: 1574404109}
   m_Layer: 0
-  m_Name: Corner Horizontal
+  m_Name: Top Right Corner Horizontal
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -19401,7 +19401,7 @@ GameObject:
   - component: {fileID: 1589762830}
   - component: {fileID: 1589762829}
   m_Layer: 0
-  m_Name: Key Label
+  m_Name: Button Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -19927,7 +19927,7 @@ GameObject:
   - component: {fileID: 1636729211}
   - component: {fileID: 805960211011}
   m_Layer: 0
-  m_Name: Deep workstation tabletop
+  m_Name: Desk Surface
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -20299,7 +20299,7 @@ GameObject:
   - component: {fileID: 1696282830}
   - component: {fileID: 1696282831}
   m_Layer: 0
-  m_Name: Application Text
+  m_Name: Application Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -20378,7 +20378,7 @@ GameObject:
   - component: {fileID: 1702703596}
   - component: {fileID: 1702703595}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Left Vent 13
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -20925,7 +20925,7 @@ GameObject:
   - component: {fileID: 1784286026}
   - component: {fileID: 1784286025}
   m_Layer: 0
-  m_Name: Key Label
+  m_Name: Button Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -21004,7 +21004,7 @@ GameObject:
   - component: {fileID: 1785954879}
   - component: {fileID: 1785954878}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Right Vent 04
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -21304,7 +21304,7 @@ GameObject:
   - component: {fileID: 1813494434}
   - component: {fileID: 1813494433}
   m_Layer: 0
-  m_Name: Black
+  m_Name: Fade Overlay
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -21453,7 +21453,7 @@ GameObject:
   - component: {fileID: 1816417321}
   - component: {fileID: 1816417322}
   m_Layer: 0
-  m_Name: Controls
+  m_Name: Console Controls
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -21735,7 +21735,7 @@ GameObject:
   - component: {fileID: 1848055188}
   - component: {fileID: 805960211012}
   m_Layer: 0
-  m_Name: Overhead practical lamp
+  m_Name: Ceiling Lamp
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -21810,7 +21810,7 @@ GameObject:
   - component: {fileID: 1849878510}
   - component: {fileID: 1849878509}
   m_Layer: 0
-  m_Name: ORANGE seated hips and legs
+  m_Name: Character Lower Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -21895,7 +21895,7 @@ GameObject:
   - component: {fileID: 1850608103}
   - component: {fileID: 806061000004}
   m_Layer: 0
-  m_Name: ORANGE mirrored front chair armrest
+  m_Name: Chair Front Armrest
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -21968,7 +21968,7 @@ GameObject:
   - component: {fileID: 1850608212}
   - component: {fileID: 805960211013}
   m_Layer: 0
-  m_Name: BLUE mixer fader cap
+  m_Name: Mixer Fader Cap
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -22041,7 +22041,7 @@ GameObject:
   - component: {fileID: 1850608222}
   - component: {fileID: 805960211014}
   m_Layer: 0
-  m_Name: BLUE cue switch press light
+  m_Name: Mixer Cue Switch Glow
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -22115,7 +22115,7 @@ GameObject:
   - component: {fileID: 1850608262}
   - component: {fileID: 805960211015}
   m_Layer: 0
-  m_Name: BLUE seated hips and legs
+  m_Name: Character Lower Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -22188,6 +22188,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Spin.Rhythm::Spin.Rhythm.BroadcastBlueFrames
   upperBody: {fileID: 1563472098}
+  closedEyes: {fileID: 2800000, guid: 3b0ec69a920d464299a4ebb8ed6ff0db, type: 3}
   fader: {fileID: 1850608211}
   faderPositions:
   - {x: 465.4475, y: -483.24033}
@@ -22216,7 +22217,7 @@ GameObject:
   - component: {fileID: 1850608312}
   - component: {fileID: 806061000005}
   m_Layer: 0
-  m_Name: ORANGE microphone LP deck in mirrored turntable slot
+  m_Name: LP Turntable
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -22290,7 +22291,7 @@ GameObject:
   - component: {fileID: 1850608502}
   - component: {fileID: 805960211016}
   m_Layer: 0
-  m_Name: Cassette player
+  m_Name: Cassette Player
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -22364,7 +22365,7 @@ GameObject:
   - component: {fileID: 1862383892}
   - component: {fileID: 806061000002}
   m_Layer: 0
-  m_Name: ORANGE mirrored deep workstation tabletop
+  m_Name: Desk Surface
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -22555,7 +22556,7 @@ GameObject:
   - component: {fileID: 1889512176}
   - component: {fileID: 1889512177}
   m_Layer: 0
-  m_Name: Orange Camera
+  m_Name: Orange Camera Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -22739,7 +22740,7 @@ GameObject:
   - component: {fileID: 1894235790}
   - component: {fileID: 806061000003}
   m_Layer: 0
-  m_Name: ORANGE mirrored CRT
+  m_Name: CRT Monitor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -22888,7 +22889,7 @@ GameObject:
   - component: {fileID: 1927373592}
   - component: {fileID: 1927373591}
   m_Layer: 0
-  m_Name: Corner Horizontal
+  m_Name: Bottom Right Corner Horizontal
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -23038,7 +23039,7 @@ GameObject:
   - component: {fileID: 1936602477}
   - component: {fileID: 1936602476}
   m_Layer: 0
-  m_Name: Key Label
+  m_Name: Button Label
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -23159,7 +23160,7 @@ GameObject:
   - component: {fileID: 1950558574}
   - component: {fileID: 1950558573}
   m_Layer: 0
-  m_Name: Window relay lights
+  m_Name: Window Relay Lights
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -23222,7 +23223,7 @@ GameObject:
   - component: {fileID: 1953075616}
   - component: {fileID: 1953075615}
   m_Layer: 0
-  m_Name: Corner Vertical
+  m_Name: Top Left Corner Vertical
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -23521,7 +23522,7 @@ GameObject:
   - component: {fileID: 1987094861}
   - component: {fileID: 1987094862}
   m_Layer: 0
-  m_Name: Blue Feed
+  m_Name: Blue Feed Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -23632,7 +23633,7 @@ GameObject:
   - component: {fileID: 1992064427}
   - component: {fileID: 1992064426}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Right Vent 11
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -24210,7 +24211,7 @@ GameObject:
   - component: {fileID: 2029991571}
   - component: {fileID: 2029991570}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Right Vent 03
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -24717,7 +24718,7 @@ GameObject:
   - component: {fileID: 2059593970}
   - component: {fileID: 2059593969}
   m_Layer: 0
-  m_Name: Vent
+  m_Name: Left Vent 11
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -24866,7 +24867,7 @@ GameObject:
   - component: {fileID: 2066504328}
   - component: {fileID: 2066504329}
   m_Layer: 0
-  m_Name: Previous
+  m_Name: Previous Page Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -25128,7 +25129,7 @@ GameObject:
   - component: {fileID: 2079518820}
   - component: {fileID: 806061000000}
   m_Layer: 0
-  m_Name: ORANGE mirrored Blue bulkhead
+  m_Name: Audio Rack
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -25654,7 +25655,7 @@ GameObject:
   - component: {fileID: 2129939503}
   - component: {fileID: 805960211017}
   m_Layer: 0
-  m_Name: Aligned LP turntable
+  m_Name: LP Turntable
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -25728,7 +25729,7 @@ GameObject:
   - component: {fileID: 2137991314}
   - component: {fileID: 2137991313}
   m_Layer: 0
-  m_Name: Corner Horizontal
+  m_Name: Bottom Right Corner Horizontal
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -25952,7 +25953,7 @@ GameObject:
   - component: {fileID: 2144319507}
   - component: {fileID: 2144319508}
   m_Layer: 0
-  m_Name: Broadcast
+  m_Name: Start Broadcast Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -26062,7 +26063,7 @@ GameObject:
   - component: {fileID: 805960210001}
   - component: {fileID: 805960210002}
   m_Layer: 0
-  m_Name: BLUE Left VU Meter Light
+  m_Name: Left VU Meter Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -26163,7 +26164,7 @@ GameObject:
   - component: {fileID: 805960210004}
   - component: {fileID: 805960210005}
   m_Layer: 0
-  m_Name: BLUE Right VU Meter Light
+  m_Name: Right VU Meter Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -26264,7 +26265,7 @@ GameObject:
   - component: {fileID: 805960210007}
   - component: {fileID: 805960210008}
   m_Layer: 0
-  m_Name: BLUE Panel Switches Light
+  m_Name: Panel Switches Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -26365,7 +26366,7 @@ GameObject:
   - component: {fileID: 805960210010}
   - component: {fileID: 805960210011}
   m_Layer: 0
-  m_Name: BLUE Panel Pilot Light
+  m_Name: Panel Pilot Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -26466,7 +26467,7 @@ GameObject:
   - component: {fileID: 805960210013}
   - component: {fileID: 805960210014}
   m_Layer: 0
-  m_Name: BLUE Turntable Left Button Light
+  m_Name: Turntable Left Button Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -26567,7 +26568,7 @@ GameObject:
   - component: {fileID: 805960210016}
   - component: {fileID: 805960210017}
   m_Layer: 0
-  m_Name: BLUE Turntable Right Button Light
+  m_Name: Turntable Right Button Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -26668,7 +26669,7 @@ GameObject:
   - component: {fileID: 805960210019}
   - component: {fileID: 805960210020}
   m_Layer: 0
-  m_Name: BLUE Mixer Amber Button Light
+  m_Name: Mixer Amber Button Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -26769,7 +26770,7 @@ GameObject:
   - component: {fileID: 805960210022}
   - component: {fileID: 805960210023}
   m_Layer: 0
-  m_Name: BLUE Mixer Cue Press Light
+  m_Name: Mixer Cue Press Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -26870,7 +26871,7 @@ GameObject:
   - component: {fileID: 805960210025}
   - component: {fileID: 805960210026}
   m_Layer: 0
-  m_Name: BLUE CRT Power Button Light
+  m_Name: CRT Power Button Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -26971,7 +26972,7 @@ GameObject:
   - component: {fileID: 805960210028}
   - component: {fileID: 805960210029}
   m_Layer: 0
-  m_Name: BLUE Cassette Amber Button Light
+  m_Name: Cassette Amber Button Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -27360,7 +27361,7 @@ GameObject:
   - component: {fileID: 806061000101}
   - component: {fileID: 806061000102}
   m_Layer: 0
-  m_Name: ORANGE Ceiling Light
+  m_Name: Ceiling Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -27396,8 +27397,8 @@ Light:
   serializedVersion: 13
   m_Type: 2
   m_Color: {r: 1, g: 0.79, b: 0.56, a: 1}
-  m_Intensity: 2.21
-  m_Range: 1070
+  m_Intensity: 3.05
+  m_Range: 830
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
   m_CookieSize2D: {x: 0.5, y: 0.5}
@@ -27461,7 +27462,7 @@ GameObject:
   - component: {fileID: 806061000104}
   - component: {fileID: 806061000105}
   m_Layer: 0
-  m_Name: ORANGE amplifier power Light
+  m_Name: Amplifier Power Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -27562,7 +27563,7 @@ GameObject:
   - component: {fileID: 806061000107}
   - component: {fileID: 806061000108}
   m_Layer: 0
-  m_Name: ORANGE audio rack tape Light
+  m_Name: Audio Rack Tape Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -27663,7 +27664,7 @@ GameObject:
   - component: {fileID: 806061000110}
   - component: {fileID: 806061000111}
   m_Layer: 0
-  m_Name: ORANGE CRT pilot Light
+  m_Name: CRT Pilot Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -27764,7 +27765,7 @@ GameObject:
   - component: {fileID: 806061000119}
   - component: {fileID: 806061000120}
   m_Layer: 0
-  m_Name: ORANGE LP cue ready Light
+  m_Name: LP Cue Ready Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -27873,7 +27874,7 @@ MonoBehaviour:
   - {fileID: 806061000108}
   - {fileID: 806061000111}
   - {fileID: 806061000120}
-  ambientColor: {r: 0.87, g: 0.83, b: 0.86, a: 1}
+  ambientColor: {r: 0.64, g: 0.6, b: 0.67, a: 1}
 --- !u!114 &806061000141
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -27888,6 +27889,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Spin.Rhythm::Spin.Rhythm.BroadcastOrangeFrames
   upperBody: {fileID: 659070282}
   foregroundArms: {fileID: 1008316151}
+  closedEyes: {fileID: 2800000, guid: 0f055db5ecb24b1ca6c4ef3914f3c4ab, type: 3}
   upperCels:
   - serializedVersion: 2
     x: 0.0016891892
@@ -27987,7 +27989,7 @@ GameObject:
   - component: {fileID: 807125000007}
   - component: {fileID: 807125000009}
   m_Layer: 0
-  m_Name: ORANGE mirrored keyboard
+  m_Name: Keyboard
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28072,7 +28074,7 @@ GameObject:
   - component: {fileID: 807125000012}
   - component: {fileID: 807125000014}
   m_Layer: 0
-  m_Name: ORANGE mirrored rear chair armrest
+  m_Name: Chair Rear Armrest
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28157,7 +28159,7 @@ GameObject:
   - component: {fileID: 807125000017}
   - component: {fileID: 807125000019}
   m_Layer: 0
-  m_Name: ORANGE script pages facing the chair
+  m_Name: Broadcast Script
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28242,7 +28244,7 @@ GameObject:
   - component: {fileID: 808650000007}
   - component: {fileID: 808650000009}
   m_Layer: 0
-  m_Name: ORANGE mirrored rack trunking and cables
+  m_Name: Equipment Rack and Cables
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28328,7 +28330,7 @@ GameObject:
   - component: {fileID: 808650000012}
   - component: {fileID: 808650000014}
   m_Layer: 0
-  m_Name: ORANGE mirrored overhead beams and ceiling
+  m_Name: Ceiling Beams
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28414,7 +28416,7 @@ GameObject:
   - component: {fileID: 808650000017}
   - component: {fileID: 808650000019}
   m_Layer: 0
-  m_Name: ORANGE mirrored window surround
+  m_Name: Window Frame
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28500,7 +28502,7 @@ GameObject:
   - component: {fileID: 808650000022}
   - component: {fileID: 808650000024}
   m_Layer: 0
-  m_Name: ORANGE mirrored overhead lamp
+  m_Name: Ceiling Lamp
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28587,7 +28589,7 @@ GameObject:
   - component: {fileID: 808661000012}
   - component: {fileID: 808661000014}
   m_Layer: 0
-  m_Name: ORANGE ballpoint by the cue sheets
+  m_Name: Desk Ballpoint Pen
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28672,7 +28674,7 @@ GameObject:
   - component: {fileID: 808671000002}
   - component: {fileID: 808671000004}
   m_Layer: 0
-  m_Name: ORANGE Last Signal film poster
+  m_Name: Last Signal Film Poster
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28757,7 +28759,7 @@ GameObject:
   - component: {fileID: 808671000007}
   - component: {fileID: 808671000009}
   m_Layer: 0
-  m_Name: ORANGE overlapping photos and taped notes
+  m_Name: Wall Photos and Notes
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28933,7 +28935,7 @@ GameObject:
   - component: {fileID: 5317010000000000007}
   - component: {fileID: 5317011000000000006}
   m_Layer: 0
-  m_Name: BLUE
+  m_Name: Blue Character
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -28996,7 +28998,7 @@ GameObject:
   - component: {fileID: 5317010000000000010}
   - component: {fileID: 1717896545}
   m_Layer: 0
-  m_Name: ORANGE
+  m_Name: Orange Character
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29096,7 +29098,7 @@ GameObject:
   - component: {fileID: 5317010000000000015}
   - component: {fileID: 5317010000000000016}
   m_Layer: 0
-  m_Name: Cabin walls and floor
+  m_Name: Cabin Walls And Floor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29166,7 +29168,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5317010000000000018}
   m_Layer: 0
-  m_Name: Observation window
+  m_Name: Observation Window Assembly
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29206,7 +29208,7 @@ GameObject:
   - component: {fileID: 5317010000000000021}
   - component: {fileID: 5317010000000000022}
   m_Layer: 0
-  m_Name: Space behind glass
+  m_Name: Space Behind Glass
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29278,7 +29280,7 @@ GameObject:
   - component: {fileID: 5317010000000000025}
   - component: {fileID: 5317010000000000026}
   m_Layer: 0
-  m_Name: Window frame
+  m_Name: Window Frame
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29391,7 +29393,7 @@ GameObject:
   - component: {fileID: 5317010000000000031}
   - component: {fileID: 5317010000000000032}
   m_Layer: 0
-  m_Name: Ceiling ribs
+  m_Name: Ceiling Ribs
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29463,7 +29465,7 @@ GameObject:
   - component: {fileID: 5317010000000000035}
   - component: {fileID: 5317010000000000036}
   m_Layer: 0
-  m_Name: Port ventilation duct
+  m_Name: Port Ventilation Duct
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29535,7 +29537,7 @@ GameObject:
   - component: {fileID: 5317010000000000039}
   - component: {fileID: 5317010000000000040}
   m_Layer: 0
-  m_Name: Starboard conduit
+  m_Name: Starboard Conduit
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29607,7 +29609,7 @@ GameObject:
   - component: {fileID: 5317010000000000043}
   - component: {fileID: 5317010000000000044}
   m_Layer: 0
-  m_Name: Ceiling fixture
+  m_Name: Ceiling Fixture
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29679,7 +29681,7 @@ GameObject:
   - component: {fileID: 5317010000000000047}
   - component: {fileID: 5317010000000000048}
   m_Layer: 0
-  m_Name: Port fixture
+  m_Name: Port Fixture
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29751,7 +29753,7 @@ GameObject:
   - component: {fileID: 5317010000000000051}
   - component: {fileID: 5317010000000000052}
   m_Layer: 0
-  m_Name: Starboard fixture
+  m_Name: Starboard Fixture
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29821,7 +29823,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5317010000000000054}
   m_Layer: 0
-  m_Name: Blue station
+  m_Name: Blue Workstation
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29862,7 +29864,7 @@ GameObject:
   - component: {fileID: 5317010000000000057}
   - component: {fileID: 5317010000000000058}
   m_Layer: 0
-  m_Name: Left cabinet
+  m_Name: Left Cabinet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29934,7 +29936,7 @@ GameObject:
   - component: {fileID: 5317010000000000061}
   - component: {fileID: 5317010000000000062}
   m_Layer: 0
-  m_Name: Cable on wall
+  m_Name: Cable On Wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30006,7 +30008,7 @@ GameObject:
   - component: {fileID: 5317010000000000065}
   - component: {fileID: 5317010000000000066}
   m_Layer: 0
-  m_Name: Receiver deck
+  m_Name: Receiver Deck
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30078,7 +30080,7 @@ GameObject:
   - component: {fileID: 5317010000000000069}
   - component: {fileID: 5317010000000000070}
   m_Layer: 0
-  m_Name: CRT set
+  m_Name: CRT Set
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30149,7 +30151,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5317010000000000072}
   m_Layer: 0
-  m_Name: Orange station
+  m_Name: Orange Workstation
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30192,7 +30194,7 @@ GameObject:
   - component: {fileID: 5317010000000000075}
   - component: {fileID: 5317010000000000076}
   m_Layer: 0
-  m_Name: Right cabinet
+  m_Name: Right Cabinet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30264,7 +30266,7 @@ GameObject:
   - component: {fileID: 5317010000000000079}
   - component: {fileID: 5317010000000000080}
   m_Layer: 0
-  m_Name: Wall headphones
+  m_Name: Wall Headphones
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30336,7 +30338,7 @@ GameObject:
   - component: {fileID: 5317010000000000083}
   - component: {fileID: 5317010000000000084}
   m_Layer: 0
-  m_Name: Open record case
+  m_Name: Open Record Case
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30408,7 +30410,7 @@ GameObject:
   - component: {fileID: 5317010000000000087}
   - component: {fileID: 5317010000000000088}
   m_Layer: 0
-  m_Name: Albums on cabinet
+  m_Name: Albums On Cabinet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30480,7 +30482,7 @@ GameObject:
   - component: {fileID: 5317010000000000091}
   - component: {fileID: 5317010000000000092}
   m_Layer: 0
-  m_Name: Note on cabinet
+  m_Name: Note On Cabinet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30552,7 +30554,7 @@ GameObject:
   - component: {fileID: 5317010000000000095}
   - component: {fileID: 5317010000000000096}
   m_Layer: 0
-  m_Name: Cable to cabinet
+  m_Name: Cable To Cabinet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30662,7 +30664,7 @@ GameObject:
   - component: {fileID: 5317010000000000101}
   - component: {fileID: 5317010000000000102}
   m_Layer: 0
-  m_Name: Cast shadows
+  m_Name: Cast Shadows
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30734,7 +30736,7 @@ GameObject:
   - component: {fileID: 5317010000000000105}
   - component: {fileID: 5317010000000000106}
   m_Layer: 0
-  m_Name: Blue chair
+  m_Name: Blue Chair
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30806,7 +30808,7 @@ GameObject:
   - component: {fileID: 5317010000000000109}
   - component: {fileID: 5317010000000000110}
   m_Layer: 0
-  m_Name: Orange chair
+  m_Name: Orange Chair
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30942,7 +30944,7 @@ GameObject:
   - component: {fileID: 5317010000000000116}
   - component: {fileID: 5317010000000000117}
   m_Layer: 0
-  m_Name: Table top and front edge
+  m_Name: Table Top And Front Edge
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31014,7 +31016,7 @@ GameObject:
   - component: {fileID: 5317010000000000120}
   - component: {fileID: 5317010000000000121}
   m_Layer: 0
-  m_Name: Table left leg
+  m_Name: Table Left Leg
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31086,7 +31088,7 @@ GameObject:
   - component: {fileID: 5317010000000000124}
   - component: {fileID: 5317010000000000125}
   m_Layer: 0
-  m_Name: Table right leg
+  m_Name: Table Right Leg
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31157,7 +31159,7 @@ GameObject:
   - component: {fileID: 5317010000000000127}
   - component: {fileID: 5317010000000000128}
   m_Layer: 0
-  m_Name: Desk accessories
+  m_Name: Desk Accessories
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31225,7 +31227,7 @@ GameObject:
   - component: {fileID: 5317010000000000132}
   - component: {fileID: 5317011000000000004}
   m_Layer: 0
-  m_Name: Blue turntable
+  m_Name: Blue Turntable
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31298,7 +31300,7 @@ GameObject:
   - component: {fileID: 5317010000000000136}
   - component: {fileID: 59236367}
   m_Layer: 0
-  m_Name: Orange turntable
+  m_Name: Orange Turntable
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31370,7 +31372,7 @@ GameObject:
   - component: {fileID: 5317010000000000139}
   - component: {fileID: 5317010000000000140}
   m_Layer: 0
-  m_Name: Blue cassette
+  m_Name: Blue Cassette
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31442,7 +31444,7 @@ GameObject:
   - component: {fileID: 5317010000000000143}
   - component: {fileID: 5317010000000000144}
   m_Layer: 0
-  m_Name: Orange cassette
+  m_Name: Orange Cassette
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31657,7 +31659,7 @@ GameObject:
   - component: {fileID: 5317010000000000154}
   - component: {fileID: 5317010000000000155}
   m_Layer: 0
-  m_Name: Floor props
+  m_Name: Floor Props
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31724,7 +31726,7 @@ GameObject:
   - component: {fileID: 5317010000000000158}
   - component: {fileID: 5317010000000000159}
   m_Layer: 0
-  m_Name: Record crate
+  m_Name: Record Crate
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31796,7 +31798,7 @@ GameObject:
   - component: {fileID: 5317010000000000162}
   - component: {fileID: 5317010000000000163}
   m_Layer: 0
-  m_Name: Sleeve leaning on crate
+  m_Name: Sleeve Leaning On Crate
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31868,7 +31870,7 @@ GameObject:
   - component: {fileID: 5317010000000000166}
   - component: {fileID: 5317010000000000167}
   m_Layer: 0
-  m_Name: Loose jack cable
+  m_Name: Loose Jack Cable
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31940,7 +31942,7 @@ GameObject:
   - component: {fileID: 5317010000000000170}
   - component: {fileID: 5317010000000000171}
   m_Layer: 0
-  m_Name: Floor silver cassette
+  m_Name: Floor Silver Cassette
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -32012,7 +32014,7 @@ GameObject:
   - component: {fileID: 5317010000000000174}
   - component: {fileID: 5317010000000000175}
   m_Layer: 0
-  m_Name: Floor orange cassette
+  m_Name: Floor Orange Cassette
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -32084,7 +32086,7 @@ GameObject:
   - component: {fileID: 5317010000000000178}
   - component: {fileID: 5317010000000000179}
   m_Layer: 0
-  m_Name: Crumpled paper
+  m_Name: Crumpled Paper
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -32193,7 +32195,7 @@ GameObject:
   - component: {fileID: 5317010000000000185}
   - component: {fileID: 5317011000000000000}
   m_Layer: 0
-  m_Name: Seated character
+  m_Name: Seated Character
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -32328,7 +32330,7 @@ GameObject:
   - component: {fileID: 5317010000000000192}
   - component: {fileID: 5317011000000000001}
   m_Layer: 0
-  m_Name: Near hand and forearm
+  m_Name: Near Hand And Forearm
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -32401,7 +32403,7 @@ GameObject:
   - component: {fileID: 5317010000000000196}
   - component: {fileID: 5317011000000000002}
   m_Layer: 0
-  m_Name: Turntable hand and forearm
+  m_Name: Turntable Hand And Forearm
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -32510,7 +32512,7 @@ GameObject:
   - component: {fileID: 5317010000000000202}
   - component: {fileID: 5317011000000000003}
   m_Layer: 0
-  m_Name: Seated character
+  m_Name: Seated Character
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -32581,7 +32583,7 @@ GameObject:
   - component: {fileID: 5317010000000000204}
   - component: {fileID: 5317010000000000205}
   m_Layer: 0
-  m_Name: Lead
+  m_Name: Microphone Cable Assembly
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -32643,7 +32645,7 @@ GameObject:
   - component: {fileID: 5317010000000000208}
   - component: {fileID: 5317010000000000209}
   m_Layer: 0
-  m_Name: Mic lead
+  m_Name: Microphone Cable
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -32778,7 +32780,7 @@ GameObject:
   - component: {fileID: 5317010000000000216}
   - component: {fileID: 5317011000000000005}
   m_Layer: 0
-  m_Name: Cuff over desk
+  m_Name: Cuff Over Desk
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
